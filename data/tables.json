@@ -1,0 +1,10 @@
+{
+ "asOf": "2026-12-11",
+ "tables": {
+  "seriea": "Lazio 11 3 0|Roma 10 3 1|Inter 10 3 1|Milan 10 3 1|Como 9 2 3|Frosinone 8 3 4|Juventus 7 3 4|Bologna 6 4 4|Napoli 5 4 5|Atalanta 5 4 5|Genoa 5 2 7|Cagliari 5 1 8|Torino 4 3 7|Monza 4 1 9|Lecce 4 1 9|Fiorentina 3 3 8|Venezia 3 1 10|Sassuolo 2 3 9|Udinese 2 3 10|Parma 2 2 10",
+  "premier": "Arsenal 9 4 1|Man City 8 3 3|Liverpool 7 4 3|Brighton 7 3 4|Leeds 6 5 3|Brentford 5 7 2|Chelsea 7 1 6|Bournemouth 6 4 4|Hull City 5 6 3|Tottenham 5 5 4|Aston Villa 4 7 3|Newcastle 5 4 5|Everton 4 6 4|Coventry 5 0 9|Nott’m Forest 3 5 6|Fulham 2 7 5|Ipswich 3 3 8|Sunderland 3 3 8|Man United 2 5 7|Crystal Palace 2 2 10",
+  "laliga": "Barcelona 15 0 1|Real Madrid 12 1 3|Atlético Madrid 11 1 4|Real Betis 9 3 3|Sevilla 7 5 4|Athletic Club 6 5 4|Real Sociedad 7 1 8|Villarreal 6 3 6|Alavés 5 5 5|Racing Santander 6 2 7|Osasuna 5 4 6|Deportivo 4 6 5|Rayo Vallecano 5 3 7|Espanyol 4 5 6|Valencia 4 4 7|Celta Vigo 2 7 6|Getafe 3 4 8|Levante 2 6 7|Elche 2 6 8|Málaga 0 5 10",
+  "bundesliga": "Dortmund 8 3 1|Bayern Munich 7 5 0|Leverkusen 8 1 3|Freiburg 7 3 2|RB Leipzig 7 1 4|Werder Bremen 5 4 3|Eintracht Frankfurt 5 4 3|Augsburg 5 3 4|Mainz 5 1 6|Elversberg 5 1 6|Hamburg 5 1 7|Stuttgart 4 2 6|Köln 3 4 5|Paderborn 3 4 5|Hoffenheim 4 1 7|Schalke 2 4 7|Union Berlin 1 4 7|Mönchengladbach 1 2 9",
+  "ligue1": "PSG 10 2 1|Marseille 8 0 5|Paris FC 7 3 3|Lyon 7 2 4|Monaco 6 5 2|Lille 6 4 3|Brest 6 3 4|Nice 6 2 5|Toulouse 5 5 4|Rennes 6 2 5|Lorient 5 4 4|Lens 5 2 6|Le Mans 3 6 4|Strasbourg 4 1 8|Auxerre 3 3 8|Troyes 3 2 8|Angers 2 2 9|Le Havre 1 2 10"
+ }
+}

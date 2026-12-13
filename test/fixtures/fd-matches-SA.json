@@ -1,0 +1,3 @@
+{"matches":[
+ {"id":900001,"utcDate":"2026-12-12T17:00:00Z","status":"FINISHED","homeTeam":{"name":"SS Lazio","shortName":"Lazio"},"awayTeam":{"name":"SSC Napoli","shortName":"Napoli"},"score":{"fullTime":{"home":3,"away":1},"halfTime":{"home":2,"away":0}}},
+ {"id":900002,"utcDate":"2026-12-12T14:00:00Z","status":"FINISHED","homeTeam":{"name":"AC Milan","shortName":"Milan"},"awayTeam":{"name":"Genoa CFC","shortName":"Genoa"},"score":{"fullTime":{"home":1,"away":1},"halfTime":{"home":0,"away":1}}}]}

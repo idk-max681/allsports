@@ -1,0 +1,604 @@
+{
+ "SC": {
+  "Football": [
+   [
+    "Barcelona",
+    "Man City",
+    "2 - 1",
+    "FT",
+    "#A50044",
+    "#6CABDD"
+   ],
+   [
+    "Arsenal",
+    "Real Madrid",
+    "2 - 4",
+    "FT",
+    "#EF0107",
+    "#C9A227"
+   ],
+   [
+    "Bayern",
+    "Slavia Prague",
+    "3 - 5",
+    "FT",
+    "#DC052D",
+    "#B91C1C"
+   ],
+   [
+    "Liverpool",
+    "Porto",
+    "1 - 2",
+    "FT",
+    "#C8102E",
+    "#1E4DA1"
+   ],
+   [
+    "Dortmund",
+    "Inter",
+    "2 - 1",
+    "FT",
+    "#B8860B",
+    "#0068A8"
+   ]
+  ],
+  "F1": [
+   [
+    "Verstappen",
+    "Red Bull",
+    "P1",
+    "6 Dec",
+    "#1E41FF",
+    "#1E41FF"
+   ],
+   [
+    "Piastri",
+    "McLaren",
+    "P2",
+    "6 Dec",
+    "#F97316",
+    "#F97316"
+   ],
+   [
+    "Antonelli",
+    "Mercedes",
+    "P3",
+    "6 Dec",
+    "#14B8A6",
+    "#14B8A6"
+   ]
+  ],
+  "Tennis": [
+   [
+    "Kyrgios return",
+    "Melbourne",
+    "12 Dec",
+    "",
+    "#84CC16",
+    "#64748B"
+   ],
+   [
+    "Six Kings Slam",
+    "Riyadh",
+    "27–30 Dec",
+    "",
+    "#84CC16",
+    "#A855F7"
+   ]
+  ],
+  "MotoGP": [
+   [
+    "Valencia test",
+    "Quartararo",
+    "P1",
+    "1 Dec",
+    "#A855F7",
+    "#DC2626"
+   ],
+   [
+    "850cc era",
+    "New bikes",
+    "Debut",
+    "1 Dec",
+    "#A855F7",
+    "#A855F7"
+   ]
+  ]
+ },
+ "MATCH": {
+  "bar": {
+   "h": "Barcelona",
+   "a": "Man City",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "#A50044",
+    "#6CABDD"
+   ],
+   "d": "Champions League · 8 Dec",
+   "st": [
+    54,
+    46,
+    15,
+    8,
+    6,
+    5
+   ],
+   "ev": [
+    [
+     16,
+     "a",
+     "y",
+     "Anderson"
+    ],
+    [
+     30,
+     "a",
+     "y",
+     "Enzo Fernandez"
+    ],
+    [
+     34,
+     "h",
+     "g",
+     "Fermin Lopez"
+    ],
+    [
+     73,
+     "a",
+     "g",
+     "Haaland"
+    ],
+    [
+     78,
+     "h",
+     "g",
+     "Raphinha",
+     "Olmo"
+    ]
+   ]
+  },
+  "ars": {
+   "h": "Arsenal",
+   "a": "Real Madrid",
+   "s": [
+    2,
+    4
+   ],
+   "c": [
+    "#EF0107",
+    "#C9A227"
+   ],
+   "d": "Champions League · 9 Dec",
+   "st": [
+    51,
+    49,
+    15,
+    9,
+    3,
+    5
+   ],
+   "ev": [
+    [
+     2,
+     "a",
+     "g",
+     "Mbappé",
+     "Diomande"
+    ],
+    [
+     4,
+     "a",
+     "g",
+     "Diomande",
+     "Camavinga"
+    ],
+    [
+     13,
+     "h",
+     "g",
+     "Ødegaard",
+     "Lewis-Skelly"
+    ],
+    [
+     19,
+     "a",
+     "g",
+     "Mbappé",
+     "Valverde"
+    ],
+    [
+     25,
+     "h",
+     "y",
+     "Lewis-Skelly"
+    ],
+    [
+     38,
+     "h",
+     "g",
+     "Gyökeres",
+     "Rice"
+    ],
+    [
+     41,
+     "a",
+     "y",
+     "Tchouaméni"
+    ],
+    [
+     "45+3",
+     "a",
+     "g",
+     "Bellingham",
+     "Huijsen"
+    ],
+    [
+     60,
+     "h",
+     "y",
+     "Guimarães"
+    ],
+    [
+     64,
+     "h",
+     "y",
+     "Ødegaard"
+    ],
+    [
+     "90+1",
+     "a",
+     "y",
+     "Dumfries"
+    ]
+   ]
+  },
+  "bay": {
+   "h": "Bayern",
+   "a": "Slavia Prague",
+   "s": [
+    3,
+    5
+   ],
+   "c": [
+    "#DC052D",
+    "#B91C1C"
+   ],
+   "d": "Champions League · 8 Dec",
+   "st": [
+    67,
+    33,
+    22,
+    7,
+    8,
+    6
+   ],
+   "ev": [
+    [
+     5,
+     "h",
+     "g",
+     "Ito",
+     "Pavlovic"
+    ],
+    [
+     19,
+     "a",
+     "g",
+     "Jurasek",
+     "Nowak"
+    ],
+    [
+     40,
+     "a",
+     "g",
+     "Kubiak",
+     "Jurasek"
+    ],
+    [
+     "45+1",
+     "a",
+     "g",
+     "Jurasek",
+     "Sadilek"
+    ],
+    [
+     49,
+     "h",
+     "g",
+     "Karl",
+     "Pavlovic"
+    ],
+    [
+     64,
+     "a",
+     "g",
+     "Kubiak",
+     "Jurasek"
+    ],
+    [
+     76,
+     "h",
+     "g",
+     "Olise",
+     "Kimmich"
+    ],
+    [
+     78,
+     "a",
+     "g",
+     "Suleiman",
+     "Ayaosi"
+    ]
+   ]
+  },
+  "liv": {
+   "h": "Liverpool",
+   "a": "Porto",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "#C8102E",
+    "#1E4DA1"
+   ],
+   "d": "Champions League · 9 Dec",
+   "st": [
+    55,
+    45,
+    21,
+    14,
+    6,
+    3
+   ],
+   "ev": [
+    [
+     16,
+     "h",
+     "y",
+     "Jacquet"
+    ],
+    [
+     39,
+     "a",
+     "y",
+     "Rosario"
+    ],
+    [
+     60,
+     "h",
+     "g",
+     "Wirtz",
+     "Barcola"
+    ],
+    [
+     64,
+     "h",
+     "y",
+     "Ngumoha"
+    ],
+    [
+     73,
+     "a",
+     "y",
+     "Kiwior"
+    ],
+    [
+     78,
+     "a",
+     "y",
+     "Costa"
+    ],
+    [
+     80,
+     "a",
+     "g",
+     "Pepe"
+    ],
+    [
+     89,
+     "a",
+     "g",
+     "Sainz"
+    ],
+    [
+     90,
+     "a",
+     "y",
+     "Sainz"
+    ],
+    [
+     90,
+     "h",
+     "y",
+     "Alisson"
+    ]
+   ]
+  },
+  "bvb": {
+   "h": "Dortmund",
+   "a": "Inter",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "#B8860B",
+    "#0068A8"
+   ],
+   "d": "Champions League · 9 Dec",
+   "st": [
+    57,
+    43,
+    7,
+    7,
+    4,
+    2
+   ],
+   "ev": [
+    [
+     42,
+     "a",
+     "y",
+     "Akanji"
+    ],
+    [
+     44,
+     "a",
+     "g",
+     "Dimarco",
+     "Lautaro Martinez"
+    ],
+    [
+     "45+3",
+     "h",
+     "y",
+     "Veerman"
+    ],
+    [
+     60,
+     "a",
+     "y",
+     "Josep Martinez"
+    ],
+    [
+     61,
+     "a",
+     "y",
+     "Barella"
+    ],
+    [
+     63,
+     "h",
+     "g",
+     "Guirassy",
+     "pen."
+    ],
+    [
+     "90+5",
+     "h",
+     "g",
+     "Beier",
+     "Silva"
+    ]
+   ]
+  },
+  "f1": {
+   "t": "Abu Dhabi GP",
+   "b": "6 Dec",
+   "n": "Sky Sports",
+   "u": "https://www.skysports.com/f1/news/15740/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+   "ev": [
+    [
+     "P1",
+     "Max Verstappen, Red Bull"
+    ],
+    [
+     "P2",
+     "Oscar Piastri, McLaren (+1.672)"
+    ],
+    [
+     "P3",
+     "Kimi Antonelli, Mercedes (+2.315)"
+    ],
+    [
+     "P4",
+     "George Russell, Mercedes"
+    ],
+    [
+     "P5",
+     "Lando Norris, McLaren (after a time penalty)"
+    ],
+    [
+     "Lap 1",
+     "Arvid Lindblad retires after contact with Pierre Gasly"
+    ],
+    [
+     "Lap 29",
+     "Antonelli passes Verstappen at Turn 9"
+    ],
+    [
+     "Lap 34",
+     "Verstappen stops again, switches to softs and rejoins seventh"
+    ],
+    [
+     "Lap 57",
+     "Verstappen passes Piastri at Turn 9 for the lead"
+    ]
+   ]
+  },
+  "kyr": {
+   "t": "Kyrgios returns",
+   "b": "12 Dec",
+   "n": "Grand Slam History",
+   "u": "https://www.grandslamhistory.com/",
+   "ev": [
+    [
+     "12 Dec",
+     "Nick Kyrgios is set to return from a doping ban at an inaugural state-versus-state competition in Melbourne"
+    ]
+   ]
+  },
+  "six": {
+   "t": "Six Kings Slam",
+   "b": "27–30 Dec",
+   "n": "Gulf News",
+   "u": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-postpones-six-kings-slam-tennis-tournament-to-december-over-logistical-challenges-1.500710836",
+   "ev": [
+    [
+     "Dates",
+     "The Riyadh exhibition moved from 21–24 October to 27–30 December 2026"
+    ],
+    [
+     "Reason",
+     "Organisers cited organisational and logistical challenges"
+    ]
+   ]
+  },
+  "mgp": {
+   "t": "Valencia test",
+   "b": "1 Dec",
+   "n": "Motorsport.com",
+   "u": "https://www.motorsport.com/motogp/news/fabio-quartararo-tops-valencia-test-on-honda-debut-as-motogps-new-850cc-era-begins/10879717/",
+   "ev": [
+    [
+     "Debut",
+     "The new 850cc Pirelli-shod bikes appear in public two days after the season ended at the same track"
+    ],
+    [
+     "Fastest",
+     "Fabio Quartararo tops the test on his Honda debut"
+    ],
+    [
+     "Farewell",
+     "Marc Marquez is set for his final MotoGP outing at the test"
+    ]
+   ]
+  }
+ },
+ "KEYS": {
+  "Football": [
+   "bar",
+   "ars",
+   "bay",
+   "liv",
+   "bvb"
+  ],
+  "F1": [
+   "f1",
+   "f1",
+   "f1"
+  ],
+  "Tennis": [
+   "kyr",
+   "six"
+  ],
+  "MotoGP": [
+   "mgp",
+   "mgp"
+  ]
+ }
+}

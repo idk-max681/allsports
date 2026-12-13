@@ -1,0 +1,3 @@
+{"matches":[
+ {"id":900101,"utcDate":"2027-01-10T19:45:00Z","status":"TIMED","homeTeam":{"name":"AS Roma","shortName":"Roma"},"awayTeam":{"name":"FC Internazionale Milano","shortName":"Inter"},"score":{"fullTime":{"home":null,"away":null}}},
+ {"id":900102,"utcDate":"2027-01-10T17:00:00Z","status":"SCHEDULED","homeTeam":{"name":"Juventus FC","shortName":"Juventus"},"awayTeam":{"name":"ACF Fiorentina","shortName":"Fiorentina"},"score":{"fullTime":{"home":null,"away":null}}}]}

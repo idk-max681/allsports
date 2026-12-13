@@ -1,0 +1,40 @@
+// Offline end-to-end test: mock data + mock writer -> update -> validate -> build.  Run: npm test
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import assert from 'node:assert/strict';
+import { build } from '../scripts/build.mjs';
+
+const copy = () => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'allsports-')); for (const f of fs.readdirSync('data')) fs.copyFileSync(path.join('data', f), path.join(d, f)); return d; };
+const run = (dir, env = {}) => spawnSync('node', ['scripts/update.mjs', '--mock'], { env: { ...process.env, DATA_DIR: dir, ...env }, encoding: 'utf8' });
+const rd = (d, f) => JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'));
+let n = 0; const ok = (m) => console.log(`PASS ${++n} ${m}`);
+
+// 1) normal run
+const d1 = copy(), before = rd(d1, 'articles.json').length;
+const r1 = run(d1); console.log(r1.stdout.trim().split('\n').map((l) => '   ' + l).join('\n'));
+assert.equal(r1.status, 0, r1.stderr);
+const a1 = rd(d1, 'articles.json');
+assert.equal(a1.length, before + 4); ok('4 new drafts added (3 matches + 1 Grand Prix)');
+const fresh = a1.slice(before);
+assert.ok(fresh.every((a) => a.ai && a.tr.en.t && a.tr.it.t && a.tr.it.b.length === 2 && a.sections.length === 1)); ok('each draft has English + Italian text, AI flag and a section');
+assert.ok(rd(d1, 'tables.json').tables.seriea.startsWith('Lazio 12 3 0|Roma 10 3 2')); ok('Serie A table refreshed from the data feed');
+const live = rd(d1, 'live.json'); const fx = rd(d1, 'fixtures.json');
+assert.equal(fx.source, 'football-data.org'); assert.equal(fx.comps.seriea.results.length, 2); assert.equal(fx.comps.seriea.fixtures.length, 2); assert.equal(fx.comps.ucl.results.length, 1);
+assert.deepEqual(fx.comps.seriea.fixtures[0].slice(1), ['Juventus', 'Fiorentina']); assert.equal(fx.comps.laliga.results.length > 0, true); ok('results and fixtures refreshed (Serie A: 2 results + 2 fixtures sorted by time; other competitions keep their old data)');
+const r1b = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 4); ok('second run adds nothing (no duplicates)');
+
+// 2) a writer that invents a number must be rejected
+const d2 = copy(), r2 = run(d2, { MOCK_BAD: '1' });
+assert.equal(rd(d2, 'articles.json').length, before); assert.match(r2.stdout, /REJECTED .*numbers not in the facts: 99999/); ok('invented number is rejected, nothing is added');
+
+// 3) build the site from the updated data
+const out = fs.mkdtempSync(path.join(os.tmpdir(), 'site-'));
+const res = build({ articles: a1, tables: rd(d1, 'tables.json'), live, fixtures: fx, home: { mode: 'auto' }, out });
+const html = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
+assert.equal(res.articles, before + 4);
+assert.ok(html.includes('Lazio 3-1 Napoli in Serie A') && html.includes('Australian Grand Prix: Test Driver One wins')); ok('site contains the new English articles');
+assert.ok(html.includes('vince Test Driver One')); ok('site contains the Italian versions');
+console.log(`\nAll ${n} checks passed. Site written to ${out}`);
+fs.writeFileSync('/tmp/last_site_dir.txt', out);

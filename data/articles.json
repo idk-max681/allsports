@@ -1,0 +1,1047 @@
+[
+ {
+  "id": "ucl",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Champions League",
+  "date": "2026-12-09",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "beIN Sports",
+   "url": "https://www.beinsports.com/en-nz/football/uefa-champions-league/articles/arsenal-2-4-real-madrid-mbappe-at-the-double-in-champions-league-epic-2026-12-09"
+  },
+  "extraSources": [
+   {
+    "name": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson"
+   },
+   {
+    "name": "Sportradar match data",
+    "url": ""
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Madrid rout Arsenal",
+    "p": "Two goals in the first four minutes and a Mbappé brace: Real Madrid win 4–2 at the Emirates and stay perfect after six games.",
+    "b": [
+     "Mbappé gave Real Madrid the lead after two minutes, set up by Yan Diomande, and Diomande made it 2–0 on four minutes.",
+     "Martin Ødegaard pulled one back for Arsenal on 13 minutes, but Mbappé made it 3–1 on 19 after a pass from Federico Valverde. Viktor Gyökeres headed Arsenal back to 3–2 before Jude Bellingham scored in first-half stoppage time to make it 4–2, the score at the break and at the end.",
+     "The win keeps Madrid perfect in the league phase after six games. Arsenal lost their first Champions League match of the season."
+    ]
+   },
+   "it": {
+    "t": "Il Real Madrid travolge l’Arsenal",
+    "p": "Due gol nei primi quattro minuti e una doppietta di Mbappé: il Real Madrid vince 4–2 all’Emirates e resta a punteggio pieno dopo sei partite.",
+    "b": [
+     "Mbappé ha portato in vantaggio il Real Madrid dopo due minuti, servito da Yan Diomande, e Diomande ha segnato il 2–0 al quarto minuto.",
+     "Martin Ødegaard ha riaperto la partita per l’Arsenal al 13’, ma Mbappé ha fatto 3–1 al 19’ su passaggio di Federico Valverde. Viktor Gyökeres ha riportato l’Arsenal sul 3–2 di testa, poi Jude Bellingham ha segnato nel recupero del primo tempo per il 4–2, risultato dell’intervallo e finale.",
+     "Con questa vittoria il Real Madrid resta a punteggio pieno nella fase a campionato dopo sei partite. Per l’Arsenal è la prima sconfitta stagionale in Champions League."
+    ]
+   }
+  }
+ },
+ {
+  "id": "abu",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2026-12-06",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/f1/news/15740/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+  },
+  "extraSources": [
+   {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/sport/max-verstappen-wins-season-ending-abu-dhabi-gp-1.500773290"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Verstappen wins the finale",
+    "p": "A move on Oscar Piastri on the penultimate lap decides Abu Dhabi. Newly crowned champion Kimi Antonelli takes third.",
+    "b": [
+     "Max Verstappen took the lead on the penultimate lap of the season finale, passing Oscar Piastri at Turn 9 and winning by 1.672 seconds. Kimi Antonelli, already crowned world champion, finished third for Mercedes.",
+     "Verstappen made a second stop on lap 34, switched to soft tyres and rejoined in seventh. Antonelli had passed him at Turn 9 on lap 29, but the fresh tyres let Verstappen work through the field and catch the two McLarens.",
+     "Lando Norris was given a time penalty after the race, which put him fifth behind George Russell. Arvid Lindblad retired on lap 1 after contact with Pierre Gasly. Verstappen said it was also his last race with engineer Gianpiero Lambiase."
+    ]
+   },
+   "it": {
+    "t": "Verstappen vince il finale",
+    "p": "Un sorpasso su Oscar Piastri al penultimo giro decide Abu Dhabi. Kimi Antonelli, appena laureato campione, chiude terzo.",
+    "b": [
+     "Max Verstappen ha preso il comando al penultimo giro del Gran Premio finale, superando Oscar Piastri alla curva 9 e vincendo con 1,672 secondi di vantaggio. Kimi Antonelli, già campione del mondo, ha chiuso terzo con la Mercedes.",
+     "Verstappen si è fermato una seconda volta al giro 34, ha montato le gomme soffici ed è rientrato in settima posizione. Antonelli lo aveva superato alla curva 9 al giro 29, ma le gomme fresche hanno permesso a Verstappen di risalire il gruppo e di raggiungere le due McLaren.",
+     "Dopo la gara Lando Norris ha ricevuto una penalità di tempo che lo ha fatto scendere al quinto posto, dietro a George Russell. Arvid Lindblad si è ritirato al primo giro dopo un contatto con Pierre Gasly. Verstappen ha detto che era anche la sua ultima gara con l’ingegnere Gianpiero Lambiase."
+    ]
+   }
+  }
+ },
+ {
+  "id": "val",
+  "sections": [
+   "motogp"
+  ],
+  "category": "MotoGP",
+  "date": "2026-12-01",
+  "art": "bike",
+  "bg": "#43207A",
+  "ai": true,
+  "source": {
+   "name": "Motorsport.com",
+   "url": "https://www.motorsport.com/motogp/news/fabio-quartararo-tops-valencia-test-on-honda-debut-as-motogps-new-850cc-era-begins/10879717/"
+  },
+  "extraSources": [
+   {
+    "name": "Motorbox",
+    "url": "https://www.motorbox.com/moto/sport/motogp/news/test-motogp-valencia-2026-le-prime-immagini-dei-piloti-con-le-nuove-moto"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "The 850cc era begins",
+    "p": "MotoGP’s new bikes make their public debut at Valencia two days after the season ends. Quartararo is fastest on his Honda debut.",
+    "b": [
+     "MotoGP’s new generation of 850cc, Pirelli-shod bikes made their public debut at the Valencia circuit on 1 December, two days after the 2026 season ended on the same track.",
+     "Fabio Quartararo was fastest on his first outing for Honda. The test also gave a first look at new rider line-ups, including Francesco Bagnaia on an Aprilia and Fabio Di Giannantonio on a KTM.",
+     "Teams also showed new aerodynamic ideas for 2027: Motorsport.com reports a complex front aero package on the Honda and a cooling duct on the KTM inspired by Formula 1."
+    ]
+   },
+   "it": {
+    "t": "Comincia l’era delle 850cc",
+    "p": "Le nuove moto della MotoGP debuttano in pubblico a Valencia due giorni dopo la fine della stagione. Quartararo è il più veloce al debutto con la Honda.",
+    "b": [
+     "La nuova generazione di moto MotoGP da 850cc con gomme Pirelli ha debuttato in pubblico sul circuito di Valencia l’1 dicembre, due giorni dopo la fine della stagione 2026 sullo stesso tracciato.",
+     "Fabio Quartararo è stato il più veloce alla sua prima uscita con la Honda. Il test ha mostrato anche i nuovi schieramenti dei piloti, tra cui Francesco Bagnaia su Aprilia e Fabio Di Giannantonio su KTM.",
+     "I team hanno presentato anche nuove idee aerodinamiche per il 2027: secondo Motorsport.com la Honda ha un pacchetto aerodinamico anteriore complesso e la KTM un condotto di raffreddamento ispirato alla Formula 1."
+    ]
+   }
+  }
+ },
+ {
+  "id": "bay",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Champions League",
+  "date": "2026-12-08",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar match data",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Slavia Prague stun Bayern with a 5–3 win in Munich",
+    "p": "Slavia scored three times before half-time and held on in a seven-goal match.",
+    "b": [
+     "Bayern Munich led after five minutes through Hiroki Ito, but Slavia Prague scored three times before the break: David Jurásek on 19, Oskar Kubiak on 40 and Jurásek again in first-half stoppage time.",
+     "Lennart Karl pulled one back four minutes into the second half, and Kubiak made it 4–2 on 64. Michael Olise made it 4–3 on 76, but Mubarak Suleiman answered two minutes later to make it 5–3.",
+     "The numbers were one-sided the other way: Bayern had 67% possession and 22 shots to Slavia’s seven, but Slavia put six of those seven on target."
+    ]
+   },
+   "it": {
+    "t": "Lo Slavia Praga sorprende il Bayern: 5–3 a Monaco",
+    "p": "Lo Slavia ha segnato tre volte prima dell’intervallo e ha resistito in una partita da sette gol.",
+    "b": [
+     "Il Bayern Monaco è passato in vantaggio dopo cinque minuti con Hiroki Ito, ma lo Slavia Praga ha segnato tre volte prima della pausa: David Jurásek al 19’, Oskar Kubiak al 40’ e ancora Jurásek nel recupero del primo tempo.",
+     "Lennart Karl ha accorciato quattro minuti dopo l’inizio della ripresa e Kubiak ha fatto 4–2 al 64’. Michael Olise ha segnato il 4–3 al 76’, ma Mubarak Suleiman ha risposto due minuti dopo per il 5–3.",
+     "I numeri dicevano il contrario: il Bayern ha avuto il 67% di possesso e 22 tiri contro i sette dello Slavia, ma lo Slavia ne ha messi in porta sei su sette."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ant",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2026-12-06",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "Dubicars",
+   "url": "https://www.dubicars.com/news/abu-dhabi-grand-prix-2026-results.html"
+  },
+  "extraSources": [
+   {
+    "name": "Sky Sports",
+    "url": "https://www.skysports.com/f1/news/15740/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Kimi Antonelli is the youngest world champion in F1 history",
+    "p": "The Mercedes driver clinched the 2026 title before the season finale.",
+    "b": [
+     "Kimi Antonelli clinched the 2026 world championship for Mercedes before the season finale. At 20 years, 2 months and 7 days he is the youngest champion in Formula 1 history, beating Sebastian Vettel’s 2010 record, and the first Italian champion in 73 years.",
+     "According to a season review, he finished the year on 442 points with 10 wins, 101 points clear of Max Verstappen, in a season run under all-new power unit, aerodynamic and chassis rules that Mercedes got right early.",
+     "In Abu Dhabi he led the early laps, but a slow stop dropped him back and he finished third on the podium."
+    ]
+   },
+   "it": {
+    "t": "Kimi Antonelli è il più giovane campione del mondo della storia della F1",
+    "p": "Il pilota Mercedes ha conquistato il titolo 2026 prima del Gran Premio finale.",
+    "b": [
+     "Kimi Antonelli ha conquistato il titolo mondiale 2026 con la Mercedes prima dell’ultima gara della stagione. A 20 anni, 2 mesi e 7 giorni è il più giovane campione della storia della Formula 1, battendo il record di Sebastian Vettel del 2010, e il primo campione italiano da 73 anni.",
+     "Secondo un riepilogo della stagione, ha chiuso l’anno con 442 punti e 10 vittorie, 101 punti davanti a Max Verstappen, in una stagione con regolamenti completamente nuovi per motore, aerodinamica e telaio che la Mercedes ha interpretato bene fin dall’inizio.",
+     "Ad Abu Dhabi ha condotto i primi giri, ma una sosta lenta lo ha fatto arretrare e ha chiuso terzo sul podio."
+    ]
+   }
+  }
+ },
+ {
+  "id": "mar",
+  "sections": [
+   "motogp"
+  ],
+  "category": "MotoGP",
+  "date": "2026-12-04",
+  "art": "bike",
+  "bg": "#43207A",
+  "ai": true,
+  "source": {
+   "name": "Motorsport.com",
+   "url": "https://au.motorsport.com/motogp/news/how-marc-marquez-shared-motogp-retirement-news-with-ducati/10880232/"
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Marc Marquez has told Ducati he is retiring",
+    "p": "Ducati has not yet contacted riders to replace him, says its team boss.",
+    "b": [
+     "Marc Marquez has told Ducati he is retiring from MotoGP, according to Motorsport.com. The report says he shared the news with the team before the first practice session of the Valencia Grand Prix.",
+     "The Valencia test on 1 December was described as his final outing. Ducati’s team boss said the team has not contacted riders to replace him, while Motorsport.com also asked whether Raúl Fernández could take the seat.",
+     "Marquez’s brother Alex rides for KTM in 2027 and shared a health update after the Valencia test."
+    ]
+   },
+   "it": {
+    "t": "Marc Marquez ha comunicato alla Ducati il ritiro",
+    "p": "La Ducati non ha ancora contattato piloti per sostituirlo, dice il suo responsabile di squadra.",
+    "b": [
+     "Marc Marquez ha comunicato alla Ducati che si ritira dalla MotoGP, secondo Motorsport.com. Il sito scrive che ha dato la notizia alla squadra prima della prima sessione di prove libere del Gran Premio di Valencia.",
+     "Il test di Valencia del 1° dicembre è stato descritto come la sua ultima uscita. Il responsabile della squadra Ducati ha detto che il team non ha contattato piloti per sostituirlo, mentre Motorsport.com si è chiesta se Raúl Fernández possa prendere il suo posto.",
+     "Il fratello Alex Marquez correrà con la KTM nel 2027 e ha dato un aggiornamento sulla sua salute dopo il test di Valencia."
+    ]
+   }
+  }
+ },
+ {
+  "id": "kyr",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-04",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "Grand Slam History",
+   "url": "https://www.grandslamhistory.com/"
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Nick Kyrgios set to return from his doping ban on 12 December",
+    "p": "He is due back at a new state-versus-state competition in Melbourne.",
+    "b": [
+     "Nick Kyrgios is set to return from his doping ban on 12 December at an inaugural state-versus-state competition in Melbourne, according to a Grand Slam History news summary dated 4 December.",
+     "The professional tours have no events this week, as the season is in its short offseason."
+    ]
+   },
+   "it": {
+    "t": "Nick Kyrgios pronto a rientrare il 12 dicembre dopo la squalifica per doping",
+    "p": "Tornerà in campo in una nuova competizione tra stati a Melbourne.",
+    "b": [
+     "Nick Kyrgios è pronto a rientrare il 12 dicembre dopo la squalifica per doping in una competizione inaugurale tra stati a Melbourne, secondo un riepilogo di notizie di Grand Slam History del 4 dicembre.",
+     "I circuiti professionistici questa settimana non hanno tornei, perché la stagione è nella sua breve pausa invernale."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rm",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Champions League",
+  "date": "2026-12-09",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "NOS",
+   "url": "https://nos.nl/artikel/2643115-real-madrid-overvleugelt-arsenal-en-is-zeker-van-achtste-finales-champions-league"
+  },
+  "extraSources": [
+   {
+    "name": "Sportradar match data",
+    "url": ""
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Real Madrid, perfect after six games, skip the playoff round",
+    "p": "The win at Arsenal makes them certain of a last-16 place.",
+    "b": [
+     "Real Madrid won their sixth Champions League game in a row by beating Arsenal 4–2, according to Dutch broadcaster NOS. The result makes them certain of a place in the last 16, and they skip the playoff round.",
+     "NOS’s table after Wednesday’s games has Madrid on top, followed by Barcelona and Paris Saint-Germain, with Bayern Munich in 18th place.",
+     "Barcelona beat Manchester City 2–1 on Tuesday, and Bayern lost 5–3 at home to Slavia Prague."
+    ]
+   },
+   "it": {
+    "t": "Il Real Madrid, a punteggio pieno dopo sei partite, salta lo spareggio",
+    "p": "La vittoria sull’Arsenal gli garantisce un posto agli ottavi.",
+    "b": [
+     "Il Real Madrid ha vinto la sesta partita consecutiva di Champions League battendo l’Arsenal 4–2, secondo l’emittente olandese NOS. Il risultato gli garantisce un posto agli ottavi di finale, saltando il turno di spareggio.",
+     "Nella classifica di NOS dopo le partite di mercoledì il Real è primo, seguito da Barcellona e Paris Saint-Germain, mentre il Bayern Monaco è diciottesimo.",
+     "Il Barcellona ha battuto il Manchester City 2–1 martedì e il Bayern ha perso 5–3 in casa con lo Slavia Praga."
+    ]
+   }
+  }
+ },
+ {
+  "id": "lam",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2026-12-06",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "Dubicars",
+   "url": "https://www.dubicars.com/news/abu-dhabi-grand-prix-2026-results.html"
+  },
+  "extraSources": [
+   {
+    "name": "Sky Sports",
+    "url": "https://www.skysports.com/f1/news/15740/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Verstappen’s Abu Dhabi win was his last race with engineer Lambiase",
+    "p": "He also dedicated the win to his uncle, who died that week.",
+    "b": [
+     "Max Verstappen dedicated his Abu Dhabi win to his uncle, who died earlier in the week, according to a season review on Dubicars.",
+     "It was also his final race with race engineer Gianpiero Lambiase, who is moving to McLaren. Verstappen said the mix of emotions made him want the win even more.",
+     "The win came after an overtake on Oscar Piastri on the penultimate lap."
+    ]
+   },
+   "it": {
+    "t": "La vittoria di Verstappen ad Abu Dhabi è stata l’ultima gara con l’ingegnere Lambiase",
+    "p": "Ha dedicato il successo allo zio, morto in settimana.",
+    "b": [
+     "Max Verstappen ha dedicato la vittoria di Abu Dhabi allo zio, morto all’inizio della settimana, secondo un riepilogo della stagione di Dubicars.",
+     "Era anche la sua ultima gara con l’ingegnere di pista Gianpiero Lambiase, che passa alla McLaren. Verstappen ha detto che l’insieme di emozioni gli ha fatto desiderare ancora di più la vittoria.",
+     "Il successo è arrivato dopo un sorpasso su Oscar Piastri al penultimo giro."
+    ]
+   }
+  }
+ },
+ {
+  "id": "mtn",
+  "sections": [
+   "motogp"
+  ],
+  "category": "MotoGP",
+  "date": "2026-12-04",
+  "art": "bike",
+  "bg": "#43207A",
+  "ai": true,
+  "source": {
+   "name": "Motorsport.com",
+   "url": "https://au.motorsport.com/motogp/news/jorge-martin-undergoes-surgery-after-2026-motogp-season/10880356/"
+  },
+  "extraSources": [
+   {
+    "name": "Motorsport.com",
+    "url": "https://au.motorsport.com/motogp/news/jorge-martin-concedes-i-was-never-the-fastest-rider-in-2026-motogp-season/10881244/"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Jorge Martin has surgery after the MotoGP season",
+    "p": "Metal plates were removed days after the final race.",
+    "b": [
+     "Jorge Martin had surgery just days after the end of the 2026 MotoGP season, Motorsport.com reports. Metal plates were removed from his body.",
+     "Martin, who is joining Yamaha, also said he was never the fastest rider in 2026, his second year with Aprilia, and explained why he could not match Marc Marquez and Marco Bezzecchi for outright pace."
+    ]
+   },
+   "it": {
+    "t": "Jorge Martin operato dopo la stagione MotoGP",
+    "p": "Le placche metalliche sono state rimosse pochi giorni dopo l’ultima gara.",
+    "b": [
+     "Jorge Martin è stato operato pochi giorni dopo la fine della stagione MotoGP 2026, riferisce Motorsport.com. Gli sono state rimosse placche metalliche dal corpo.",
+     "Martin, che passa alla Yamaha, ha anche detto di non essere mai stato il più veloce nel 2026, il suo secondo anno con l’Aprilia, spiegando perché non è riuscito a eguagliare Marc Marquez e Marco Bezzecchi in termini di velocità pura."
+    ]
+   }
+  }
+ },
+ {
+  "id": "wtt",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-02",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "World TeamTennis",
+   "url": "https://www.oursportscentral.com/services/releases/reimagined-world-team-tennis-to-relaunch-in-december-2026/n-6365169"
+  },
+  "extraSources": [
+   {
+    "name": "Fiend at Court",
+    "url": "https://fiendatcourt.com/tennis-beyond-the-headlines-december-7-2026/"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "World Team Tennis relaunches with a new city-based format",
+    "p": "The league returned in December with teams playing in major arenas.",
+    "b": [
+     "World Team Tennis relaunched in December with a format built around city-based teams and top-ranked players. Opening night was set for 2 December at Barclays Center in Brooklyn.",
+     "According to the league’s May announcement, teams play a home-and-away schedule in major-market arenas. A tennis roundup dated 7 December noted that no events were on the professional tours that week, but World Team Tennis was under way."
+    ]
+   },
+   "it": {
+    "t": "World Team Tennis riparte con un nuovo formato a squadre cittadine",
+    "p": "Il campionato è tornato a dicembre con squadre che giocano in grandi arene.",
+    "b": [
+     "World Team Tennis è ripartito a dicembre con un formato basato su squadre cittadine e giocatori di alto livello. La serata inaugurale era prevista il 2 dicembre al Barclays Center di Brooklyn.",
+     "Secondo l’annuncio della lega di maggio, le squadre giocano un calendario con partite in casa e in trasferta in arene delle grandi città. Un riepilogo tennistico del 7 dicembre notava che quella settimana non c’erano tornei nei circuiti professionistici, ma il World Team Tennis era in corso."
+    ]
+   }
+  }
+ },
+ {
+  "id": "six",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-11",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "Gulf News",
+   "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-postpones-six-kings-slam-tennis-tournament-to-december-over-logistical-challenges-1.500710836"
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Six Kings Slam moves to 27–30 December in Riyadh",
+    "p": "The exhibition was postponed from October for logistical reasons.",
+    "b": [
+     "The third edition of the Six Kings Slam, an exhibition tournament in Riyadh, has moved from 21–24 October to 27–30 December 2026.",
+     "Riyadh Season said the postponement was due to organisational and logistical challenges that could have affected the quality of the event and the spectators’ experience."
+    ]
+   },
+   "it": {
+    "t": "Il Six Kings Slam si sposta al 27–30 dicembre a Riad",
+    "p": "L’esibizione è stata rinviata da ottobre per motivi logistici.",
+    "b": [
+     "La terza edizione del Six Kings Slam, un torneo esibizione a Riad, è stata spostata dal 21–24 ottobre al 27–30 dicembre 2026.",
+     "Riyadh Season ha spiegato che il rinvio è dovuto a difficoltà organizzative e logistiche che avrebbero potuto compromettere la qualità dell’evento e l’esperienza degli spettatori."
+    ]
+   }
+  },
+  "dateLabel": "27–30 Dec"
+ },
+ {
+  "id": "ana",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Analysis",
+  "date": "2026-12-09",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "Sports Illustrated",
+   "url": "https://www.si.com/soccer/arsenal-player-ratings-vs-real-madrid-12-9-26"
+  },
+  "extraSources": [
+   {
+    "name": "Pain in the Arsenal",
+    "url": "https://paininthearsenal.com/arsenal-2-4-real-madrid-player-ratings-as-gunners-carved-open-in-six-goal-thriller"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Why Arsenal’s first half unravelled",
+    "p": "Two goals inside four minutes made them the first home side in Champions League history to fall 2–0 that fast. It was 4–2 at the break.",
+    "b": [
+     "Arsenal became the first home side in Champions League history to be 2–0 down inside the first four minutes, and they trailed 4–2 at half-time.",
+     "Defensively it was a poor night. Sports Illustrated notes that Arsenal had not conceded four goals in one match since losing 4–1 to Manchester City in April 2023, even though Real Madrid’s expected goals came in under two.",
+     "Arsenal’s manager made four changes from the team that drew 1–1 with Tottenham at the weekend. Gyökeres and Ødegaard scored, but Arsenal could not get back into the game after the break."
+    ]
+   },
+   "it": {
+    "t": "Perché il primo tempo dell’Arsenal è crollato",
+    "p": "Due gol nei primi quattro minuti ne hanno fatto la prima squadra di casa nella storia della Champions League a trovarsi sotto 2–0 così presto. All’intervallo era 4–2.",
+    "b": [
+     "L’Arsenal è stata la prima squadra di casa nella storia della Champions League a trovarsi sotto 2–0 nei primi quattro minuti, ed è andata al riposo sotto 4–2.",
+     "In difesa è stata una serata negativa: Sports Illustrated ricorda che l’Arsenal non subiva quattro gol in una partita dall’aprile 2023, quando perse 4–1 con il Manchester City, anche se i gol attesi del Real Madrid sono stati meno di due.",
+     "L’allenatore dell’Arsenal ha cambiato quattro giocatori rispetto alla squadra che aveva pareggiato 1–1 con il Tottenham nel fine settimana. Gyökeres e Ødegaard hanno segnato, ma l’Arsenal non è riuscito a rientrare in partita dopo l’intervallo."
+    ]
+   }
+  }
+ },
+ {
+  "id": "sa1",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar standings",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Lazio lead Serie A, with Roma, Inter and Milan three points behind",
+    "p": "Lazio are on 36 points after 14 games and unbeaten, ahead of three teams level on 33.",
+    "b": [
+     "Lazio are top of Serie A on 36 points from 14 games, with 11 wins, three draws and no defeats. Roma, Inter and AC Milan follow on 33 points, each with ten wins, three draws and one defeat.",
+     "Como are fifth on 29 and Frosinone sixth on 27, ahead of Juventus on 24. Napoli are ninth on 19. At the bottom, Parma have 8 points, with Udinese and Sassuolo on 9."
+    ]
+   },
+   "it": {
+    "t": "La Lazio comanda la Serie A, con Roma, Inter e Milan a tre punti",
+    "p": "La Lazio è a 36 punti dopo 14 giornate e imbattuta, davanti a tre squadre a quota 33.",
+    "b": [
+     "La Lazio è prima in Serie A con 36 punti in 14 partite: 11 vittorie, tre pareggi e nessuna sconfitta. Roma, Inter e Milan seguono a 33 punti, tutte con dieci vittorie, tre pareggi e una sconfitta.",
+     "Il Como è quinto a 29 e il Frosinone sesto a 27, davanti alla Juventus a 24. Il Napoli è nono a 19. In fondo, il Parma ha 8 punti, con Udinese e Sassuolo a 9."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pl1",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar standings",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Arsenal lead the Premier League; Manchester United are 19th",
+    "p": "Arsenal have 31 points, four clear of Manchester City, while United sit on 11.",
+    "b": [
+     "Arsenal are top of the Premier League on 31 points from 14 games. Manchester City are second on 27 and Liverpool third on 25, with Brighton fourth on 24 and Leeds fifth on 23.",
+     "At the other end, Manchester United are 19th on 11 points, with two wins from 14 games, and Crystal Palace are last on 8."
+    ]
+   },
+   "it": {
+    "t": "L’Arsenal comanda la Premier League, il Manchester United è 19º",
+    "p": "L’Arsenal ha 31 punti, quattro in più del Manchester City, mentre lo United è a quota 11.",
+    "b": [
+     "L’Arsenal è primo in Premier League con 31 punti in 14 partite. Il Manchester City è secondo a 27 e il Liverpool terzo a 25, con il Brighton quarto a 24 e il Leeds quinto a 23.",
+     "In fondo alla classifica il Manchester United è 19º con 11 punti e due vittorie in 14 partite, mentre il Crystal Palace è ultimo con 8."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ll1",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar standings",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Barcelona have won 15 of 16 and lead La Liga by eight points",
+    "p": "Real Madrid are second on 37 and Atlético Madrid third on 34.",
+    "b": [
+     "Barcelona are top of La Liga on 45 points, with 15 wins and one defeat from 16 games. Real Madrid are second on 37 and Atlético Madrid third on 34, with Real Betis fourth on 30.",
+     "Málaga are bottom on 5 points and have not won in 15 games."
+    ]
+   },
+   "it": {
+    "t": "Il Barcellona ha vinto 15 partite su 16 e comanda la Liga con otto punti di vantaggio",
+    "p": "Il Real Madrid è secondo a 37 e l’Atlético Madrid terzo a 34.",
+    "b": [
+     "Il Barcellona è primo in Liga con 45 punti: 15 vittorie e una sconfitta in 16 partite. Il Real Madrid è secondo a 37 e l’Atlético Madrid terzo a 34, con il Real Betis quarto a 30.",
+     "Il Malaga è ultimo con 5 punti e non vince da 15 partite."
+    ]
+   }
+  }
+ },
+ {
+  "id": "bl1",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar standings",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Dortmund top the Bundesliga by a point; Bayern are unbeaten",
+    "p": "Dortmund have 27 points, Bayern 26 and Leverkusen 25.",
+    "b": [
+     "Borussia Dortmund lead the Bundesliga with 27 points from 12 games. Bayern Munich are second on 26 and are the only unbeaten team, with seven wins and five draws. Bayer Leverkusen are third on 25 and Freiburg fourth on 24.",
+     "At the bottom, Borussia Mönchengladbach have 5 points and Union Berlin 7."
+    ]
+   },
+   "it": {
+    "t": "Il Dortmund è primo in Bundesliga per un punto, il Bayern è imbattuto",
+    "p": "Il Dortmund ha 27 punti, il Bayern 26 e il Leverkusen 25.",
+    "b": [
+     "Il Borussia Dortmund guida la Bundesliga con 27 punti in 12 partite. Il Bayern Monaco è secondo a 26 ed è l’unica squadra imbattuta, con sette vittorie e cinque pareggi. Il Bayer Leverkusen è terzo a 25 e il Friburgo quarto a 24.",
+     "In fondo il Borussia Mönchengladbach ha 5 punti e l’Union Berlino 7."
+    ]
+   }
+  }
+ },
+ {
+  "id": "l1",
+  "sections": [
+   "ligue1"
+  ],
+  "category": "Ligue 1",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar standings",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "PSG lead Ligue 1 by eight points",
+    "p": "PSG have 32 points; Marseille and Paris FC follow on 24.",
+    "b": [
+     "Paris Saint-Germain lead Ligue 1 on 32 points from 13 games, with ten wins, two draws and one defeat. Marseille and Paris FC are second and third on 24 points, ahead of Lyon and Monaco on 23.",
+     "Le Havre are last with 5 points and Angers are 17th with 8."
+    ]
+   },
+   "it": {
+    "t": "Il PSG comanda la Ligue 1 con otto punti di vantaggio",
+    "p": "Il PSG ha 32 punti, Marsiglia e Paris FC seguono a 24.",
+    "b": [
+     "Il Paris Saint-Germain guida la Ligue 1 con 32 punti in 13 partite: dieci vittorie, due pareggi e una sconfitta. Marsiglia e Paris FC sono secondo e terzo a 24, davanti a Lione e Monaco a 23.",
+     "Il Le Havre è ultimo con 5 punti e l’Angers è 17º con 8."
+    ]
+   }
+  }
+ },
+ {
+  "id": "bar",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Champions League",
+  "date": "2026-12-08",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar match data",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Barcelona edge Manchester City 2–1",
+    "p": "Haaland pulled one back, but Raphinha’s goal from an Olmo pass won it.",
+    "b": [
+     "Fermín López headed Barcelona in front on 34 minutes. Erling Haaland equalised with a header on 73, but Raphinha scored the winner five minutes later, set up by Dani Olmo.",
+     "Barcelona had 54% of the possession and 15 shots to City’s eight, with six on target against five. Elliot Anderson and Enzo Fernández were booked for City in the first half."
+    ]
+   },
+   "it": {
+    "t": "Il Barcellona batte il Manchester City 2–1",
+    "p": "Haaland pareggia, ma Raphinha decide con un gol su passaggio di Olmo.",
+    "b": [
+     "Fermín López ha portato in vantaggio il Barcellona di testa al 34’. Erling Haaland ha pareggiato di testa al 73’, ma Raphinha ha segnato il gol vittoria cinque minuti dopo, su passaggio di Dani Olmo.",
+     "Il Barcellona ha avuto il 54% di possesso e 15 tiri contro gli otto del City, con sei tiri in porta contro cinque. Elliot Anderson ed Enzo Fernández sono stati ammoniti nel primo tempo."
+    ]
+   }
+  }
+ },
+ {
+  "id": "liv",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Champions League",
+  "date": "2026-12-09",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar match data",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Porto win at Liverpool with two late goals",
+    "p": "Wirtz gave Liverpool the lead on 60 minutes, but Porto scored on 80 and 89.",
+    "b": [
+     "Florian Wirtz put Liverpool ahead on 60 minutes after a pass from Bradley Barcola. Pepe equalised on 80 and Borja Sainz scored the winner on 89, four minutes after coming on as a substitute.",
+     "Liverpool had 55% of the ball and 21 shots to Porto’s 14, with six on target against three. Three Liverpool players and four from Porto were booked."
+    ]
+   },
+   "it": {
+    "t": "Il Porto vince a Liverpool con due gol nel finale",
+    "p": "Wirtz porta avanti il Liverpool al 60’, ma il Porto segna all’80’ e all’89’.",
+    "b": [
+     "Florian Wirtz ha portato in vantaggio il Liverpool al 60’ su passaggio di Bradley Barcola. Pepe ha pareggiato all’80’ e Borja Sainz ha segnato il gol vittoria all’89’, quattro minuti dopo essere entrato.",
+     "Il Liverpool ha avuto il 55% di possesso e 21 tiri contro i 14 del Porto, con sei tiri in porta contro tre. Tre giocatori del Liverpool e quattro del Porto sono stati ammoniti."
+    ]
+   }
+  }
+ },
+ {
+  "id": "bvb",
+  "sections": [
+   "ucl"
+  ],
+  "category": "Champions League",
+  "date": "2026-12-09",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "Sportradar match data",
+   "url": ""
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Dortmund beat Inter 2–1 with a goal in the fifth minute of stoppage time",
+    "p": "Guirassy equalised from the penalty spot before Beier scored the winner.",
+    "b": [
+     "Federico Dimarco put Inter ahead on 44 minutes after a pass from Lautaro Martínez. Serhou Guirassy equalised from the penalty spot on 63, and Maximilian Beier scored the winner in the fifth minute of stoppage time, set up by Fábio Silva.",
+     "Dortmund had 57% of the possession. Each side had seven shots, four of Dortmund’s on target against two of Inter’s."
+    ]
+   },
+   "it": {
+    "t": "Il Dortmund batte l’Inter 2–1 con un gol nel quinto minuto di recupero",
+    "p": "Guirassy pareggia su rigore, poi Beier segna il gol vittoria.",
+    "b": [
+     "Federico Dimarco ha portato in vantaggio l’Inter al 44’ su passaggio di Lautaro Martínez. Serhou Guirassy ha pareggiato su rigore al 63’ e Maximilian Beier ha segnato il gol vittoria al quinto minuto di recupero, su assist di Fábio Silva.",
+     "Il Dortmund ha avuto il 57% di possesso. Entrambe le squadre hanno tirato sette volte, con quattro tiri in porta per il Dortmund contro due dell’Inter."
+    ]
+   }
+  }
+ },
+ {
+  "id": "el1",
+  "sections": [
+   "uel"
+  ],
+  "category": "Europa League",
+  "date": "2026-12-10",
+  "art": "stadium",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "UEFA.com",
+   "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
+  },
+  "extraSources": [
+   {
+    "name": "AlphaNews",
+    "url": "https://en.alphanews.live/sports/europa-league-real-sociedad-pulled-off-a-major-upset-against-a-tough-torrense-team-omonia-in-27th-place-video/"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Milan beat Sunderland and Benfica win in Europa League matchday 6",
+    "p": "Six teams have secured places in the knockout phase.",
+    "b": [
+     "According to UEFA, a Gonçalo Ramos strike helped AC Milan beat Sunderland on 10 December, while Vangelis Pavlidis got Benfica’s win over OFI Crete under way. Bournemouth were finally beaten, UEFA notes, but are already through.",
+     "Bournemouth, Juventus, Leverkusen, Benfica, Ferencváros and N.E.C. Nijmegen secured knockout-phase places on the night. The league phase ends on 28 January 2027."
+    ]
+   },
+   "it": {
+    "t": "Il Milan batte il Sunderland e il Benfica vince nella sesta giornata di Europa League",
+    "p": "Sei squadre si sono assicurate un posto nella fase a eliminazione diretta.",
+    "b": [
+     "Secondo la UEFA, un gol di Gonçalo Ramos ha aiutato il Milan a battere il Sunderland il 10 dicembre, mentre Vangelis Pavlidis ha aperto la vittoria del Benfica sull’OFI Creta. Il Bournemouth è stato finalmente battuto, nota la UEFA, ma è già qualificato.",
+     "Bournemouth, Juventus, Leverkusen, Benfica, Ferencváros e N.E.C. Nijmegen hanno ottenuto nella serata un posto nella fase a eliminazione diretta. La fase a campionato termina il 28 gennaio 2027."
+    ]
+   }
+  }
+ },
+ {
+  "id": "el2",
+  "sections": [
+   "uel"
+  ],
+  "category": "Europa League",
+  "date": "2026-12-10",
+  "art": "stadium",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "AlphaNews",
+   "url": "https://en.alphanews.live/sports/europa-league-real-sociedad-pulled-off-a-major-upset-against-a-tough-torrense-team-omonia-in-27th-place-video/"
+  },
+  "extraSources": [
+   {
+    "name": "UEFA.com",
+    "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Juventus rout Hapoel Beer-Sheva 5–1 in the Europa League",
+    "p": "Celtic won 3–2 at Omonia and Hoffenheim beat Anderlecht 4–1 on the same night.",
+    "b": [
+     "Juventus won 5–1 at Hapoel Be’er Sheva on 10 December and secured a place in the knockout phase of the Europa League, according to UEFA and AlphaNews.",
+     "Other results that night: Omonia 2–3 Celtic, Anderlecht 1–4 Hoffenheim, Jagiellonia 2–2 Crystal Palace and AZ Alkmaar 1–0 Sturm Graz."
+    ]
+   },
+   "it": {
+    "t": "La Juventus travolge l’Hapoel Be’er Sheva 5–1 in Europa League",
+    "p": "Nella stessa serata il Celtic ha vinto 3–2 sul campo dell’Omonia e l’Hoffenheim ha battuto l’Anderlecht 4–1.",
+    "b": [
+     "La Juventus ha vinto 5–1 sul campo dell’Hapoel Be’er Sheva il 10 dicembre e si è assicurata un posto nella fase a eliminazione diretta dell’Europa League, secondo UEFA e AlphaNews.",
+     "Altri risultati della serata: Omonia–Celtic 2–3, Anderlecht–Hoffenheim 1–4, Jagiellonia–Crystal Palace 2–2 e AZ Alkmaar–Sturm Graz 1–0."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ec1",
+  "sections": [
+   "uecl"
+  ],
+  "category": "Conference League",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "UEFA.com",
+   "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/"
+  },
+  "extraSources": [
+   {
+    "name": "UEFA.com (dates and final)",
+    "url": "https://www.uefa.com/uefaconferenceleague/news/02a6-20d57d15f093-a90cf54c928f-1000--2026-27-conference-league-teams-dates-draws-format-final/"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Conference League heads for an 18-game finale on 17 December",
+    "p": "Ajax need a win after losing at Sint-Truidense, and Getafe are 25th.",
+    "b": [
+     "The league phase of the Conference League ends on 17 December with 18 simultaneous games. Ajax lost at Sint-Truidense on matchday 5, so they realistically need a win to reach the top eight, while 25th-placed Getafe need points to avoid elimination, UEFA says.",
+     "The final will be played at Beşiktaş Park in Istanbul on 2 June 2027."
+    ]
+   },
+   "it": {
+    "t": "La Conference League verso il gran finale di 18 partite il 17 dicembre",
+    "p": "L’Ajax ha bisogno di una vittoria dopo la sconfitta a Sint-Truidense e il Getafe è 25º.",
+    "b": [
+     "La fase a campionato della Conference League termina il 17 dicembre con 18 partite in contemporanea. L’Ajax ha perso a Sint-Truidense alla quinta giornata e ha realisticamente bisogno di una vittoria per entrare tra le prime otto, mentre il Getafe, 25º, ha bisogno di punti per evitare l’eliminazione, dice la UEFA.",
+     "La finale si giocherà al Beşiktaş Park di Istanbul il 2 giugno 2027."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ec2",
+  "sections": [
+   "uecl"
+  ],
+  "category": "Conference League",
+  "date": "2026-11-26",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "UEFA.com",
+   "url": "https://www.uefa.com/uefaconferenceleague/news/02ab-222a90fb4a54-c9b21edef3d8-1000--uefa-conference-league-matchday-4-highlights-and-round-up-a/"
+  },
+  "extraSources": [
+   {
+    "name": "UEFA.com (matchday 3)",
+    "url": "https://www.uefa.com/uefaconferenceleague/news/02ab-220049e7e20f-44ef5f39bc84-1000--uefa-conference-league-matchday-3-highlights-and-round-up/"
+   },
+   {
+    "name": "Football Web Pages",
+    "url": "https://www.footballwebpages.co.uk/uefa-conference-league"
+   }
+  ],
+  "tr": {
+   "en": {
+    "t": "Monaco were the only perfect team after four Conference League rounds",
+    "p": "Brighton and Ajax both won big on matchday 4.",
+    "b": [
+     "After matchday 4 on 26 November, Monaco were the only side in the Conference League with a 100% record, UEFA reports. Brighton and Ajax both won big that night.",
+     "On matchday 3, Ajax had won 6–1 at Midtjylland and Brighton had won 1–0 at Getafe."
+    ]
+   },
+   "it": {
+    "t": "Il Monaco era l’unica squadra a punteggio pieno dopo quattro turni di Conference League",
+    "p": "Brighton e Ajax hanno entrambe vinto largo alla quarta giornata.",
+    "b": [
+     "Dopo la quarta giornata del 26 novembre il Monaco era l’unica squadra della Conference League a punteggio pieno, riferisce la UEFA. Brighton e Ajax hanno entrambe vinto largo quella sera.",
+     "Alla terza giornata l’Ajax aveva vinto 6–1 sul campo del Midtjylland e il Brighton 1–0 a Getafe."
+    ]
+   }
+  }
+ },
+ {
+  "id": "tm1",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-11-18",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11715/13613290/transfer-news-your-premier-league-clubs-unfinished-business-ahead-of-january-window"
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "The January transfer window opens on 1 January and closes on 1 February",
+    "p": "Premier League clubs are already planning; Arsenal still want a marquee forward.",
+    "b": [
+     "The winter transfer window for Premier League clubs opens on 1 January 2027 and closes on 1 February at 11pm, according to Sky Sports.",
+     "Sky’s club-by-club guide says Arsenal failed to land a marquee forward in the summer and it remains a big objective. Hull City, who recruited heavily, expect a quieter window, and Leeds are happy with their squad but open to opportunities."
+    ]
+   },
+   "it": {
+    "t": "La finestra di gennaio apre l’1 gennaio e chiude l’1 febbraio",
+    "p": "I club di Premier League pianificano già: l’Arsenal cerca ancora un attaccante di primo piano.",
+    "b": [
+     "La finestra invernale di mercato per i club di Premier League apre l’1 gennaio 2027 e chiude l’1 febbraio alle 23, secondo Sky Sports.",
+     "La guida di Sky club per club dice che l’Arsenal non è riuscito a prendere un grande attaccante in estate e che resta un obiettivo importante. L’Hull City, che ha investito molto, si aspetta una finestra più tranquilla, e il Leeds è soddisfatto della rosa ma aperto alle opportunità."
+    ]
+   }
+  }
+ },
+ {
+  "id": "tm2",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "Goal",
+   "url": "https://www.goal.com/en-gb/transfer-news"
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Reports link Milan with Endrick and Arsenal with Fresneda",
+    "p": "Goal’s roundup lists January targets; none of the moves is confirmed.",
+    "b": [
+     "Goal reports that AC Milan have identified Real Madrid’s Endrick as their primary target for January, and separately that Endrick has told Real Madrid he wants to leave in the winter window. These are reports, not confirmed deals.",
+     "The same roundup says Brentford have contacted Slavia Prague about midfielder Wiktor Nowak, Chelsea are looking at Como centre-back Jacobo Ramón, and Arsenal have opened talks with representatives of Sporting right-back Ivan Fresneda."
+    ]
+   },
+   "it": {
+    "t": "Indiscrezioni: il Milan su Endrick, l’Arsenal su Fresneda",
+    "p": "La rassegna di Goal elenca obiettivi per gennaio: nessuna operazione è confermata.",
+    "b": [
+     "Goal riferisce che il Milan ha individuato Endrick del Real Madrid come obiettivo principale per gennaio e, a parte, che Endrick ha comunicato al Real Madrid di voler partire nella finestra invernale. Sono indiscrezioni, non trattative confermate.",
+     "La stessa rassegna dice che il Brentford ha contattato lo Slavia Praga per il centrocampista Wiktor Nowak, il Chelsea guarda al difensore del Como Jacobo Ramón e l’Arsenal ha aperto contatti con i rappresentanti del terzino dello Sporting Ivan Fresneda."
+    ]
+   }
+  }
+ },
+ {
+  "id": "tm3",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-11",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "Sports Illustrated",
+   "url": "https://www.si.com/soccer/seven-transfer-sagas-to-watch-ahead-2027-january-window"
+  },
+  "extraSources": [],
+  "tr": {
+   "en": {
+    "t": "Julián Álvarez and Folarin Balogun: summer sagas that could return in January",
+    "p": "Sports Illustrated lists unresolved stories from the summer window.",
+    "b": [
+     "Sports Illustrated’s look ahead to January says the saga of the summer was Julián Álvarez: Diego Simeone refused to let him leave for Barcelona and the window closed without a resolution.",
+     "It also asks whether Folarin Balogun stays at Monaco or revives his original transfer plans in January."
+    ]
+   },
+   "it": {
+    "t": "Julián Álvarez e Folarin Balogun: le telenovele d’estate che potrebbero tornare a gennaio",
+    "p": "Sports Illustrated elenca le storie rimaste aperte dopo il mercato estivo.",
+    "b": [
+     "Lo sguardo di Sports Illustrated a gennaio dice che la telenovela dell’estate è stata Julián Álvarez: Diego Simeone non ha lasciato partire l’attaccante per il Barcellona e la finestra si è chiusa senza una soluzione.",
+     "Il testo si chiede anche se Folarin Balogun resti al Monaco o rilanci a gennaio i suoi piani di trasferimento originali."
+    ]
+   }
+  },
+  "dateLabel": "2026/27"
+ }
+]

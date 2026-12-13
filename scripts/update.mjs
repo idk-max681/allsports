@@ -1,0 +1,85 @@
+// Hourly updater: pulls data, refreshes tables and live scores, drafts new articles with Gemini.
+// Nothing is published here: the workflow opens a pull request and a person merges it.
+import fs from 'node:fs';
+import path from 'node:path';
+import { getJSON, sleep, MOCK, writeArticle, validateArticleText } from './lib.mjs';
+
+const DIR = process.env.DATA_DIR || 'data';
+const cfg = JSON.parse(fs.readFileSync(process.env.CONFIG || 'config/config.json', 'utf8'));
+const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
+const comps = cfg.competitions.filter((c) => !only.length || only.includes(c.code));
+const rd = (f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
+const wr = (f, o) => fs.writeFileSync(path.join(DIR, f), JSON.stringify(o, null, 1) + '\n');
+const articles = rd('articles.json'), tables = rd('tables.json'), live = rd('live.json');
+const have = new Set(articles.map((a) => a.id));
+const iso = (d) => d.toISOString().slice(0, 10);
+const now = new Date(), from = iso(new Date(now - 2 * 864e5)), from8 = iso(new Date(now - 8 * 864e5)), to = iso(now), to10 = iso(new Date(+now + 10 * 864e5));
+const fx = rd('fixtures.json'), fxNew = {}; // per competition: results of the last 8 days and fixtures of the next 10
+const nm = (t) => t.shortName || t.name, utc = (d) => d.slice(0, 16);
+const FD = 'https://api.football-data.org/v4';
+const fdHeaders = { 'X-Auth-Token': process.env.FOOTBALL_DATA_KEY || '' };
+const log = [];
+const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+const color = (s) => `hsl(${hue(s)} 55% 38%)`;
+
+const candidates = [], finished = [];
+for (const c of comps) {
+  try {
+    const st = await getJSON(`${FD}/competitions/${c.code}/standings`, { headers: fdHeaders, fixture: `fd-standings-${c.code}` });
+    const table = st.standings?.find((s) => s.type === 'TOTAL')?.table;
+    if (c.table && table?.length) {
+      const rows = table.map((r) => `${r.team.shortName || r.team.name} ${r.won} ${r.draw} ${r.lost}`).join('|');
+      if (tables.tables[c.section] !== rows) { tables.tables[c.section] = rows; tables.asOf = to; log.push(`table updated: ${c.name}`); }
+    }
+    if (!MOCK) await sleep(cfg.footballDataDelayMs);
+    const m = await getJSON(`${FD}/competitions/${c.code}/matches?status=FINISHED&dateFrom=${from8}&dateTo=${to}`, { headers: fdHeaders, fixture: `fd-matches-${c.code}` });
+    const box = (fxNew[c.section] = { results: [], fixtures: [] });
+    for (const x of m.matches || []) {
+      const hg = x.score?.fullTime?.home, ag = x.score?.fullTime?.away;
+      if (hg == null || ag == null) continue;
+      box.results.push([utc(x.utcDate), nm(x.homeTeam), hg, ag, nm(x.awayTeam)]);
+      if (x.utcDate.slice(0, 10) < from) continue; // only the last 2 days become article candidates
+      const f = { type: 'match', id: `fd-${x.id}`, competition: c.name, section: c.section, date: x.utcDate.slice(0, 10), home: nm(x.homeTeam), away: nm(x.awayTeam), homeGoals: hg, awayGoals: ag, halfTime: x.score?.halfTime };
+      finished.push(f); if (!have.has(f.id)) candidates.push({ facts: f, score: hg + ag });
+    }
+    if (!MOCK) await sleep(cfg.footballDataDelayMs);
+    const u = await getJSON(`${FD}/competitions/${c.code}/matches?status=SCHEDULED,TIMED&dateFrom=${to}&dateTo=${to10}`, { headers: fdHeaders, fixture: `fd-fixtures-${c.code}` });
+    for (const x of u.matches || []) box.fixtures.push([utc(x.utcDate), nm(x.homeTeam), nm(x.awayTeam)]);
+    if (!MOCK) await sleep(cfg.footballDataDelayMs);
+  } catch (e) { log.push(`WARNING ${c.name}: ${e.message}`); }
+}
+if (cfg.f1 && !only.length) {
+  try {
+    const j = await getJSON('https://api.jolpi.ca/ergast/f1/current/last/results.json', { fixture: 'f1-last' });
+    const r = j.MRData?.RaceTable?.Races?.[0];
+    if (r && !have.has(`f1-${r.season}-${r.round}`)) candidates.push({ score: 100, facts: { type: 'f1', id: `f1-${r.season}-${r.round}`, season: r.season, round: r.round, raceName: r.raceName, circuit: r.Circuit?.circuitName, date: r.date,
+      results: r.Results.slice(0, 10).map((x) => ({ position: x.position, driver: `${x.Driver.givenName} ${x.Driver.familyName}`, team: x.Constructor.name, time: x.Time?.time || x.status })) } });
+  } catch (e) { log.push(`WARNING F1: ${e.message}`); }
+}
+
+// ---- results + fixtures shown on the home panel, the league pages and the Results / Fixtures pages
+for (const [sec, box] of Object.entries(fxNew)) { // keep the old data of a competition whose request failed
+  if (!box.results.length && !box.fixtures.length) continue;
+  fx.comps[sec] = { results: box.results.sort((p, q) => (p[0] < q[0] ? 1 : -1)), fixtures: box.fixtures.sort((p, q) => (p[0] < q[0] ? -1 : 1)) };
+}
+if (Object.keys(fxNew).length) { fx.asOf = now.toISOString().slice(0, 16); fx.source = 'football-data.org'; log.push(`results and fixtures updated (${Object.keys(fxNew).join(', ')})`); }
+
+// ---- draft new articles (most interesting first, limited per run to stay inside the free quota)
+let added = 0;
+for (const c of candidates.sort((a, b) => b.score - a.score)) {
+  if (added >= cfg.maxArticlesPerRun) break;
+  const f = c.facts;
+  try {
+    const tr = await writeArticle(f, cfg.languages, cfg);
+    const errs = validateArticleText(tr, f);
+    if (errs.length) { log.push(`REJECTED ${f.id}: ${errs.join('; ')}`); continue; }
+    const f1 = f.type === 'f1';
+    articles.push({ id: f.id, sections: [f1 ? 'f1' : f.section], category: f1 ? 'Formula 1' : f.competition, date: f.date, art: f1 ? 'car' : 'stadium', bg: f1 ? '#7A2A0B' : '#0F5B3E', ai: true,
+      source: f1 ? { name: 'Jolpica F1 API', url: 'https://api.jolpi.ca' } : { name: 'football-data.org', url: 'https://www.football-data.org' }, extraSources: [], generated: new Date().toISOString(), tr });
+    log.push(`DRAFT ${f.id}`); added++;
+    if (!MOCK) await sleep(6000); // stay under free-tier requests per minute
+  } catch (e) { log.push(`WARNING ${f.id}: ${e.message}`); }
+}
+wr('articles.json', articles); wr('tables.json', tables); wr('live.json', live); wr('fixtures.json', fx);
+console.log(log.join('\n') || 'nothing to do');
+if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '### Update\n' + log.map((l) => `- ${l}`).join('\n') + '\n');

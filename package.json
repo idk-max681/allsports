@@ -1,0 +1,7 @@
+{
+  "name": "allsports-auto",
+  "private": true,
+  "type": "module",
+  "scripts": { "update": "node scripts/update.mjs", "build": "node scripts/build.mjs", "test": "node test/run.mjs" },
+  "engines": { "node": ">=20" }
+}
