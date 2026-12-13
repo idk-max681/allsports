@@ -1,0 +1,34 @@
+name: Update articles (hourly drafts)
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: update-articles
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Offline self-test (mock data, no network)
+        run: npm test
+      - name: Fetch data and draft new articles
+        run: node scripts/update.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+      - name: Open or update the pull request (this is where a person approves)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/update
+          add-paths: data/**
+          commit-message: 'Draft articles and data refresh'
+          title: 'Nuove bozze di articoli da approvare'
+          body: |
+            Bozze scritte dall'AI a partire dai dati ufficiali, più classifiche e risultati aggiornati.
+            Se vanno bene, fai Merge: il sito si aggiorna da solo.
