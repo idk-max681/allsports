@@ -1,901 +1,984 @@
 {
-"asOf": "2026-12-12T15:20",
-"tAsOf": "2026-12-11",
-"source": "Sportradar",
-"comps": {
-"seriea": {
-"results": [
-[
-"2026-12-05T14:00",
-"Monza",
-2,
-0,
-"Como"
-],
-[
-"2026-12-05T17:00",
-"Frosinone",
-4,
-4,
-"Inter"
-],
-[
-"2026-12-05T19:45",
-"Napoli",
-0,
-1,
-"Lecce"
-],
-[
-"2026-12-06T11:30",
-"Genoa",
-2,
-2,
-"Torino"
-],
-[
-"2026-12-06T14:00",
-"Lazio",
-2,
-2,
-"Atalanta"
-],
-[
-"2026-12-06T17:00",
-"Juventus",
-4,
-0,
-"Udinese"
-],
-[
-"2026-12-06T19:45",
-"Milan",
-1,
-0,
-"Parma"
-],
-[
-"2026-12-07T17:30",
-"Venezia",
-2,
-1,
-"Sassuolo"
-],
-[
-"2026-12-07T19:45",
-"Fiorentina",
-3,
-1,
-"Cagliari"
-],
-[
-"2026-12-11T19:45",
-"Udinese",
-2,
-3,
-"Frosinone"
-]
-],
-"fixtures": [
-[
-"2026-12-12T17:00",
-"Lecce",
-"Sassuolo"
-],
-[
-"2026-12-12T19:45",
-"Como",
-"Bologna"
-],
-[
-"2026-12-13T11:30",
-"Lazio",
-"Roma"
-],
-[
-"2026-12-13T14:00",
-"Inter",
-"Torino"
-],
-[
-"2026-12-13T17:00",
-"Parma",
-"Fiorentina"
-],
-[
-"2026-12-13T19:45",
-"Napoli",
-"Milan"
-],
-[
-"2026-12-14T17:30",
-"Atalanta",
-"Genoa"
-],
-[
-"2026-12-14T19:45",
-"Juventus",
-"Monza"
-],
-[
-"2026-12-18T17:30",
-"Frosinone",
-"Lazio"
-],
-[
-"2026-12-18T19:45",
-"Lecce",
-"Inter"
-]
-]
-},
-"premier": {
-"results": [
-[
-"2026-12-05T12:30",
-"Chelsea",
-3,
-0,
-"Liverpool"
-],
-[
-"2026-12-05T15:00",
-"Aston Villa",
-3,
-3,
-"Crystal Palace"
-],
-[
-"2026-12-05T15:00",
-"Bournemouth",
-0,
-2,
-"Hull City"
-],
-[
-"2026-12-05T15:00",
-"Leeds",
-2,
-1,
-"Ipswich"
-],
-[
-"2026-12-05T16:35",
-"Man United",
-3,
-1,
-"Coventry"
-],
-[
-"2026-12-05T17:30",
-"Nott’m Forest",
-0,
-0,
-"Brighton"
-],
-[
-"2026-12-05T20:00",
-"Brentford",
-1,
-1,
-"Man City"
-],
-[
-"2026-12-06T14:00",
-"Everton",
-2,
-2,
-"Fulham"
-],
-[
-"2026-12-06T14:00",
-"Newcastle",
-0,
-1,
-"Sunderland"
-],
-[
-"2026-12-06T16:30",
-"Tottenham",
-1,
-1,
-"Arsenal"
-]
-],
-"fixtures": [
-[
-"2026-12-12T17:30",
-"Man City",
-"Chelsea"
-],
-[
-"2026-12-13T14:00",
-"Arsenal",
-"Bournemouth"
-],
-[
-"2026-12-13T14:00",
-"Brighton",
-"Everton"
-],
-[
-"2026-12-13T14:00",
-"Sunderland",
-"Nott’m Forest"
-],
-[
-"2026-12-13T16:30",
-"Coventry",
-"Aston Villa"
-],
-[
-"2026-12-13T19:00",
-"Crystal Palace",
-"Man United"
-],
-[
-"2026-12-14T20:00",
-"Hull City",
-"Tottenham"
-],
-[
-"2026-12-19T12:30",
-"Brentford",
-"Newcastle"
-],
-[
-"2026-12-19T15:00",
-"Bournemouth",
-"Coventry"
-],
-[
-"2026-12-19T15:00",
-"Leeds",
-"Fulham"
-],
-[
-"2026-12-19T15:00",
-"Man City",
-"Hull City"
-],
-[
-"2026-12-19T17:30",
-"Liverpool",
-"Tottenham"
-]
-]
-},
-"laliga": {
-"results": [
-[
-"2026-12-05T13:00",
-"Racing Santander",
-1,
-2,
-"Deportivo"
-],
-[
-"2026-12-05T15:15",
-"Rayo Vallecano",
-2,
-1,
-"Levante"
-],
-[
-"2026-12-05T17:30",
-"Villarreal",
-3,
-1,
-"Real Sociedad"
-],
-[
-"2026-12-05T20:00",
-"Barcelona",
-4,
-1,
-"Celta Vigo"
-],
-[
-"2026-12-06T13:00",
-"Osasuna",
-2,
-0,
-"Elche"
-],
-[
-"2026-12-06T15:15",
-"Athletic Club",
-1,
-1,
-"Real Madrid"
-],
-[
-"2026-12-06T17:30",
-"Getafe",
-0,
-3,
-"Valencia"
-],
-[
-"2026-12-06T20:00",
-"Atlético Madrid",
-5,
-6,
-"Real Betis"
-],
-[
-"2026-12-07T20:00",
-"Sevilla",
-6,
-1,
-"Málaga"
-],
-[
-"2026-12-11T20:00",
-"Elche",
-0,
-0,
-"Sevilla"
-],
-[
-"2026-12-12T13:00",
-"Levante",
-3,
-3,
-"Alavés"
-]
-],
-"fixtures": [
-[
-"2026-12-12T17:30",
-"Málaga",
-"Barcelona"
-],
-[
-"2026-12-12T20:00",
-"Real Betis",
-"Racing Santander"
-],
-[
-"2026-12-13T13:00",
-"Atlético Madrid",
-"Valencia"
-],
-[
-"2026-12-13T15:15",
-"Deportivo",
-"Athletic Club"
-],
-[
-"2026-12-13T17:30",
-"Real Sociedad",
-"Getafe"
-],
-[
-"2026-12-13T20:00",
-"Real Madrid",
-"Osasuna"
-],
-[
-"2026-12-14T20:00",
-"Espanyol",
-"Celta Vigo"
-],
-[
-"2026-12-19T13:00",
-"Sevilla",
-"Racing Santander"
-],
-[
-"2026-12-19T15:15",
-"Valencia",
-"Espanyol"
-],
-[
-"2026-12-19T17:30",
-"Osasuna",
-"Villarreal"
-],
-[
-"2026-12-19T20:00",
-"Barcelona",
-"Real Sociedad"
-]
-]
-},
-"bundesliga": {
-"results": [
-[
-"2026-12-04T19:30",
-"Bayern Munich",
-1,
-0,
-"Paderborn"
-],
-[
-"2026-12-05T14:30",
-"RB Leipzig",
-1,
-3,
-"Mainz"
-],
-[
-"2026-12-05T14:30",
-"Leverkusen",
-3,
-1,
-"Mönchengladbach"
-],
-[
-"2026-12-05T14:30",
-"Freiburg",
-1,
-1,
-"Hoffenheim"
-],
-[
-"2026-12-05T14:30",
-"Augsburg",
-2,
-0,
-"Köln"
-],
-[
-"2026-12-05T14:30",
-"Union Berlin",
-1,
-2,
-"Hamburg"
-],
-[
-"2026-12-05T17:30",
-"Eintracht Frankfurt",
-2,
-1,
-"Werder Bremen"
-],
-[
-"2026-12-06T14:30",
-"Schalke",
-0,
-1,
-"Dortmund"
-],
-[
-"2026-12-06T16:30",
-"Elversberg",
-5,
-2,
-"Stuttgart"
-],
-[
-"2026-12-11T19:30",
-"Hamburg",
-1,
-3,
-"Schalke"
-]
-],
-"fixtures": [
-[
-"2026-12-12T17:30",
-"Mönchengladbach",
-"Eintracht Frankfurt"
-],
-[
-"2026-12-13T14:30",
-"Mainz",
-"Freiburg"
-],
-[
-"2026-12-13T16:30",
-"Hoffenheim",
-"Bayern Munich"
-],
-[
-"2026-12-13T18:30",
-"Werder Bremen",
-"Leverkusen"
-],
-[
-"2026-12-18T19:30",
-"Bayern Munich",
-"Werder Bremen"
-],
-[
-"2026-12-19T14:30",
-"Leverkusen",
-"Eintracht Frankfurt"
-],
-[
-"2026-12-19T14:30",
-"Augsburg",
-"Paderborn"
-],
-[
-"2026-12-19T14:30",
-"Mainz",
-"Köln"
-],
-[
-"2026-12-19T14:30",
-"Elversberg",
-"Hamburg"
-],
-[
-"2026-12-19T17:30",
-"RB Leipzig",
-"Dortmund"
-]
-]
-},
-"ligue1": {
-"results": [
-[
-"2026-12-04T19:45",
-"Toulouse",
-0,
-2,
-"PSG"
-],
-[
-"2026-12-05T16:15",
-"Lille",
-1,
-1,
-"Auxerre"
-],
-[
-"2026-12-05T19:45",
-"Lens",
-0,
-1,
-"Le Havre"
-],
-[
-"2026-12-05T19:45",
-"Monaco",
-2,
-1,
-"Angers"
-],
-[
-"2026-12-05T19:45",
-"Paris FC",
-0,
-0,
-"Le Mans"
-],
-[
-"2026-12-05T19:45",
-"Strasbourg",
-0,
-2,
-"Lorient"
-],
-[
-"2026-12-06T14:00",
-"Troyes",
-1,
-2,
-"Lyon"
-],
-[
-"2026-12-06T16:15",
-"Rennes",
-4,
-3,
-"Brest"
-],
-[
-"2026-12-06T19:45",
-"Marseille",
-1,
-0,
-"Nice"
-],
-[
-"2026-12-11T19:45",
-"Auxerre",
-1,
-1,
-"Toulouse"
-]
-],
-"fixtures": [
-[
-"2026-12-12T16:15",
-"PSG",
-"Paris FC"
-],
-[
-"2026-12-12T19:45",
-"Angers",
-"Strasbourg"
-],
-[
-"2026-12-12T19:45",
-"Brest",
-"Troyes"
-],
-[
-"2026-12-12T19:45",
-"Le Havre",
-"Le Mans"
-],
-[
-"2026-12-12T19:45",
-"Nice",
-"Lens"
-],
-[
-"2026-12-13T14:00",
-"Lorient",
-"Lille"
-],
-[
-"2026-12-13T16:15",
-"Rennes",
-"Monaco"
-],
-[
-"2026-12-13T19:45",
-"Lyon",
-"Marseille"
-],
-[
-"2027-01-02T16:00",
-"Brest",
-"Marseille"
-],
-[
-"2027-01-02T20:00",
-"Lorient",
-"Auxerre"
-],
-[
-"2027-01-02T20:00",
-"Monaco",
-"Nice"
-],
-[
-"2027-01-02T20:00",
-"Toulouse",
-"Angers"
-],
-[
-"2027-01-02T20:00",
-"Troyes",
-"Rennes"
-]
-]
-},
-"ucl": {
-"results": [
-[
-"2026-12-08T17:45",
-"Viking",
-3,
-2,
-"Feyenoord"
-],
-[
-"2026-12-08T17:45",
-"Villarreal",
-4,
-2,
-"Sabah"
-],
-[
-"2026-12-08T20:00",
-"AEK Athens",
-3,
-3,
-"Galatasaray"
-],
-[
-"2026-12-08T20:00",
-"Roma",
-0,
-0,
-"Sporting"
-],
-[
-"2026-12-08T20:00",
-"Aston Villa",
-1,
-1,
-"PSG"
-],
-[
-"2026-12-08T20:00",
-"Barcelona",
-2,
-1,
-"Man City",
-"bar"
-],
-[
-"2026-12-08T20:00",
-"Bayern Munich",
-3,
-5,
-"Slavia Prague",
-"bay"
-],
-[
-"2026-12-08T20:00",
-"Man United",
-1,
-1,
-"RB Leipzig"
-],
-[
-"2026-12-08T20:00",
-"Napoli",
-2,
-1,
-"Club Brugge"
-],
-[
-"2026-12-09T17:45",
-"Real Betis",
-0,
-0,
-"Como"
-],
-[
-"2026-12-09T17:45",
-"Slovan Bratislava",
-0,
-3,
-"Shakhtar"
-],
-[
-"2026-12-09T20:00",
-"Arsenal",
-2,
-4,
-"Real Madrid",
-"ars"
-],
-[
-"2026-12-09T20:00",
-"Dortmund",
-2,
-1,
-"Inter",
-"bvb"
-],
-[
-"2026-12-09T20:00",
-"LASK",
-2,
-2,
-"Fenerbahçe"
-],
-[
-"2026-12-09T20:00",
-"Liverpool",
-1,
-2,
-"Porto",
-"liv"
-],
-[
-"2026-12-09T20:00",
-"PSV",
-1,
-1,
-"Atlético Madrid"
-],
-[
-"2026-12-09T20:00",
-"Lens",
-4,
-0,
-"Bodø/Glimt"
-],
-[
-"2026-12-09T20:00",
-"Stuttgart",
-0,
-1,
-"Lille"
-]
-],
-"fixtures": [
-[
-"2027-01-19T17:45",
-"Bodø/Glimt",
-"Atlético Madrid"
-],
-[
-"2027-01-19T17:45",
-"Galatasaray",
-"Feyenoord"
-],
-[
-"2027-01-19T20:00",
-"AEK Athens",
-"Roma"
-],
-[
-"2027-01-19T20:00",
-"Aston Villa",
-"Dortmund"
-],
-[
-"2027-01-19T20:00",
-"Inter",
-"Liverpool"
-],
-[
-"2027-01-19T20:00",
-"Porto",
-"Slavia Prague"
-],
-[
-"2027-01-19T20:00",
-"Lille",
-"Slovan Bratislava"
-],
-[
-"2027-01-19T20:00",
-"Real Madrid",
-"LASK"
-],
-[
-"2027-01-19T20:00",
-"Stuttgart",
-"Club Brugge"
-],
-[
-"2027-01-20T17:45",
-"Fenerbahçe",
-"Villarreal"
-],
-[
-"2027-01-20T17:45",
-"Sabah",
-"Napoli"
-],
-[
-"2027-01-20T20:00",
-"Como",
-"PSG"
-],
-[
-"2027-01-20T20:00",
-"Man United",
-"Bayern Munich"
-],
-[
-"2027-01-20T20:00",
-"RB Leipzig",
-"Shakhtar"
-],
-[
-"2027-01-20T20:00",
-"Lens",
-"Man City"
-],
-[
-"2027-01-20T20:00",
-"Real Betis",
-"Arsenal"
-],
-[
-"2027-01-20T20:00",
-"Sporting",
-"Barcelona"
-],
-[
-"2027-01-20T20:00",
-"Viking",
-"PSV"
-]
-]
-}
-}
+ "asOf": "2026-12-13T23:22",
+ "tAsOf": "2026-12-11",
+ "source": "football-data.org",
+ "comps": {
+  "seriea": {
+   "results": [
+    [
+     "2026-12-13T19:45",
+     "Napoli",
+     1,
+     1,
+     "Milan"
+    ],
+    [
+     "2026-12-13T17:00",
+     "Parma",
+     1,
+     0,
+     "Fiorentina"
+    ],
+    [
+     "2026-12-13T14:00",
+     "Inter",
+     3,
+     3,
+     "Torino"
+    ],
+    [
+     "2026-12-13T11:30",
+     "Lazio",
+     2,
+     1,
+     "Roma"
+    ],
+    [
+     "2026-12-12T19:45",
+     "Como 1907",
+     2,
+     1,
+     "Bologna"
+    ],
+    [
+     "2026-12-12T17:00",
+     "Lecce",
+     0,
+     1,
+     "Sassuolo"
+    ],
+    [
+     "2026-12-12T14:00",
+     "Cagliari",
+     0,
+     0,
+     "Venezia FC"
+    ],
+    [
+     "2026-12-11T19:45",
+     "Udinese",
+     2,
+     3,
+     "Frosinone"
+    ],
+    [
+     "2026-12-07T19:45",
+     "Fiorentina",
+     3,
+     1,
+     "Cagliari"
+    ],
+    [
+     "2026-12-07T17:30",
+     "Venezia FC",
+     2,
+     1,
+     "Sassuolo"
+    ],
+    [
+     "2026-12-06T19:45",
+     "Milan",
+     1,
+     0,
+     "Parma"
+    ],
+    [
+     "2026-12-06T17:00",
+     "Juventus",
+     4,
+     0,
+     "Udinese"
+    ],
+    [
+     "2026-12-06T14:00",
+     "Lazio",
+     2,
+     2,
+     "Atalanta"
+    ],
+    [
+     "2026-12-06T11:30",
+     "Genoa",
+     2,
+     2,
+     "Torino"
+    ],
+    [
+     "2026-12-05T19:45",
+     "Napoli",
+     0,
+     1,
+     "Lecce"
+    ],
+    [
+     "2026-12-05T17:00",
+     "Frosinone",
+     4,
+     4,
+     "Inter"
+    ],
+    [
+     "2026-12-05T14:00",
+     "Monza",
+     2,
+     0,
+     "Como 1907"
+    ]
+   ],
+   "fixtures": [
+    [
+     "2026-12-14T17:30",
+     "Atalanta",
+     "Genoa"
+    ],
+    [
+     "2026-12-14T19:45",
+     "Juventus",
+     "Monza"
+    ],
+    [
+     "2026-12-18T17:30",
+     "Frosinone",
+     "Lazio"
+    ],
+    [
+     "2026-12-18T19:45",
+     "Lecce",
+     "Inter"
+    ],
+    [
+     "2026-12-19T14:00",
+     "Sassuolo",
+     "Parma"
+    ],
+    [
+     "2026-12-19T17:00",
+     "Milan",
+     "Como 1907"
+    ],
+    [
+     "2026-12-19T19:45",
+     "Roma",
+     "Juventus"
+    ],
+    [
+     "2026-12-20T11:30",
+     "Fiorentina",
+     "Bologna"
+    ],
+    [
+     "2026-12-20T14:00",
+     "Torino",
+     "Cagliari"
+    ],
+    [
+     "2026-12-20T14:00",
+     "Venezia FC",
+     "Monza"
+    ],
+    [
+     "2026-12-20T17:00",
+     "Genoa",
+     "Udinese"
+    ],
+    [
+     "2026-12-20T19:45",
+     "Atalanta",
+     "Napoli"
+    ]
+   ]
+  },
+  "premier": {
+   "results": [
+    [
+     "2026-12-13T19:00",
+     "Crystal Palace",
+     2,
+     1,
+     "Man United"
+    ],
+    [
+     "2026-12-13T16:30",
+     "Coventry City",
+     0,
+     6,
+     "Aston Villa"
+    ],
+    [
+     "2026-12-13T14:00",
+     "Arsenal",
+     4,
+     1,
+     "Bournemouth"
+    ],
+    [
+     "2026-12-13T14:00",
+     "Brighton Hove",
+     2,
+     1,
+     "Everton"
+    ],
+    [
+     "2026-12-13T14:00",
+     "Sunderland",
+     2,
+     2,
+     "Nottingham"
+    ],
+    [
+     "2026-12-12T17:30",
+     "Man City",
+     3,
+     3,
+     "Chelsea"
+    ],
+    [
+     "2026-12-12T15:00",
+     "Fulham",
+     0,
+     2,
+     "Brentford"
+    ],
+    [
+     "2026-12-12T15:00",
+     "Liverpool",
+     0,
+     0,
+     "Leeds United"
+    ],
+    [
+     "2026-12-12T15:00",
+     "Ipswich Town",
+     0,
+     3,
+     "Newcastle"
+    ],
+    [
+     "2026-12-06T16:30",
+     "Tottenham",
+     1,
+     1,
+     "Arsenal"
+    ],
+    [
+     "2026-12-06T14:00",
+     "Everton",
+     2,
+     2,
+     "Fulham"
+    ],
+    [
+     "2026-12-06T14:00",
+     "Newcastle",
+     0,
+     1,
+     "Sunderland"
+    ],
+    [
+     "2026-12-05T20:00",
+     "Brentford",
+     1,
+     1,
+     "Man City"
+    ],
+    [
+     "2026-12-05T17:30",
+     "Nottingham",
+     0,
+     0,
+     "Brighton Hove"
+    ],
+    [
+     "2026-12-05T16:35",
+     "Man United",
+     3,
+     1,
+     "Coventry City"
+    ],
+    [
+     "2026-12-05T15:00",
+     "Aston Villa",
+     3,
+     3,
+     "Crystal Palace"
+    ],
+    [
+     "2026-12-05T15:00",
+     "Bournemouth",
+     0,
+     2,
+     "Hull City"
+    ],
+    [
+     "2026-12-05T15:00",
+     "Leeds United",
+     2,
+     1,
+     "Ipswich Town"
+    ],
+    [
+     "2026-12-05T12:30",
+     "Chelsea",
+     3,
+     0,
+     "Liverpool"
+    ]
+   ],
+   "fixtures": [
+    [
+     "2026-12-14T20:00",
+     "Hull City",
+     "Tottenham"
+    ],
+    [
+     "2026-12-19T12:30",
+     "Brentford",
+     "Newcastle"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Leeds United",
+     "Fulham"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Man City",
+     "Hull City"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Bournemouth",
+     "Coventry City"
+    ],
+    [
+     "2026-12-19T17:30",
+     "Liverpool",
+     "Tottenham"
+    ],
+    [
+     "2026-12-20T14:00",
+     "Brighton Hove",
+     "Ipswich Town"
+    ],
+    [
+     "2026-12-20T14:00",
+     "Nottingham",
+     "Everton"
+    ],
+    [
+     "2026-12-20T14:00",
+     "Sunderland",
+     "Crystal Palace"
+    ],
+    [
+     "2026-12-20T16:30",
+     "Arsenal",
+     "Man United"
+    ],
+    [
+     "2026-12-21T20:00",
+     "Chelsea",
+     "Aston Villa"
+    ]
+   ]
+  },
+  "laliga": {
+   "results": [
+    [
+     "2026-12-13T20:00",
+     "Real Madrid",
+     5,
+     0,
+     "Osasuna"
+    ],
+    [
+     "2026-12-13T17:30",
+     "Real Sociedad",
+     2,
+     0,
+     "Getafe"
+    ],
+    [
+     "2026-12-13T15:15",
+     "Deportivo",
+     1,
+     1,
+     "Athletic"
+    ],
+    [
+     "2026-12-13T13:00",
+     "Atleti",
+     2,
+     2,
+     "Valencia"
+    ],
+    [
+     "2026-12-12T20:00",
+     "Real Betis",
+     1,
+     1,
+     "Santander"
+    ],
+    [
+     "2026-12-12T17:30",
+     "Málaga",
+     0,
+     6,
+     "Barça"
+    ],
+    [
+     "2026-12-12T15:15",
+     "Villarreal",
+     2,
+     0,
+     "Rayo Vallecano"
+    ],
+    [
+     "2026-12-12T13:00",
+     "Levante",
+     3,
+     3,
+     "Alavés"
+    ],
+    [
+     "2026-12-11T20:00",
+     "Elche",
+     0,
+     0,
+     "Sevilla FC"
+    ],
+    [
+     "2026-12-09T19:00",
+     "Rayo Vallecano",
+     0,
+     5,
+     "Athletic"
+    ],
+    [
+     "2026-12-07T20:00",
+     "Sevilla FC",
+     6,
+     1,
+     "Málaga"
+    ],
+    [
+     "2026-12-06T20:00",
+     "Atleti",
+     5,
+     6,
+     "Real Betis"
+    ],
+    [
+     "2026-12-06T17:30",
+     "Getafe",
+     0,
+     3,
+     "Valencia"
+    ],
+    [
+     "2026-12-06T15:15",
+     "Athletic",
+     1,
+     1,
+     "Real Madrid"
+    ],
+    [
+     "2026-12-06T13:00",
+     "Osasuna",
+     2,
+     0,
+     "Elche"
+    ],
+    [
+     "2026-12-05T20:00",
+     "Barça",
+     4,
+     1,
+     "Celta"
+    ],
+    [
+     "2026-12-05T17:30",
+     "Villarreal",
+     3,
+     1,
+     "Real Sociedad"
+    ],
+    [
+     "2026-12-05T15:15",
+     "Rayo Vallecano",
+     2,
+     1,
+     "Levante"
+    ],
+    [
+     "2026-12-05T13:00",
+     "Santander",
+     1,
+     2,
+     "Deportivo"
+    ]
+   ],
+   "fixtures": [
+    [
+     "2026-12-14T20:00",
+     "Espanyol",
+     "Celta"
+    ],
+    [
+     "2026-12-19T13:00",
+     "Sevilla FC",
+     "Santander"
+    ],
+    [
+     "2026-12-19T15:15",
+     "Valencia",
+     "Espanyol"
+    ],
+    [
+     "2026-12-19T17:30",
+     "Osasuna",
+     "Villarreal"
+    ],
+    [
+     "2026-12-19T20:00",
+     "Barça",
+     "Real Sociedad"
+    ],
+    [
+     "2026-12-20T13:00",
+     "Rayo Vallecano",
+     "Málaga"
+    ],
+    [
+     "2026-12-20T15:15",
+     "Celta",
+     "Atleti"
+    ],
+    [
+     "2026-12-20T17:30",
+     "Getafe",
+     "Levante"
+    ],
+    [
+     "2026-12-20T17:30",
+     "Alavés",
+     "Elche"
+    ],
+    [
+     "2026-12-20T20:00",
+     "Deportivo",
+     "Real Madrid"
+    ],
+    [
+     "2026-12-21T20:00",
+     "Athletic",
+     "Real Betis"
+    ]
+   ]
+  },
+  "bundesliga": {
+   "results": [
+    [
+     "2026-12-12T17:30",
+     "M'gladbach",
+     2,
+     2,
+     "Frankfurt"
+    ],
+    [
+     "2026-12-12T14:30",
+     "1. FC Köln",
+     4,
+     1,
+     "RB Leipzig"
+    ],
+    [
+     "2026-12-12T14:30",
+     "Dortmund",
+     4,
+     2,
+     "Augsburg"
+    ],
+    [
+     "2026-12-12T14:30",
+     "Stuttgart",
+     2,
+     1,
+     "Union Berlin"
+    ],
+    [
+     "2026-12-12T14:30",
+     "SC Paderborn",
+     1,
+     4,
+     "Elversberg"
+    ],
+    [
+     "2026-12-11T19:30",
+     "HSV",
+     1,
+     3,
+     "Schalke"
+    ],
+    [
+     "2026-12-06T16:30",
+     "Elversberg",
+     5,
+     2,
+     "Stuttgart"
+    ],
+    [
+     "2026-12-06T14:30",
+     "Schalke",
+     0,
+     1,
+     "Dortmund"
+    ],
+    [
+     "2026-12-05T17:30",
+     "Frankfurt",
+     2,
+     1,
+     "Bremen"
+    ],
+    [
+     "2026-12-05T14:30",
+     "Augsburg",
+     2,
+     0,
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-05T14:30",
+     "Freiburg",
+     1,
+     1,
+     "Hoffenheim"
+    ],
+    [
+     "2026-12-05T14:30",
+     "RB Leipzig",
+     1,
+     3,
+     "Mainz"
+    ],
+    [
+     "2026-12-05T14:30",
+     "Leverkusen",
+     3,
+     1,
+     "M'gladbach"
+    ],
+    [
+     "2026-12-05T14:30",
+     "Union Berlin",
+     1,
+     2,
+     "HSV"
+    ]
+   ],
+   "fixtures": [
+    [
+     "2026-12-18T19:30",
+     "Bayern",
+     "Bremen"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Elversberg",
+     "HSV"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Leverkusen",
+     "Frankfurt"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Mainz",
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Augsburg",
+     "SC Paderborn"
+    ],
+    [
+     "2026-12-19T17:30",
+     "RB Leipzig",
+     "Dortmund"
+    ],
+    [
+     "2026-12-20T14:30",
+     "Freiburg",
+     "Stuttgart"
+    ],
+    [
+     "2026-12-20T16:30",
+     "Union Berlin",
+     "Hoffenheim"
+    ],
+    [
+     "2026-12-20T18:30",
+     "Schalke",
+     "M'gladbach"
+    ]
+   ]
+  },
+  "ligue1": {
+   "results": [
+    [
+     "2026-12-13T19:45",
+     "Olympique Lyon",
+     1,
+     2,
+     "Marseille"
+    ],
+    [
+     "2026-12-13T16:15",
+     "Stade Rennais",
+     4,
+     2,
+     "Monaco"
+    ],
+    [
+     "2026-12-13T14:00",
+     "Lorient",
+     2,
+     0,
+     "Lille"
+    ],
+    [
+     "2026-12-12T19:45",
+     "Le Havre",
+     2,
+     0,
+     "Le Mans"
+    ],
+    [
+     "2026-12-12T19:45",
+     "Brest",
+     0,
+     1,
+     "Troyes"
+    ],
+    [
+     "2026-12-12T19:45",
+     "Angers SCO",
+     1,
+     0,
+     "Strasbourg"
+    ],
+    [
+     "2026-12-12T19:45",
+     "Nice",
+     1,
+     2,
+     "RC Lens"
+    ],
+    [
+     "2026-12-12T16:15",
+     "PSG",
+     2,
+     0,
+     "Paris FC"
+    ],
+    [
+     "2026-12-11T19:45",
+     "Auxerre",
+     1,
+     1,
+     "Toulouse"
+    ],
+    [
+     "2026-12-06T19:45",
+     "Marseille",
+     1,
+     0,
+     "Nice"
+    ],
+    [
+     "2026-12-06T16:15",
+     "Stade Rennais",
+     4,
+     3,
+     "Brest"
+    ],
+    [
+     "2026-12-06T14:00",
+     "Troyes",
+     1,
+     2,
+     "Olympique Lyon"
+    ],
+    [
+     "2026-12-05T19:45",
+     "Paris FC",
+     0,
+     0,
+     "Le Mans"
+    ],
+    [
+     "2026-12-05T19:45",
+     "Strasbourg",
+     0,
+     2,
+     "Lorient"
+    ],
+    [
+     "2026-12-05T19:45",
+     "RC Lens",
+     0,
+     1,
+     "Le Havre"
+    ],
+    [
+     "2026-12-05T19:45",
+     "Monaco",
+     2,
+     1,
+     "Angers SCO"
+    ],
+    [
+     "2026-12-05T16:15",
+     "Lille",
+     1,
+     1,
+     "Auxerre"
+    ]
+   ],
+   "fixtures": []
+  },
+  "ucl": {
+   "results": [
+    [
+     "2026-12-09T20:00",
+     "Stuttgart",
+     0,
+     1,
+     "Lille"
+    ],
+    [
+     "2026-12-09T20:00",
+     "LASK",
+     2,
+     2,
+     "Fenerbahçe"
+    ],
+    [
+     "2026-12-09T20:00",
+     "RC Lens",
+     4,
+     0,
+     "Bodø/Glimt"
+    ],
+    [
+     "2026-12-09T20:00",
+     "Liverpool",
+     1,
+     2,
+     "Porto"
+    ],
+    [
+     "2026-12-09T20:00",
+     "PSV",
+     1,
+     1,
+     "Atleti"
+    ],
+    [
+     "2026-12-09T20:00",
+     "Dortmund",
+     2,
+     1,
+     "Inter"
+    ],
+    [
+     "2026-12-09T20:00",
+     "Arsenal",
+     2,
+     4,
+     "Real Madrid"
+    ],
+    [
+     "2026-12-09T17:45",
+     "Sl. Bratislava",
+     0,
+     3,
+     "Shaktar"
+    ],
+    [
+     "2026-12-09T17:45",
+     "Real Betis",
+     0,
+     0,
+     "Como 1907"
+    ],
+    [
+     "2026-12-08T20:00",
+     "PAE AEK",
+     3,
+     3,
+     "Galatasaray"
+    ],
+    [
+     "2026-12-08T20:00",
+     "Man United",
+     1,
+     1,
+     "RB Leipzig"
+    ],
+    [
+     "2026-12-08T20:00",
+     "Roma",
+     0,
+     0,
+     "Sporting CP"
+    ],
+    [
+     "2026-12-08T20:00",
+     "Napoli",
+     2,
+     1,
+     "Club Brugge"
+    ],
+    [
+     "2026-12-08T20:00",
+     "Bayern",
+     3,
+     5,
+     "Slavia Praha"
+    ],
+    [
+     "2026-12-08T20:00",
+     "Aston Villa",
+     1,
+     1,
+     "PSG"
+    ],
+    [
+     "2026-12-08T20:00",
+     "Barça",
+     2,
+     1,
+     "Man City"
+    ],
+    [
+     "2026-12-08T17:45",
+     "Viking",
+     3,
+     2,
+     "Feyenoord"
+    ],
+    [
+     "2026-12-08T17:45",
+     "Villarreal",
+     4,
+     2,
+     "Sabah FK"
+    ]
+   ],
+   "fixtures": []
+  }
+ }
 }
