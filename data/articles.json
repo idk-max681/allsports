@@ -1323,5 +1323,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560688",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T11:21:43.266Z",
+  "tr": {
+   "en": {
+    "t": "Arsenal Defeat Bournemouth in Premier League Match",
+    "p": "Arsenal secured a 4-1 victory against Bournemouth after being level at half-time.",
+    "b": [
+     "Arsenal faced Bournemouth in a Premier League match on 2026-12-13. The home team and the away team were tied at half-time, with each side having scored one goal. Both teams entered the break level at 1-1 after the first period of play.",
+     "The home side added three more goals to finish the match with a total of four goals. Bournemouth did not score again, ending the contest with one goal. The final score was 4-1 in favor of Arsenal in this Premier League fixture."
+    ]
+   },
+   "it": {
+    "t": "Arsenal Vince Contro Bournemouth in Premier League",
+    "p": "Arsenal ha battuto Bournemouth con il punteggio di 4-1 dopo il pareggio dell'intervallo.",
+    "b": [
+     "Arsenal e Bournemouth si sono affrontate in Premier League nella data del 2026-12-13. Durante la prima frazione di gioco entrambe le formazioni hanno segnato una rete ciascuna. Il primo tempo della partita si è quindi concluso sul risultato paritario di 1-1 tra le due squadre.",
+     "Nel corso della partita la squadra di casa ha totalizzato quattro reti complessive, mentre Bournemouth si è fermata a un solo gol segnato. L'incontro valido per la Premier League è terminato con il punteggio finale di 4-1 a favore della formazione di Arsenal."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564780",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T11:23:11.504Z",
+  "tr": {
+   "en": {
+    "t": "Real Madrid Defeats Osasuna in LaLiga Match",
+    "p": "Real Madrid secured a five-goal victory against Osasuna in their LaLiga fixture.",
+    "b": [
+     "Real Madrid played against Osasuna in a LaLiga match on 2026-12-13. At the half-time break, the home side held a 1-0 lead over the visitors. Osasuna did not record any goals during the opening half of the contest.",
+     "By the conclusion of the game, Real Madrid finished with a total of 5 goals. Osasuna ended the match without scoring, finishing with 0 goals. The final score of the fixture was 5-0 in favor of Real Madrid."
+    ]
+   },
+   "it": {
+    "t": "Real Madrid Batte Osasuna 5-0 in LaLiga",
+    "p": "Real Madrid ha ottenuto una vittoria per 5-0 contro Osasuna nella gara di LaLiga.",
+    "b": [
+     "Real Madrid ha giocato contro Osasuna in una partita di LaLiga disputata il 2026-12-13. Al termine del primo tempo, la formazione di casa conduceva con il punteggio di 1-0. Gli ospiti di Osasuna non hanno realizzato reti in questa frazione.",
+     "Alla fine dell'incontro, Real Madrid ha raggiunto un totale di 5 gol segnati. Osasuna ha concluso l'intera partita con 0 reti. Il risultato finale della sfida ha stabilito la vittoria di Real Madrid con il punteggio complessivo di 5-0."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565884",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T11:23:55.503Z",
+  "tr": {
+   "en": {
+    "t": "Elversberg Defeats SC Paderborn in Bundesliga Match",
+    "p": "Elversberg secured a four to one victory away against SC Paderborn on 2026-12-12.",
+    "b": [
+     "Elversberg played an away match against SC Paderborn in the Bundesliga on 2026-12-12. By the end of the first half, Elversberg had scored two goals, while SC Paderborn had not scored any goals. The score at half time was zero for SC Paderborn and two for Elversberg.",
+     "In the second half of the match, both teams added to the score. SC Paderborn scored one goal, while Elversberg scored two additional goals. The match concluded with a final score of one goal for SC Paderborn and four goals for Elversberg in this Bundesliga fixture."
+    ]
+   },
+   "it": {
+    "t": "Elversberg vince contro SC Paderborn in Bundesliga",
+    "p": "Elversberg ha ottenuto una vittoria per quattro a uno contro SC Paderborn nella gara del 2026-12-12.",
+    "b": [
+     "Nella partita di Bundesliga disputata il 2026-12-12, SC Paderborn ha affrontato in casa Elversberg. Al termine del primo tempo, Elversberg conduceva con due reti a zero. La formazione ospite aveva segnato due volte, mentre SC Paderborn non aveva ancora segnato alcun gol prima dell'intervallo della gara.",
+     "Durante la seconda metà della gara, entrambe le formazioni hanno segnato. SC Paderborn ha realizzato una rete, mentre Elversberg ha aggiunto altri due gol. La partita si è conclusa con il risultato finale di uno a quattro in questo incontro valido per la competizione di Bundesliga."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565890",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T11:24:42.057Z",
+  "tr": {
+   "en": {
+    "t": "1. FC Köln Defeat RB Leipzig in Bundesliga Match",
+    "p": "1. FC Köln recorded a victory against RB Leipzig in the Bundesliga on 2026-12-12.",
+    "b": [
+     "1. FC Köln played against RB Leipzig in a Bundesliga match on 2026-12-12. By the end of the first half, 1. FC Köln held a lead with three goals scored, while RB Leipzig had scored one goal, making the score three to one.",
+     "The Bundesliga fixture concluded with 1. FC Köln securing four goals in total. RB Leipzig finished the match with one goal. Consequently, the final result between home team 1. FC Köln and away team RB Leipzig was four to one."
+    ]
+   },
+   "it": {
+    "t": "1. FC Köln Vince Contro RB Leipzig in Bundesliga",
+    "p": "Il 1. FC Köln ha vinto la partita di Bundesliga contro il RB Leipzig il 2026-12-12.",
+    "b": [
+     "La partita di Bundesliga tra 1. FC Köln e RB Leipzig si è disputata il 2026-12-12. Alla fine del primo tempo della gara, la squadra di casa del 1. FC Köln aveva segnato tre reti, mentre gli ospiti del RB Leipzig avevano realizzato un gol.",
+     "L'incontro si è concluso con la vittoria del 1. FC Köln, che ha chiuso con quattro reti totali. Il RB Leipzig ha terminato la sfida con una rete. Il punteggio finale registrato per questo confronto è stato di quattro a uno."
+    ]
+   }
+  }
  }
 ]
