@@ -1498,5 +1498,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560682",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T18:11:12.665Z",
+  "tr": {
+   "en": {
+    "t": "Sunderland and Nottingham Draw in Premier League Match",
+    "p": "Sunderland and Nottingham finished with a two-two draw on 2026-12-13 in the Premier League.",
+    "b": [
+     "The Premier League match between Sunderland and Nottingham took place on 2026-12-13. Sunderland played at home against away team Nottingham. At half time, the score was level at 1-1, as each side recorded one goal during the first part of the contest.",
+     "Both teams scored again before the end of the match. Sunderland finished the fixture with two goals, and Nottingham also concluded the game with two goals. The Premier League meeting between the two clubs ended in a 2-2 tie."
+    ]
+   },
+   "it": {
+    "t": "Sunderland e Nottingham pareggiano nella partita di Premier League",
+    "p": "La partita di Premier League del 2026-12-13 tra Sunderland e Nottingham è terminata due a due.",
+    "b": [
+     "L'incontro di Premier League tra Sunderland e Nottingham si è giocato il 2026-12-13. Sunderland ha disputato la sfida in casa contro Nottingham. Al termine del primo tempo, il punteggio era di 1-1, con un gol segnato da ciascuna delle due squadre.",
+     "Nel corso della partita, entrambe le squadre hanno realizzato un'altra rete. Sunderland ha concluso la gara con due gol segnati, mentre Nottingham ha chiuso con due gol. La sfida valida per la Premier League è quindi terminata con il risultato finale di 2-2."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565892",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T18:13:14.664Z",
+  "tr": {
+   "en": {
+    "t": "M'gladbach and Frankfurt Draw in Bundesliga Match",
+    "p": "The Bundesliga fixture between M'gladbach and Frankfurt ended in a 2-2 draw.",
+    "b": [
+     "The Bundesliga match between M'gladbach and Frankfurt took place on 2026-12-12. Both teams scored during the first half of the fixture. At half time, the score stood level, with M'gladbach having one goal and Frankfurt also having one goal.",
+     "In the second half, each side added another goal to their tally. The game concluded with two goals for home side M'gladbach and two goals for away side Frankfurt. As a result, the two Bundesliga teams completed the match with a 2-2 scoreline."
+    ]
+   },
+   "it": {
+    "t": "M'gladbach e Frankfurt pareggiano in Bundesliga",
+    "p": "La partita di Bundesliga tra M'gladbach e Frankfurt si è conclusa con il risultato di 2-2.",
+    "b": [
+     "La partita di Bundesliga tra M'gladbach e Frankfurt si è giocata il 2026-12-12. Entrambe le squadre hanno segnato durante la prima frazione di gioco. All'intervallo, il punteggio della gara era in parità, con un gol per M'gladbach e un gol per Frankfurt.",
+     "Nel corso della ripresa, le due formazioni hanno segnato ancora. L'incontro si è concluso con due reti per la squadra di casa, M'gladbach, e due reti per gli ospiti di Frankfurt. Il confronto valido per la Bundesliga è così terminato con un pareggio complessivo di 2-2."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565891",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T18:14:10.172Z",
+  "tr": {
+   "en": {
+    "t": "Hoffenheim Defeats Bayern in Bundesliga Match",
+    "p": "Hoffenheim earned a three to one victory over Bayern in their Bundesliga meeting.",
+    "b": [
+     "In a Bundesliga match played on 2026-12-13, Hoffenheim faced Bayern. The home team and the away team were level at half time. Each side scored one goal during the first half, making the score one to one at the break between Hoffenheim and Bayern.",
+     "Hoffenheim added two more goals in the second half of the match to finish with three goals. Bayern did not add to their tally, leaving them with one goal. The game ended with a final score of three to one in favor of Hoffenheim."
+    ]
+   },
+   "it": {
+    "t": "Hoffenheim vince contro Bayern nella partita di Bundesliga",
+    "p": "Hoffenheim ha superato Bayern con il punteggio di tre a uno in Bundesliga.",
+    "b": [
+     "Nella partita di Bundesliga disputata il 2026-12-13, la squadra di casa Hoffenheim ha affrontato Bayern. Durante il primo tempo dell'incontro, entrambe le squadre hanno segnato una rete ciascuna. Di conseguenza, il punteggio registrato all'intervallo tra Hoffenheim e Bayern era di parità, precisamente di uno a uno.",
+     "Nel corso del secondo tempo, Hoffenheim ha segnato altre due volte, chiudendo la sfida con un totale di tre gol. Bayern non ha segnato ulteriori reti ed è rimasto fermo a un gol. Il confronto si è così concluso con la vittoria finale di Hoffenheim per tre a uno."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-558490",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T18:14:55.425Z",
+  "tr": {
+   "en": {
+    "t": "Como 1907 Defeats Bologna in Serie A Match",
+    "p": "Como 1907 secured a two to one victory against Bologna in Serie A on 2026-12-12.",
+    "b": [
+     "In a Serie A match played on 2026-12-12, Como 1907 faced Bologna. At half time, Bologna held the lead with a score of one to zero against the home side. Como 1907 had not scored any goals during the first half of the fixture.",
+     "The match concluded with a final result of two to one in favor of Como 1907. The home team finished the contest with two goals, while Bologna recorded one goal overall. This completed the Serie A contest between the two sides."
+    ]
+   },
+   "it": {
+    "t": "Como 1907 vince due a uno contro Bologna in Serie A",
+    "p": "Como 1907 ha superato Bologna con il punteggio finale di due a uno in Serie A.",
+    "b": [
+     "In Serie A, il 2026-12-12 si è disputata la sfida tra Como 1907 e Bologna. Al termine del primo tempo, Bologna conduceva la gara con una rete a zero. La squadra di casa, Como 1907, non aveva segnato alcun gol prima dell'intervallo.",
+     "La partita si è conclusa con il risultato finale di due a uno per Como 1907. La formazione di casa ha totalizzato due gol complessivi, mentre Bologna ha chiuso l'incontro con un solo gol in questa gara di Serie A."
+    ]
+   }
+  }
  }
 ]

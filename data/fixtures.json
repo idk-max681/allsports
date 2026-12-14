@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T16:58",
+ "asOf": "2026-12-14T18:06",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -105,11 +105,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-14T17:30",
-     "Atalanta",
-     "Genoa"
-    ],
     [
      "2026-12-14T19:45",
      "Juventus",
