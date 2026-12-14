@@ -1183,5 +1183,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "f1-2026-23",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2026-12-06",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "Jolpica F1 API",
+   "url": "https://api.jolpi.ca"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:57:27.508Z",
+  "tr": {
+   "en": {
+    "t": "Max Verstappen Wins the 2026 Abu Dhabi Grand Prix",
+    "p": "Red Bull driver Max Verstappen finished first at Yas Marina Circuit on 2026-12-06.",
+    "b": [
+     "The 2026 Abu Dhabi Grand Prix, round 23 of the season, took place at Yas Marina Circuit on 2026-12-06. Max Verstappen of Red Bull took first place with a time of 1:27:36.635. Oscar Piastri from McLaren took second place, finishing 1.672 seconds behind, while Andrea Kimi Antonelli of Mercedes finished third.",
+     "George Russell finished fourth for Mercedes, followed by Lando Norris of McLaren in fifth position. Ferrari drivers Lewis Hamilton and Charles Leclerc placed sixth and seventh. Isack Hadjar finished eighth for Red Bull, while Pierre Gasly of Alpine F1 Team and Oliver Bearman of Haas F1 Team rounded out the top ten."
+    ]
+   },
+   "it": {
+    "t": "Max Verstappen vince l'Abu Dhabi Grand Prix 2026",
+    "p": "Il pilota di Red Bull Max Verstappen ha ottenuto il primo posto a Yas Marina Circuit.",
+    "b": [
+     "Il round 23 della stagione 2026, l'Abu Dhabi Grand Prix, si è svolto a Yas Marina Circuit il 2026-12-06. Max Verstappen di Red Bull ha vinto la gara con il tempo di 1:27:36.635. Oscar Piastri del team McLaren è arrivato secondo a 1.672 secondi, mentre Andrea Kimi Antonelli di Mercedes ha conquistato la terza posizione.",
+     "George Russell ha chiuso al quarto posto per Mercedes, davanti a Lando Norris su McLaren in quinta posizione. I piloti Ferrari Lewis Hamilton e Charles Leclerc sono arrivati sesto e settimo. Isack Hadjar di Red Bull ha concluso ottavo, seguito da Pierre Gasly di Alpine F1 Team e Oliver Bearman di Haas F1 Team."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560689",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:58:20.073Z",
+  "tr": {
+   "en": {
+    "t": "Man City and Chelsea Draw in Premier League Match",
+    "p": "Man City and Chelsea played to a draw in their Premier League fixture.",
+    "b": [
+     "On 2026-12-12, Man City faced Chelsea in a Premier League match in the premier section. The fixture concluded with a 3-3 final score. Chelsea led at half time with one goal, while Man City had not scored any goals during the first half of the match.",
+     "By the end of the match, Man City scored three goals and Chelsea also scored three goals. The competition match ended level between the two teams. Both sides collected their goals to finish the match recorded under id fd-560689 with three goals each."
+    ]
+   },
+   "it": {
+    "t": "Man City e Chelsea pareggiano nella partita di Premier League",
+    "p": "Man City e Chelsea hanno pareggiato la loro partita di Premier League.",
+    "b": [
+     "Il 2026-12-12 si è giocata la partita di Premier League nella sezione premier tra Man City e Chelsea. All'intervallo il punteggio vedeva Chelsea avanti con un gol, mentre Man City era a quota zero reti. Il primo tempo si è quindi chiuso sul risultato parziale di zero a uno.",
+     "Al termine della partita, Man City ha totalizzato tre gol e Chelsea ha registrato tre gol. L'incontro registrato con l'identificativo fd-560689 si è concluso in parità con tre reti per ciascuna squadra. Il risultato finale della gara ha confermato il tre a tre per le formazioni."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565887",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:59:49.358Z",
+  "tr": {
+   "en": {
+    "t": "Dortmund Defeat Augsburg Four to Two in Bundesliga Match",
+    "p": "Dortmund secured a victory over Augsburg in a Bundesliga fixture on 2026-12-12.",
+    "b": [
+     "Dortmund and Augsburg met in a Bundesliga match on 2026-12-12. By the end of the first half, Dortmund had scored four goals, while Augsburg had zero goals. The half-time score between the home team and the away team was four to zero.",
+     "During the remainder of the match, Augsburg scored two goals. Dortmund did not add further goals to their tally. The Bundesliga game concluded with a final score of four goals for Dortmund and two goals for Augsburg, giving Dortmund the victory."
+    ]
+   },
+   "it": {
+    "t": "Dortmund batte Augsburg quattro a due nella partita di Bundesliga",
+    "p": "Dortmund ha vinto contro Augsburg nella gara di Bundesliga del 2026-12-12.",
+    "b": [
+     "Dortmund e Augsburg si sono affrontate in una partita di Bundesliga il 2026-12-12. Alla fine del primo tempo, la squadra di casa aveva segnato quattro reti, mentre Augsburg era a zero. Il punteggio all'intervallo tra le due formazioni era dunque di quattro a zero per Dortmund.",
+     "Nel corso del secondo tempo, la squadra ospite ha realizzato due gol. Dortmund non ha aggiunto ulteriori reti al proprio punteggio. La gara di Bundesliga si è conclusa con il risultato finale di quattro a due a favore della squadra di casa contro Augsburg."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-559600",
+  "sections": [
+   "ligue1"
+  ],
+  "category": "Ligue 1",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T11:01:23.628Z",
+  "tr": {
+   "en": {
+    "t": "Stade Rennais Defeat Monaco in Ligue 1 Match",
+    "p": "Stade Rennais earned a victory against Monaco with four goals to two.",
+    "b": [
+     "Stade Rennais played against Monaco in a Ligue 1 match on 2026-12-13. The home team secured a victory with a final score of 4-2. By the end of the first half, Stade Rennais led the contest with two goals to one for Monaco.",
+     "The fixture concluded with four total goals for Stade Rennais and two goals for the away side, Monaco. Both teams scored during the Ligue 1 encounter, but Stade Rennais retained their advantage through the end of the game to record the win."
+    ]
+   },
+   "it": {
+    "t": "Lo Stade Rennais batte il Monaco in Ligue 1",
+    "p": "Lo Stade Rennais ha superato il Monaco con il risultato finale di quattro reti a due.",
+    "b": [
+     "Lo Stade Rennais ha affrontato il Monaco in una partita di Ligue 1 giocata il 2026-12-13. La formazione di casa ha terminato il primo tempo avanti nel punteggio per 2-1. All'intervallo lo Stade Rennais contava due gol all'attivo, mentre il Monaco ne aveva realizzato uno solo.",
+     "Al termine della partita, il risultato finale è stato di 4-2 a favore dello Stade Rennais. La squadra di casa ha totalizzato quattro reti complessive, mentre il Monaco ha concluso la gara con due reti. Lo Stade Rennais ha così ottenuto la vittoria in Ligue 1."
+    ]
+   }
+  }
  }
 ]
