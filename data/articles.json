@@ -1043,5 +1043,145 @@
    }
   },
   "dateLabel": "2026/27"
+ },
+ {
+  "id": "fd-558495",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:19:18.405Z",
+  "tr": {
+   "en": {
+    "t": "Inter and Torino Draw Three-All in Serie A Match",
+    "p": "The Serie A match between Inter and Torino on 2026-12-13 ended in a draw.",
+    "b": [
+     "Inter played at home against Torino in a Serie A match on 2026-12-13. The game concluded with both teams sharing the points after a 3-3 final score. Inter recorded three goals during the contest, and Torino also finished the fixture with three goals.",
+     "At half-time, Torino held the advantage with two goals scored, while the home side Inter had scored one goal. Both teams added to their tallies before the final whistle, leaving the Serie A contest between Inter and Torino completely level with three goals for each club."
+    ]
+   },
+   "it": {
+    "t": "Pareggio per tre a tre tra Inter e Torino in Serie A",
+    "p": "La partita di Serie A del 2026-12-13 tra Inter e Torino è terminata in parità.",
+    "b": [
+     "L'Inter ha giocato in casa contro il Torino in una partita di Serie A il 2026-12-13. L'incontro si è concluso con un pareggio per 3-3. La squadra di casa Inter ha segnato tre gol nel match, e anche il Torino ha totalizzato tre reti durante la gara.",
+     "Al termine del primo tempo, il Torino conduceva la sfida avendo realizzato due gol, mentre l'Inter ne aveva segnato uno. Entrambe le squadre hanno poi incrementato il proprio punteggio fino al fischio finale, chiudendo la partita di Serie A con tre gol a testa."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560687",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:20:57.504Z",
+  "tr": {
+   "en": {
+    "t": "Aston Villa Defeat Coventry City in Premier League Match",
+    "p": "Aston Villa scored six goals to beat Coventry City in the Premier League.",
+    "b": [
+     "Aston Villa secured a victory against Coventry City in a Premier League match played on 2026-12-13. The visiting team established an early advantage during the first period, entering the half-time break with two goals while Coventry City had zero.",
+     "Aston Villa added more goals during the second half of the game to finish with six goals in total. Coventry City did not score throughout the fixture, ending the contest with zero goals as Aston Villa completed the away win."
+    ]
+   },
+   "it": {
+    "t": "Aston Villa batte Coventry City in Premier League",
+    "p": "Aston Villa ha sconfitto Coventry City per sei a zero in Premier League.",
+    "b": [
+     "Nella partita di Premier League giocata il 2026-12-13, Aston Villa ha affrontato Coventry City. La squadra ospite ha chiuso la prima frazione di gioco in vantaggio, arrivando all'intervallo sul punteggio di due a zero, mentre la formazione di casa non ha segnato alcuna rete.",
+     "Nel corso della ripresa Aston Villa ha continuato a segnare, portando il proprio totale finale a sei reti realizzate. Coventry City non è riuscita a trovare la via del gol, terminando la gara a quota zero nella sfida valida per la sezione premier."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564782",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:23:45.120Z",
+  "tr": {
+   "en": {
+    "t": "Levante and Alavés Draw Three All in LaLiga Match",
+    "p": "Levante and Alavés played to a 3-3 draw in their LaLiga match on 2026-12-12.",
+    "b": [
+     "The LaLiga match between Levante and Alavés took place on 2026-12-12. Levante played at home, while Alavés was the away team. By the half-time break, Levante had established a lead of 2 goals to 0 over Alavés.",
+     "In the second period of the game, both teams continued to score. By the end of the match, Levante had scored 3 goals, and Alavés had also scored 3 goals. The contest between Levante and Alavés finished with a 3-3 final score."
+    ]
+   },
+   "it": {
+    "t": "Levante e Alavés pareggiano tre a tre in LaLiga",
+    "p": "La partita di LaLiga tra Levante e Alavés si è conclusa con un pareggio per 3-3.",
+    "b": [
+     "La partita di LaLiga tra Levante e Alavés è stata disputata il 2026-12-12. La squadra di casa era Levante, mentre Alavés ha giocato come squadra ospite. Al termine del primo tempo, Levante si trovava in vantaggio con il risultato di 2 a 0 su Alavés.",
+     "Nel corso della sfida, entrambe le formazioni hanno trovato la via della rete. Levante ha segnato 3 gol complessivi nell'incontro, e Alavés ha realizzato a sua volta 3 gol. La partita si è conclusa con il punteggio finale di 3-3 tra Levante e Alavés."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564779",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-12",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T10:27:22.691Z",
+  "tr": {
+   "en": {
+    "t": "Barça defeat Málaga six to zero in LaLiga match",
+    "p": "Barça scored six goals away against Málaga in their LaLiga match.",
+    "b": [
+     "On 2026-12-12, Málaga played against Barça in LaLiga. The away team established an early lead in the match. At half time, the score stood at zero goals for Málaga and three goals for Barça. The home side did not score any goals in the first half.",
+     "Barça added three more goals before the end of the competition fixture. The match ended with a final score of zero goals for Málaga and six goals for Barça. Málaga finished the match without any goals, while the away team took all six goals."
+    ]
+   },
+   "it": {
+    "t": "Il Barça vince sei a zero contro il Málaga in LaLiga",
+    "p": "Il Barça ha superato il Málaga con sei reti nella partita di LaLiga.",
+    "b": [
+     "Il 2026-12-12 si è giocata la partita di LaLiga tra Málaga e Barça. La squadra ospite ha concluso la prima parte della gara in vantaggio. Al momento dell'intervallo, il punteggio era di zero reti per il Málaga e tre reti per il Barça.",
+     "Durante la seconda metà dell'incontro, il Barça ha aggiunto altri tre gol al proprio tabellino. La partita si è conclusa con il risultato finale di zero gol per la formazione di casa e sei gol per la squadra ospite."
+    ]
+   }
+  }
  }
 ]
