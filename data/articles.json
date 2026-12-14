@@ -1463,5 +1463,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-564787",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-14T17:09:17.347Z",
+  "tr": {
+   "en": {
+    "t": "Atleti and Valencia Draw in LaLiga Match",
+    "p": "Atleti and Valencia played to a two-two draw in their LaLiga match.",
+    "b": [
+     "On 2026-12-13, Atleti hosted Valencia in a LaLiga match. The game concluded with a 2-2 draw. Atleti scored two goals as the home team, and Valencia scored two goals as the away team. At half-time, the score was already level at 2-2.",
+     "The final score remained 2-2 for the match between Atleti and Valencia. The home team recorded two goals and the away team recorded two goals in total. With half-time standing at 2-2, the match closed with the same number of goals for each side."
+    ]
+   },
+   "it": {
+    "t": "Atleti e Valencia pareggiano due a due in LaLiga",
+    "p": "La partita di LaLiga tra Atleti e Valencia si conclude con il risultato di due a due.",
+    "b": [
+     "Il 2026-12-13 si è giocata la partita di LaLiga tra Atleti e Valencia. La squadra di casa Atleti ha segnato due gol, mentre la squadra ospite Valencia ha segnato due gol. Alla fine del primo tempo il risultato era già fissato sul punteggio di 2-2.",
+     "Il confronto si è concluso con il punteggio finale di 2-2 tra le due formazioni. Con due reti per Atleti e due reti per Valencia, la gara valida per LaLiga ha visto entrambe le squadre chiudere con gli stessi gol totalizzati all'intervallo."
+    ]
+   }
+  }
  }
 ]
