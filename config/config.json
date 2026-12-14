@@ -1,7 +1,7 @@
 {
   "languages": ["en", "it"],
   "maxArticlesPerRun": 4,
-  "geminiModel": "gemini-2.0-flash",
+  "geminiModel": "gemini-3.8-flash",
   "footballDataDelayMs": 7000,
   "competitions": [
     { "code": "SA",  "section": "seriea",     "name": "Serie A",          "table": true },

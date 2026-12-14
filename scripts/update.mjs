@@ -38,7 +38,7 @@ for (const c of comps) {
       const hg = x.score?.fullTime?.home, ag = x.score?.fullTime?.away;
       if (hg == null || ag == null) continue;
       box.results.push([utc(x.utcDate), nm(x.homeTeam), hg, ag, nm(x.awayTeam)]);
-      if (x.utcDate.slice(0, 10) < from) continue; // only the last 2 days become article candidates
+      if (!MOCK && x.utcDate.slice(0, 10) < from) continue; // only the last 2 days become article candidates (the test data has fixed dates)
       const f = { type: 'match', id: `fd-${x.id}`, competition: c.name, section: c.section, date: x.utcDate.slice(0, 10), home: nm(x.homeTeam), away: nm(x.awayTeam), homeGoals: hg, awayGoals: ag, halfTime: x.score?.halfTime };
       finished.push(f); if (!have.has(f.id)) candidates.push({ facts: f, score: hg + ag });
     }
@@ -65,9 +65,10 @@ for (const [sec, box] of Object.entries(fxNew)) { // keep the old data of a comp
 if (Object.keys(fxNew).length) { fx.asOf = now.toISOString().slice(0, 16); fx.source = 'football-data.org'; log.push(`results and fixtures updated (${Object.keys(fxNew).join(', ')})`); }
 
 // ---- draft new articles (most interesting first, limited per run to stay inside the free quota)
-let added = 0;
+let added = 0, attempts = 0;
 for (const c of candidates.sort((a, b) => b.score - a.score)) {
-  if (added >= cfg.maxArticlesPerRun) break;
+  if (added >= cfg.maxArticlesPerRun || attempts >= cfg.maxArticlesPerRun * 2) break; // never hammer the API
+  attempts++;
   const f = c.facts;
   try {
     const tr = await writeArticle(f, cfg.languages, cfg);
@@ -78,7 +79,10 @@ for (const c of candidates.sort((a, b) => b.score - a.score)) {
       source: f1 ? { name: 'Jolpica F1 API', url: 'https://api.jolpi.ca' } : { name: 'football-data.org', url: 'https://www.football-data.org' }, extraSources: [], generated: new Date().toISOString(), tr });
     log.push(`DRAFT ${f.id}`); added++;
     if (!MOCK) await sleep(6000); // stay under free-tier requests per minute
-  } catch (e) { log.push(`WARNING ${f.id}: ${e.message}`); }
+  } catch (e) {
+    log.push(`WARNING ${f.id}: ${e.message}`);
+    if ([401, 403, 404, 429].includes(e.status)) { log.push(`STOP: ${e.status === 429 ? 'free quota reached, try again later' : 'check GEMINI_API_KEY and "geminiModel" in config/config.json'}`); break; }
+  }
 }
 wr('articles.json', articles); wr('tables.json', tables); wr('live.json', live); wr('fixtures.json', fx);
 console.log(log.join('\n') || 'nothing to do');

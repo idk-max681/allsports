@@ -9,7 +9,7 @@ export async function getJSON(url, { headers = {}, fixture } = {}) {
     const f = `test/fixtures/${fixture}.json`;
     return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
   }
-  const r = await fetch(url, { headers });
+  const r = await fetch(url, { headers: { 'User-Agent': `AllSportsBot/1.0 (+https://github.com/${process.env.GITHUB_REPOSITORY || 'allsports'})`, Accept: 'application/json', ...headers } });
   if (!r.ok) throw new Error(`${r.status} ${r.statusText} for ${url}`);
   return r.json();
 }
@@ -46,16 +46,40 @@ Rules:
 FACTS:
 ${JSON.stringify(facts)}`;
 
+let MODEL = null; // model found automatically when the configured one is no longer available
+const apiErr = (msg, status) => Object.assign(new Error(msg), { status });
+const GEM = 'https://generativelanguage.googleapis.com/v1beta';
+
+/** Pick the newest "flash" model that can generate text (stable ones first). */
+export function pickFlash(names) {
+  const flash = names.filter((n) => /flash/.test(n) && !/(lite|image|tts|live|audio|thinking|vision|robotics|embedding)/.test(n));
+  const stable = flash.filter((n) => !/(preview|exp)/.test(n));
+  const ver = (n) => parseFloat((n.match(/(\d+(?:\.\d+)?)/) || [0, 0])[1]);
+  const best = (l) => [...l].sort((x, y) => ver(y) - ver(x) || x.length - y.length)[0] || null;
+  return best(stable) || best(flash);
+}
+async function listModels(key) {
+  const r = await fetch(`${GEM}/models?pageSize=200`, { headers: { 'x-goog-api-key': key } });
+  if (!r.ok) throw apiErr(`Gemini list models ${r.status}`, r.status);
+  const j = await r.json();
+  return (j.models || []).filter((m) => (m.supportedGenerationMethods || []).includes('generateContent')).map((m) => m.name.replace(/^models\//, ''));
+}
+const callGemini = (model, key, prompt) => fetch(`${GEM}/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.3, responseMimeType: 'application/json' } }) });
+
 /** Ask Gemini to write the article (or, in mock mode, write it from the facts without any network). */
 export async function writeArticle(facts, langs, cfg) {
   let raw;
   if (MOCK) raw = mockWrite(facts, langs);
   else {
     const key = process.env.GEMINI_API_KEY;
-    if (!key) throw new Error('GEMINI_API_KEY is missing');
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${cfg.geminiModel}:generateContent`;
-    const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify({ contents: [{ parts: [{ text: PROMPT(facts, langs) }] }], generationConfig: { temperature: 0.3, responseMimeType: 'application/json' } }) });
-    if (!r.ok) throw new Error(`Gemini ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    if (!key) throw apiErr('GEMINI_API_KEY is missing', 401);
+    const prompt = PROMPT(facts, langs);
+    let r = await callGemini(process.env.GEMINI_MODEL || MODEL || cfg.geminiModel, key, prompt);
+    if (r.status === 404 && !MODEL) { // the configured model was retired: find the current one once and retry
+      const m = pickFlash(await listModels(key));
+      if (m) { console.log(`Model ${cfg.geminiModel} is not available. Using ${m} instead (set "geminiModel" in config/config.json to keep it).`); MODEL = m; r = await callGemini(m, key, prompt); }
+    }
+    if (!r.ok) throw apiErr(`Gemini ${r.status}: ${(await r.text()).slice(0, 160).replace(/\s+/g, ' ')}`, r.status);
     const j = await r.json();
     raw = JSON.parse(j.candidates?.[0]?.content?.parts?.[0]?.text ?? 'null');
   }

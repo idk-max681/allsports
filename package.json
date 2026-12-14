@@ -2,6 +2,6 @@
   "name": "allsports-auto",
   "private": true,
   "type": "module",
-  "scripts": { "update": "node scripts/update.mjs", "build": "node scripts/build.mjs", "test": "node test/run.mjs" },
+  "scripts": { "update": "node scripts/update.mjs", "build": "node scripts/build.mjs", "test": "node test/run.mjs && node test/gemini.mjs" },
   "engines": { "node": ">=20" }
 }
