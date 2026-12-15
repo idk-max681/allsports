@@ -1918,5 +1918,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565889",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T16:00:56.106Z",
+  "tr": {
+   "en": {
+    "t": "Freiburg defeats Mainz in Bundesliga match",
+    "p": "Freiburg secured a victory against Mainz in their Bundesliga match on 2026-12-13.",
+    "b": [
+     "The Bundesliga match took place on 2026-12-13 with Mainz playing at home against Freiburg. By the end of the first half, the score stood at 1 for Mainz and 2 for Freiburg. Both teams scored during the opening half of this league contest.",
+     "The match concluded with Freiburg securing 4 goals and Mainz recording 1 goal. Freiburg won the Bundesliga fixture after leading 2 to 1 at half time. Mainz finished the match with their single goal from the opening half, while Freiburg reached 4 goals total."
+    ]
+   },
+   "it": {
+    "t": "Freiburg vince contro Mainz nella partita di Bundesliga",
+    "p": "Freiburg ha battuto Mainz nella partita di Bundesliga disputata il 2026-12-13.",
+    "b": [
+     "La partita di Bundesliga si è svolta il 2026-12-13 con Mainz in casa contro Freiburg. Alla fine del primo tempo, il punteggio parziale era di 1 per Mainz e 2 per Freiburg. Entrambe le squadre hanno segnato durante la frazione iniziale dell'incontro.",
+     "L'incontro è terminato con il risultato finale di 4 a 1 a favore di Freiburg contro Mainz. Dopo aver chiuso la prima metà della gara in vantaggio per 2 a 1, Freiburg ha completato la partita con 4 reti complessive, mentre Mainz è rimasto a quota 1 rete."
+    ]
+   }
+  }
  }
 ]
