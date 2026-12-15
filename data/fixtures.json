@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T18:06",
+ "asOf": "2026-12-15T09:25",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -74,42 +74,9 @@
      2,
      1,
      "Sassuolo"
-    ],
-    [
-     "2026-12-06T19:45",
-     "Milan",
-     1,
-     0,
-     "Parma"
-    ],
-    [
-     "2026-12-06T17:00",
-     "Juventus",
-     4,
-     0,
-     "Udinese"
-    ],
-    [
-     "2026-12-06T14:00",
-     "Lazio",
-     2,
-     2,
-     "Atalanta"
-    ],
-    [
-     "2026-12-06T11:30",
-     "Genoa",
-     2,
-     2,
-     "Torino"
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-14T19:45",
-     "Juventus",
-     "Monza"
-    ],
     [
      "2026-12-18T17:30",
      "Frosinone",
@@ -226,35 +193,9 @@
      0,
      3,
      "Newcastle"
-    ],
-    [
-     "2026-12-06T16:30",
-     "Tottenham",
-     1,
-     1,
-     "Arsenal"
-    ],
-    [
-     "2026-12-06T14:00",
-     "Everton",
-     2,
-     2,
-     "Fulham"
-    ],
-    [
-     "2026-12-06T14:00",
-     "Newcastle",
-     0,
-     1,
-     "Sunderland"
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-14T20:00",
-     "Hull City",
-     "Tottenham"
-    ],
     [
      "2026-12-19T12:30",
      "Brentford",
@@ -385,42 +326,9 @@
      6,
      1,
      "Málaga"
-    ],
-    [
-     "2026-12-06T20:00",
-     "Atleti",
-     5,
-     6,
-     "Real Betis"
-    ],
-    [
-     "2026-12-06T17:30",
-     "Getafe",
-     0,
-     3,
-     "Valencia"
-    ],
-    [
-     "2026-12-06T15:15",
-     "Athletic",
-     1,
-     1,
-     "Real Madrid"
-    ],
-    [
-     "2026-12-06T13:00",
-     "Osasuna",
-     2,
-     0,
-     "Elche"
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-14T20:00",
-     "Espanyol",
-     "Celta"
-    ],
     [
      "2026-12-19T13:00",
      "Sevilla FC",
@@ -537,20 +445,6 @@
      1,
      3,
      "Schalke"
-    ],
-    [
-     "2026-12-06T16:30",
-     "Elversberg",
-     5,
-     2,
-     "Stuttgart"
-    ],
-    [
-     "2026-12-06T14:30",
-     "Schalke",
-     0,
-     1,
-     "Dortmund"
     ]
    ],
    "fixtures": [
@@ -665,27 +559,6 @@
      1,
      1,
      "Toulouse"
-    ],
-    [
-     "2026-12-06T19:45",
-     "Marseille",
-     1,
-     0,
-     "Nice"
-    ],
-    [
-     "2026-12-06T16:15",
-     "Stade Rennais",
-     4,
-     3,
-     "Brest"
-    ],
-    [
-     "2026-12-06T14:00",
-     "Troyes",
-     1,
-     2,
-     "Olympique Lyon"
     ]
    ],
    "fixtures": []

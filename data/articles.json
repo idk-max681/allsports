@@ -1638,5 +1638,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560685",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T09:32:18.225Z",
+  "tr": {
+   "en": {
+    "t": "Brighton Hove Defeat Everton in Premier League Match",
+    "p": "Brighton Hove earned a 2-1 victory over Everton in their Premier League meeting.",
+    "b": [
+     "Brighton Hove played against Everton in a Premier League match on 2026-12-13. The home team took the lead during the first half of the contest. By half time, Brighton Hove held a 1-0 advantage over the visiting Everton side as both teams headed into the break.",
+     "In the second half, both clubs added goals to the scoreline. Brighton Hove finished the game with two goals, while Everton scored one goal. The Premier League fixture concluded with a final score of 2-1 in favor of the home team, Brighton Hove."
+    ]
+   },
+   "it": {
+    "t": "Brighton Hove Vince Contro Everton in Premier League",
+    "p": "Il Brighton Hove ha battuto Everton con il punteggio di 2-1 in Premier League.",
+    "b": [
+     "Brighton Hove ha affrontato Everton in una partita di Premier League disputata il 2026-12-13. La squadra di casa ha chiuso la prima frazione di gioco in vantaggio. Al termine del primo tempo, il risultato parziale vedeva infatti Brighton Hove avanti per 1-0 rispetto alla formazione ospite di Everton.",
+     "Nel corso della ripresa, entrambe le squadre hanno segnato ulteriori reti. Brighton Hove ha totalizzato due reti complessive nell'incontro, mentre Everton ha realizzato una sola rete. La sfida di Premier League si è quindi conclusa con la vittoria interna di Brighton Hove per 2-1."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560683",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T09:33:20.483Z",
+  "tr": {
+   "en": {
+    "t": "Crystal Palace Defeat Man United in Premier League Match",
+    "p": "Crystal Palace beat Man United two to one in a Premier League fixture.",
+    "b": [
+     "On 2026-12-13, Crystal Palace played against Man United in a Premier League match. The home team took the lead during the first half of the game. At half time, Crystal Palace led with one goal, while Man United had zero goals.",
+     "The match ended with a final score of 2-1 to Crystal Palace. Crystal Palace finished the fixture with two goals scored, and Man United recorded one goal. This result concluded the Premier League meeting between Crystal Palace and Man United."
+    ]
+   },
+   "it": {
+    "t": "Crystal Palace batte Man United nella partita di Premier League",
+    "p": "Il Crystal Palace ha vinto per due a uno contro il Man United in Premier League.",
+    "b": [
+     "Il 2026-12-13, Crystal Palace e Man United si sono affrontate in una partita di Premier League. Crystal Palace giocava in casa ed è andata in vantaggio durante la prima parte della gara. Alla fine del primo tempo, il punteggio era di uno a zero per Crystal Palace.",
+     "La partita si è conclusa con il risultato finale di due a uno in favore di Crystal Palace. La squadra di casa ha segnato due gol in totale, mentre Man United ne ha realizzato uno. L'incontro di Premier League si è così chiuso con questo punteggio."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-559594",
+  "sections": [
+   "ligue1"
+  ],
+  "category": "Ligue 1",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T09:35:33.572Z",
+  "tr": {
+   "en": {
+    "t": "Marseille Defeat Olympique Lyon in Ligue 1 Match",
+    "p": "Marseille secured a two to one victory against Olympique Lyon in Ligue 1.",
+    "b": [
+     "In a Ligue 1 match played on 2026-12-13, Olympique Lyon faced Marseille at home. The visiting team earned a victory with a final result of 2-1. Marseille scored two goals during the contest, while Olympique Lyon finished the game with one goal.",
+     "The score stood at 1-2 by the half time break, with Olympique Lyon holding one goal and Marseille holding two goals. Neither side added any further goals before the end of the Ligue 1 fixture, leaving Marseille as the winners of the match."
+    ]
+   },
+   "it": {
+    "t": "Marseille vince contro Olympique Lyon in Ligue 1",
+    "p": "Marseille ha superato Olympique Lyon con il risultato di due a uno.",
+    "b": [
+     "Nella partita di Ligue 1 disputata il 2026-12-13, Olympique Lyon ha giocato in casa contro Marseille. La squadra ospite ha ottenuto la vittoria con il punteggio di 2-1. Marseille ha segnato due reti nell'incontro, mentre Olympique Lyon ha concluso la sfida con un solo gol realizzato.",
+     "Il primo tempo si è chiuso sul risultato di 1-2, con una rete per Olympique Lyon e due reti per Marseille. Il punteggio non è più cambiato nel resto della partita valida per la Ligue 1, confermando il successo per la formazione ospite."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-558489",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T09:37:28.368Z",
+  "tr": {
+   "en": {
+    "t": "Napoli and Milan Draw in Serie A Match",
+    "p": "Napoli and Milan finished with a 1-1 draw in their Serie A match.",
+    "b": [
+     "In a Serie A match played on 2026-12-13, Napoli faced Milan. The two teams were tied at the break, with the half-time score remaining at 0-0. Neither Napoli nor Milan managed to score any goals during the first half of the fixture.",
+     "The match concluded with a 1-1 draw between the sides. Home team Napoli scored one goal, while away team Milan also scored one goal during the contest. The final result gave one goal to Napoli and one goal to Milan in this Serie A game."
+    ]
+   },
+   "it": {
+    "t": "Napoli e Milan pareggiano nella partita di Serie A",
+    "p": "La partita di Serie A tra Napoli e Milan si è conclusa sul punteggio di 1-1.",
+    "b": [
+     "Nella partita di Serie A disputata il 2026-12-13, il Napoli ha affrontato il Milan. Il primo tempo dell'incontro si è chiuso in parità, con il punteggio fermo sullo 0-0 all'intervallo. Nessuna delle due squadre ha segnato reti nella prima frazione di gioco della sfida.",
+     "Il confronto si è concluso con il risultato finale di 1-1. La squadra di casa, il Napoli, ha segnato un gol, mentre la formazione ospite, il Milan, ha realizzato a sua volta una rete. La partita della competizione di Serie A è terminata con questo pareggio."
+    ]
+   }
+  }
  }
 ]
