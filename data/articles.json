@@ -1778,5 +1778,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565885",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T10:15:45.375Z",
+  "tr": {
+   "en": {
+    "t": "Leverkusen Defeat Bremen in Bundesliga Match",
+    "p": "Leverkusen secured a three to zero victory away against Bremen in the Bundesliga.",
+    "b": [
+     "In a Bundesliga match played on 2026-12-13, Bremen hosted Leverkusen. The visiting team took the lead during the first half, entering the break with a score of one to zero. Bremen did not score any goals in the opening period of the contest.",
+     "Leverkusen added more goals before the final whistle to finish the match with three goals in total. Bremen finished the game without scoring, leaving the final score at three to zero in favor of Leverkusen at the conclusion of the Bundesliga fixture."
+    ]
+   },
+   "it": {
+    "t": "Leverkusen vince contro Bremen in Bundesliga",
+    "p": "Leverkusen ha ottenuto una vittoria per tre a zero contro Bremen in Bundesliga.",
+    "b": [
+     "Nella partita di Bundesliga disputata il 2026-12-13, Bremen ha affrontato in casa Leverkusen. La squadra ospite è andata in vantaggio durante la prima frazione di gioco, arrivando all'intervallo con il risultato di uno a zero. Bremen non ha realizzato reti prima della pausa.",
+     "Leverkusen ha incrementato il proprio vantaggio e ha concluso la gara con tre reti complessive. Bremen non è riuscita a segnare alcun gol per tutta la partita, determinando così il risultato finale di tre a zero per Leverkusen in questo incontro di Bundesliga."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560684",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-14",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T10:17:32.922Z",
+  "tr": {
+   "en": {
+    "t": "Hull City Defeat Tottenham in Premier League Match",
+    "p": "Hull City earned a two-goal victory over Tottenham in the Premier League.",
+    "b": [
+     "Hull City played against Tottenham in a Premier League match on 2026-12-14. The home team established an early advantage before the break. At half-time, Hull City had two goals and Tottenham had zero goals in the fixture.",
+     "The match finished with a final score of two goals for Hull City and zero goals for Tottenham. The scoreline matched the result recorded at half-time. Tottenham did not score any goals during the Premier League game, leaving Hull City with the victory."
+    ]
+   },
+   "it": {
+    "t": "Hull City batte Tottenham in Premier League",
+    "p": "Hull City ha superato Tottenham con il risultato finale di due a zero.",
+    "b": [
+     "Il 2026-12-14 si è disputata una partita di Premier League tra Hull City e Tottenham. La squadra di casa ha chiuso il primo tempo in vantaggio rispetto agli avversari. Al momento dell'intervallo, Hull City aveva segnato due reti, mentre Tottenham si trovava a quota zero reti.",
+     "La partita si è conclusa con il punteggio finale di due a zero. Hull City ha terminato la sfida con due reti complessive, mentre Tottenham ha registrato zero reti. Il risultato della gara di Premier League è rimasto identico a quello registrato all'intervallo."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564786",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T10:18:54.346Z",
+  "tr": {
+   "en": {
+    "t": "Real Sociedad Defeat Getafe in LaLiga",
+    "p": "Real Sociedad secured a two-goal victory over Getafe in LaLiga on 2026-12-13.",
+    "b": [
+     "Real Sociedad met Getafe in a LaLiga match on 2026-12-13. The home team established a lead before the interval, entering half time with a score of 1-0. Getafe did not score any goals during the opening period of the fixture.",
+     "Real Sociedad added another goal later in the match to finish with 2 goals. Getafe concluded the encounter without scoring, leaving the final score at 2-0 for Real Sociedad. The competition match took place on 2026-12-13 in LaLiga."
+    ]
+   },
+   "it": {
+    "t": "Real Sociedad Vince Contro Getafe in LaLiga",
+    "p": "Real Sociedad ha vinto per due a zero contro Getafe in LaLiga il 2026-12-13.",
+    "b": [
+     "La partita di LaLiga tra Real Sociedad e Getafe si è disputata il 2026-12-13. La squadra di casa si è portata in vantaggio durante la prima frazione di gioco, chiudendo il primo tempo sul punteggio parziale di 1-0, mentre Getafe non ha segnato alcuna rete.",
+     "Nel corso della sfida, Real Sociedad ha segnato un altro gol, raggiungendo un totale di 2 reti. Getafe è rimasto a quota zero gol segnati fino al termine dell'incontro. La partita valida per LaLiga si è conclusa con il risultato finale di 2-0."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564778",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-14",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T10:20:10.786Z",
+  "tr": {
+   "en": {
+    "t": "Espanyol and Celta Draw in LaLiga Match",
+    "p": "Espanyol and Celta finished with a one-one draw in their LaLiga match.",
+    "b": [
+     "Espanyol played against Celta in a LaLiga match on 2026-12-14. The game took place with Espanyol as the home side and Celta as the away team. By the end of the first half, Espanyol led the match with one goal, while Celta had zero goals at half time.",
+     "The LaLiga match concluded with a final score of one goal for Espanyol and one goal for Celta. Espanyol had one home goal, and Celta had one away goal at the end. This final result followed the earlier half-time score of one to zero for Espanyol."
+    ]
+   },
+   "it": {
+    "t": "Espanyol e Celta pareggiano nella partita di LaLiga",
+    "p": "La partita di LaLiga tra Espanyol e Celta è finita con il punteggio di uno a uno.",
+    "b": [
+     "Espanyol ha affrontato Celta in una partita di LaLiga disputata il 2026-12-14. Nella sfida, Espanyol era la squadra di casa e Celta era la squadra ospite. Al termine del primo tempo, Espanyol conduceva l'incontro con un gol segnato, mentre Celta aveva registrato zero gol all'intervallo.",
+     "La gara si è conclusa con il risultato finale di uno a uno tra le due formazioni. Espanyol ha chiuso con un gol in casa, mentre Celta ha terminato con un gol in trasferta. Questo esito ha seguito il parziale di uno a zero registrato alla fine del primo tempo."
+    ]
+   }
+  }
  }
 ]
