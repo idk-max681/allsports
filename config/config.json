@@ -1,15 +1,49 @@
 {
-  "languages": ["en", "it"],
+  "languages": [
+    "en",
+    "it"
+  ],
   "maxArticlesPerRun": 4,
   "geminiModel": "gemini-3.8-flash",
   "footballDataDelayMs": 7000,
   "competitions": [
-    { "code": "SA",  "section": "seriea",     "name": "Serie A",          "table": true },
-    { "code": "PL",  "section": "premier",    "name": "Premier League",   "table": true },
-    { "code": "PD",  "section": "laliga",     "name": "LaLiga",           "table": true },
-    { "code": "BL1", "section": "bundesliga", "name": "Bundesliga",       "table": true },
-    { "code": "FL1", "section": "ligue1",     "name": "Ligue 1",          "table": true },
-    { "code": "CL",  "section": "ucl",        "name": "Champions League", "table": false }
+    {
+      "code": "SA",
+      "section": "seriea",
+      "name": "Serie A",
+      "table": true
+    },
+    {
+      "code": "PL",
+      "section": "premier",
+      "name": "Premier League",
+      "table": true
+    },
+    {
+      "code": "PD",
+      "section": "laliga",
+      "name": "LaLiga",
+      "table": true
+    },
+    {
+      "code": "BL1",
+      "section": "bundesliga",
+      "name": "Bundesliga",
+      "table": true
+    },
+    {
+      "code": "FL1",
+      "section": "ligue1",
+      "name": "Ligue 1",
+      "table": true
+    },
+    {
+      "code": "CL",
+      "section": "ucl",
+      "name": "Champions League",
+      "table": false
+    }
   ],
-  "f1": true
+  "f1": true,
+  "paused": false
 }

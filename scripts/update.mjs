@@ -6,6 +6,7 @@ import { getJSON, sleep, MOCK, writeArticle, validateArticleText } from './lib.m
 
 const DIR = process.env.DATA_DIR || 'data';
 const cfg = JSON.parse(fs.readFileSync(process.env.CONFIG || 'config/config.json', 'utf8'));
+if (cfg.paused) { console.log('Updates are paused ("paused": true in config/config.json).'); process.exit(0); }
 const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
 const comps = cfg.competitions.filter((c) => !only.length || only.includes(c.code));
 const rd = (f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
