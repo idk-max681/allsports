@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15T10:08",
+ "asOf": "2026-12-15T14:06",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -132,13 +132,6 @@
   "premier": {
    "results": [
     [
-     "2026-12-14T20:00",
-     "Hull City",
-     2,
-     0,
-     "Tottenham"
-    ],
-    [
      "2026-12-13T19:00",
      "Crystal Palace",
      2,
@@ -257,13 +250,6 @@
   },
   "laliga": {
    "results": [
-    [
-     "2026-12-14T20:00",
-     "Espanyol",
-     1,
-     1,
-     "Celta"
-    ],
     [
      "2026-12-13T20:00",
      "Real Madrid",
