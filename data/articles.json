@@ -1953,5 +1953,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558498",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-13",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-15T23:44:07.359Z",
+  "tr": {
+   "en": {
+    "t": "Lazio Defeat Roma Two to One in Serie A",
+    "p": "Lazio secured a home victory over Roma in their Serie A match on 2026-12-13.",
+    "b": [
+     "In a Serie A match played on 2026-12-13, Lazio hosted Roma. The two sides were level at the break after both teams scored. Lazio had one goal and Roma had one goal at half-time, leaving the score balanced at one all.",
+     "Lazio added another goal to secure the win with two goals in total. Roma did not score again, ending the contest with one goal. The final result of the match was two for Lazio and one for Roma, concluding the league fixture."
+    ]
+   },
+   "it": {
+    "t": "La Lazio batte la Roma per due a uno in Serie A",
+    "p": "La Lazio ha ottenuto una vittoria casalinga contro la Roma nella partita del 2026-12-13.",
+    "b": [
+     "Nella partita di Serie A disputata il 2026-12-13, la Lazio ha affrontato in casa la Roma. La prima parte dell'incontro si è chiusa in parità, con entrambe le squadre capaci di segnare. Al momento dell'intervallo il risultato registrava un gol per la Lazio e un gol per la Roma.",
+     "Nel corso dell'incontro la squadra di casa ha realizzato una seconda rete per raggiungere due gol totali. La Roma non ha segnato ulteriori reti ed è rimasta a quota un gol. La sfida si è quindi conclusa con la vittoria della Lazio per due a uno."
+    ]
+   }
+  }
  }
 ]
