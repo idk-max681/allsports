@@ -23,6 +23,13 @@ assert.ok(rd(d1, 'tables.json').tables.seriea.startsWith('Lazio 12 3 0|Roma 10 3
 const live = rd(d1, 'live.json'); const fx = rd(d1, 'fixtures.json');
 assert.equal(fx.source, 'football-data.org'); assert.equal(fx.comps.seriea.results.length, 2); assert.equal(fx.comps.seriea.fixtures.length, 2); assert.equal(fx.comps.ucl.results.length, 1);
 assert.deepEqual(fx.comps.seriea.fixtures[0].slice(1), ['Juventus', 'Fiorentina']); assert.equal(fx.comps.laliga.results.length > 0, true); ok('results and fixtures refreshed (Serie A: 2 results + 2 fixtures sorted by time; other competitions keep their old data)');
+const lz = fx.comps.seriea.results.find((r) => r[1] === 'Lazio');
+assert.equal(lz[5], 'fd-900001'); const m1 = live.MATCH['fd-900001'];
+assert.equal(m1.ev.length, 5); assert.deepEqual(m1.ev[0].slice(0, 4), [12, 'h', 'g', 'Test Scorer One']); const pk = m1.ev.find((e) => e[0] === '45+2'); assert.deepEqual(pk.slice(0, 3), ['45+2', 'h', 'g']); assert.equal(pk[4], 'pen.'); assert.deepEqual(m1.ev.map((e) => parseInt(e[0])), [12, 30, 45, 60, 88]); assert.equal(m1.ev.find((e) => e[2] === 'y')[1], 'a');
+ok('goals and cards are fetched for new matches and attached to the result row (home/away side, penalty, yellow card)');
+const d3 = copy(); { const f3 = rd(d3, 'fixtures.json'); f3.comps.seriea.results.unshift(['2026-12-12T17:00', 'Lazio', 3, 1, 'Napoli', 'hand-key']); fs.writeFileSync(path.join(d3, 'fixtures.json'), JSON.stringify(f3)); }
+run(d3); assert.equal(rd(d3, 'fixtures.json').comps.seriea.results.find((r) => r[1] === 'Lazio')[5], 'hand-key');
+ok('details already attached to a match (e.g. added by hand) survive the hourly refresh');
 const r1b = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 4); ok('second run adds nothing (no duplicates)');
 
 // 2) a writer that invents a number must be rejected

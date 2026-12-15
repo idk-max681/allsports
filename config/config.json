@@ -45,5 +45,7 @@
     }
   ],
   "f1": true,
-  "paused": false
+  "paused": false,
+  "fetchEvents": true,
+  "maxEventLookups": 6
 }

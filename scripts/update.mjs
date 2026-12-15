@@ -38,7 +38,7 @@ for (const c of comps) {
     for (const x of m.matches || []) {
       const hg = x.score?.fullTime?.home, ag = x.score?.fullTime?.away;
       if (hg == null || ag == null) continue;
-      box.results.push([utc(x.utcDate), nm(x.homeTeam), hg, ag, nm(x.awayTeam)]);
+      box.results.push([utc(x.utcDate), nm(x.homeTeam), hg, ag, nm(x.awayTeam)]); (box.src ||= []).push(x);
       if (!MOCK && x.utcDate.slice(0, 10) < from) continue; // only the last 2 days become article candidates (the test data has fixed dates)
       const f = { type: 'match', id: `fd-${x.id}`, competition: c.name, section: c.section, date: x.utcDate.slice(0, 10), home: nm(x.homeTeam), away: nm(x.awayTeam), homeGoals: hg, awayGoals: ag, halfTime: x.score?.halfTime };
       finished.push(f); if (!have.has(f.id)) candidates.push({ facts: f, score: hg + ag });
@@ -59,7 +59,40 @@ if (cfg.f1 && !only.length) {
 }
 
 // ---- results + fixtures shown on the home panel, the league pages and the Results / Fixtures pages
+const side = (t, x) => (t?.id === x.homeTeam?.id ? 'h' : 'a');
+const minute = (g) => (g.injuryTime ? `${g.minute}+${g.injuryTime}` : g.minute);
+let lookups = 0;
 for (const [sec, box] of Object.entries(fxNew)) { // keep the old data of a competition whose request failed
+  if (!box.results.length && !box.fixtures.length) continue;
+  const old = new Map((fx.comps[sec]?.results || []).filter((r) => r[5]).map((r) => [`${r[0]}|${r[1]}|${r[4]}`, r[5]]));
+  box.results.forEach((r, i) => {
+    const x = box.src[i], key = `fd-${x.id}`;
+    if (live.MATCH[key]) { r[5] = key; return; }                 // details already saved
+    const kept = old.get(`${r[0]}|${r[1]}|${r[4]}`); if (kept) { r[5] = kept; return; } // e.g. hand-added details
+    box.todo = (box.todo || []).concat([[r, x, key]]);
+  });
+}
+// Goals and cards: best effort, newest matches first. The free football-data.org plan may not include them;
+// in that case the match dialog simply says that the details are not available.
+if (cfg.fetchEvents) {
+  const todo = Object.values(fxNew).flatMap((b) => b.todo || []).sort((p, q) => (p[0][0] < q[0][0] ? 1 : -1));
+  for (const [r, x, key] of todo) {
+    if (lookups >= (cfg.maxEventLookups ?? 6)) break;
+    lookups++;
+    try {
+      const d = await getJSON(`${FD}/matches/${x.id}`, { headers: fdHeaders, fixture: `fd-match-${x.id}` });
+      if (!MOCK) await sleep(cfg.footballDataDelayMs);
+      const ev = [];
+      for (const g of d.goals || []) ev.push([minute(g), side(g.team, x), 'g', g.scorer?.name || '', g.assist?.name || (g.type === 'PENALTY' ? 'pen.' : g.type === 'OWN' ? 'o.g.' : '')]);
+      for (const bk of d.bookings || []) if (/YELLOW/.test(bk.card || '')) ev.push([minute(bk), side(bk.team, x), 'y', bk.player?.name || '']);
+      if (!ev.length) continue;
+      ev.sort((p, q) => parseInt(p[0]) - parseInt(q[0]));
+      live.MATCH[key] = { h: nm(x.homeTeam), a: nm(x.awayTeam), s: [r[2], r[3]], c: [color(nm(x.homeTeam)), color(nm(x.awayTeam))], d: `${x.competition?.name || ''} · ${r[0].slice(0, 10)}`.replace(/^ · /, ''), st: null, ev, src: 'football-data.org' };
+      r[5] = key;
+    } catch (e) { log.push(`WARNING events ${x.id}: ${e.message}`); if (/^(401|403|429)/.test(e.message)) break; }
+  }
+}
+for (const [sec, box] of Object.entries(fxNew)) {
   if (!box.results.length && !box.fixtures.length) continue;
   fx.comps[sec] = { results: box.results.sort((p, q) => (p[0] < q[0] ? 1 : -1)), fixtures: box.fixtures.sort((p, q) => (p[0] < q[0] ? -1 : 1)) };
 }

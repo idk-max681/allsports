@@ -1,0 +1,6 @@
+{"id":900001,"competition":{"name":"Serie A"},"homeTeam":{"id":110,"name":"SS Lazio","shortName":"Lazio"},"awayTeam":{"id":113,"name":"SSC Napoli","shortName":"Napoli"},
+ "goals":[{"minute":12,"injuryTime":null,"type":"REGULAR","team":{"id":110},"scorer":{"name":"Test Scorer One"},"assist":{"name":"Test Assist"}},
+          {"minute":45,"injuryTime":2,"type":"PENALTY","team":{"id":110},"scorer":{"name":"Test Scorer Two"},"assist":null},
+          {"minute":60,"injuryTime":null,"type":"REGULAR","team":{"id":113},"scorer":{"name":"Test Scorer Three"},"assist":null},
+          {"minute":88,"injuryTime":null,"type":"REGULAR","team":{"id":110},"scorer":{"name":"Test Scorer Four"},"assist":null}],
+ "bookings":[{"minute":30,"team":{"id":113},"player":{"name":"Test Booked"},"card":"YELLOW"}]}
