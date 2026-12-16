@@ -1,10 +1,24 @@
 {
- "asOf": "2026-12-15T23:39",
+ "asOf": "2026-12-16T01:31",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
+    [
+     "2026-12-14T19:45",
+     "Juventus",
+     1,
+     2,
+     "Monza"
+    ],
+    [
+     "2026-12-14T17:30",
+     "Atalanta",
+     3,
+     0,
+     "Genoa"
+    ],
     [
      "2026-12-13T19:45",
      "Napoli",
@@ -60,20 +74,6 @@
      2,
      3,
      "Frosinone"
-    ],
-    [
-     "2026-12-07T19:45",
-     "Fiorentina",
-     3,
-     1,
-     "Cagliari"
-    ],
-    [
-     "2026-12-07T17:30",
-     "Venezia FC",
-     2,
-     1,
-     "Sassuolo"
     ]
    ],
    "fixtures": [
@@ -252,6 +252,41 @@
      "2026-12-21T20:00",
      "Chelsea",
      "Aston Villa"
+    ],
+    [
+     "2026-12-26T12:30",
+     "Aston Villa",
+     "Leeds United"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Everton",
+     "Sunderland"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Fulham",
+     "Brighton Hove"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Tottenham",
+     "Bournemouth"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Ipswich Town",
+     "Brentford"
+    ],
+    [
+     "2026-12-26T17:30",
+     "Hull City",
+     "Liverpool"
+    ],
+    [
+     "2026-12-26T20:00",
+     "Newcastle",
+     "Man City"
     ]
    ]
   },
@@ -333,13 +368,6 @@
      0,
      5,
      "Athletic"
-    ],
-    [
-     "2026-12-07T20:00",
-     "Sevilla FC",
-     6,
-     1,
-     "Málaga"
     ]
    ],
    "fixtures": [
