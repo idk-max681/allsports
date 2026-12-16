@@ -2023,5 +2023,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558496",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-14",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-16T07:29:11.387Z",
+  "tr": {
+   "en": {
+    "t": "Monza Defeats Juventus in Serie A Match",
+    "p": "Monza secured a two to one victory against Juventus on 2026-12-14.",
+    "b": [
+     "Juventus faced Monza in a Serie A match played on 2026-12-14. By the end of the first half, the home team held a lead of one goal to zero. Juventus was in front during the break, having scored the only goal of the opening period.",
+     "The away team changed the score in the second half of the contest. Monza scored two goals to take the lead before the game ended. The match finished with a final score of two goals for Monza and one goal for Juventus."
+    ]
+   },
+   "it": {
+    "t": "Monza batte Juventus in Serie A",
+    "p": "Monza ha ottenuto una vittoria per due a uno contro Juventus il 2026-12-14.",
+    "b": [
+     "Juventus e Monza si sono affrontate in una partita di Serie A il 2026-12-14. Al termine del primo tempo, la squadra di casa conduceva per una rete a zero. Juventus si trovava quindi in vantaggio all'intervallo, dopo aver segnato l'unico gol iniziale dell'incontro.",
+     "La squadra ospite ha modificato il risultato nel corso della seconda frazione di gioco. Monza ha realizzato due gol, superando la formazione avversaria. La partita si è conclusa con il punteggio finale di due reti per Monza e una rete per Juventus."
+    ]
+   }
+  }
  }
 ]
