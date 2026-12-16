@@ -1988,5 +1988,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558497",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-14",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-16T05:05:03.473Z",
+  "tr": {
+   "en": {
+    "t": "Atalanta Defeat Genoa in Serie A Match",
+    "p": "Atalanta earned a home victory against Genoa in Serie A on 2026-12-14.",
+    "b": [
+     "The Serie A match between Atalanta and Genoa took place on 2026-12-14. Atalanta played at home and secured a 3-0 victory against the visiting side. By the half-time break, the home team had already established a 1-0 advantage over Genoa.",
+     "Atalanta added more goals during the contest to finish with three goals, while Genoa did not score any goals. The fixture ended with a final score of 3-0 in favor of Atalanta, concluding the competition between the two clubs."
+    ]
+   },
+   "it": {
+    "t": "Atalanta Vince Contro Genoa in Serie A",
+    "p": "Atalanta ha ottenuto una vittoria casalinga contro Genoa in Serie A il 2026-12-14.",
+    "b": [
+     "La partita di Serie A tra Atalanta e Genoa si è svolta il 2026-12-14. La squadra di casa, Atalanta, ha superato la formazione ospite con il risultato finale di 3-0. Al termine del primo tempo, la squadra di casa conduceva l'incontro per 1-0.",
+     "Nel corso della partita Atalanta ha segnato tre reti complessive, mentre Genoa non ha realizzato alcun gol. Il confronto si è concluso con il punteggio di 3-0 a favore di Atalanta, che ha così chiuso la sfida casalinga valida per la Serie A."
+    ]
+   }
+  }
  }
 ]
