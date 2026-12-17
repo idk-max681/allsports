@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T23:50",
+ "asOf": "2026-12-17T01:24",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -287,6 +287,21 @@
      "2026-12-26T20:00",
      "Newcastle",
      "Man City"
+    ],
+    [
+     "2026-12-27T14:00",
+     "Coventry City",
+     "Chelsea"
+    ],
+    [
+     "2026-12-27T16:30",
+     "Man United",
+     "Nottingham"
+    ],
+    [
+     "2026-12-27T19:00",
+     "Crystal Palace",
+     "Arsenal"
     ]
    ]
   },
@@ -669,69 +684,6 @@
      0,
      0,
      "Como 1907"
-    ],
-    [
-     "2026-12-08T20:00",
-     "PAE AEK",
-     3,
-     3,
-     "Galatasaray"
-    ],
-    [
-     "2026-12-08T20:00",
-     "Man United",
-     1,
-     1,
-     "RB Leipzig"
-    ],
-    [
-     "2026-12-08T20:00",
-     "Roma",
-     0,
-     0,
-     "Sporting CP"
-    ],
-    [
-     "2026-12-08T20:00",
-     "Napoli",
-     2,
-     1,
-     "Club Brugge"
-    ],
-    [
-     "2026-12-08T20:00",
-     "Bayern",
-     3,
-     5,
-     "Slavia Praha"
-    ],
-    [
-     "2026-12-08T20:00",
-     "Aston Villa",
-     1,
-     1,
-     "PSG"
-    ],
-    [
-     "2026-12-08T20:00",
-     "Barça",
-     2,
-     1,
-     "Man City"
-    ],
-    [
-     "2026-12-08T17:45",
-     "Viking",
-     3,
-     2,
-     "Feyenoord"
-    ],
-    [
-     "2026-12-08T17:45",
-     "Villarreal",
-     4,
-     2,
-     "Sabah FK"
     ]
    ],
    "fixtures": []
