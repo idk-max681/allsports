@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T16:54",
+ "asOf": "2026-12-18T17:49",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -77,11 +77,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-18T17:30",
-     "Frosinone",
-     "Lazio"
-    ],
     [
      "2026-12-18T19:45",
      "Lecce",
