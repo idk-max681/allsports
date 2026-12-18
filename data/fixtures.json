@@ -1,17 +1,10 @@
 {
- "asOf": "2026-12-18T20:54",
+ "asOf": "2026-12-18T21:52",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
-    [
-     "2026-12-18T17:30",
-     "Frosinone",
-     2,
-     6,
-     "Lazio"
-    ],
     [
      "2026-12-14T19:45",
      "Juventus",
@@ -431,6 +424,13 @@
   "bundesliga": {
    "results": [
     [
+     "2026-12-18T19:30",
+     "Bayern",
+     2,
+     0,
+     "Bremen"
+    ],
+    [
      "2026-12-13T18:30",
      "Bremen",
      0,
@@ -495,6 +495,11 @@
     ]
    ],
    "fixtures": [
+    [
+     "2026-12-18T19:30",
+     "Bayern",
+     "Bremen"
+    ],
     [
      "2026-12-19T14:30",
      "Elversberg",
