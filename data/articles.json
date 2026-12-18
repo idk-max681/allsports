@@ -2058,5 +2058,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558482",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-18",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-18T20:01:15.208Z",
+  "tr": {
+   "en": {
+    "t": "Lazio Defeat Frosinone in Serie A Match",
+    "p": "Lazio earned a victory against Frosinone with six goals scored on 2026-12-18.",
+    "b": [
+     "A Serie A match took place on 2026-12-18 between home team Frosinone and away team Lazio. During the first part of the game, Lazio took the lead over the hosts. By half time, Lazio had scored two goals while Frosinone had scored zero goals.",
+     "The match continued with more scoring in the remaining period of play. Frosinone managed to score two goals at home. However, Lazio added more goals to reach a total of six away goals. The Serie A fixture ended with Lazio winning six to two against Frosinone."
+    ]
+   },
+   "it": {
+    "t": "La Lazio batte il Frosinone in Serie A",
+    "p": "La Lazio ha sconfitto il Frosinone segnando sei reti il 2026-12-18.",
+    "b": [
+     "Il 2026-12-18 si è giocata una partita di Serie A tra Frosinone e Lazio. La squadra di casa era Frosinone, mentre la formazione ospite era Lazio. Nel corso del primo tempo, Lazio è andata in vantaggio. All'intervallo il punteggio registrava zero reti per Frosinone e due gol per Lazio.",
+     "Nel secondo tempo della partita sono arrivate altre marcature per entrambe le formazioni. La squadra di Frosinone ha segnato due gol in totale. Gli ospiti di Lazio hanno invece totalizzato sei reti complessive. L'incontro di Serie A si è quindi concluso con il risultato di due a sei."
+    ]
+   }
+  }
  }
 ]
