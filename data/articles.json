@@ -2093,5 +2093,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558486",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-18",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-18T22:56:11.679Z",
+  "tr": {
+   "en": {
+    "t": "Inter Defeat Lecce in Serie A Match",
+    "p": "Inter earned a five to one away victory against Lecce in Serie A.",
+    "b": [
+     "Inter played against Lecce in a Serie A match on 2026-12-18. The away side built an early advantage during the contest. By the half-time break, Inter held a three to zero lead over the home team, while Lecce had not scored any goals yet.",
+     "The game finished with a five to one win for Inter. Lecce scored one goal during the match, while Inter finished with five goals in total. This result concluded the Serie A fixture between the two clubs."
+    ]
+   },
+   "it": {
+    "t": "Inter vince contro Lecce in Serie A",
+    "p": "Inter ha ottenuto una vittoria esterna per cinque a uno contro Lecce in Serie A.",
+    "b": [
+     "Inter ha giocato contro Lecce in una partita di Serie A il 2026-12-18. La squadra ospite ha preso il comando della gara fin dalla prima frazione. All'intervallo, Inter conduceva il confronto con il punteggio di tre a zero, mentre Lecce non aveva ancora segnato.",
+     "L'incontro si è concluso con la vittoria di Inter per cinque a uno. Lecce ha realizzato una sola rete complessiva, mentre la squadra in trasferta ha chiuso la partita con cinque reti totali in questo turno del campionato di Serie A."
+    ]
+   }
+  }
  }
 ]
