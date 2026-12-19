@@ -1,10 +1,31 @@
 {
- "asOf": "2026-12-19T20:51",
+ "asOf": "2026-12-19T21:49",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
+    [
+     "2026-12-19T19:45",
+     "Roma",
+     0,
+     3,
+     "Juventus"
+    ],
+    [
+     "2026-12-19T17:00",
+     "Milan",
+     1,
+     1,
+     "Como 1907"
+    ],
+    [
+     "2026-12-19T14:00",
+     "Sassuolo",
+     4,
+     1,
+     "Parma"
+    ],
     [
      "2026-12-18T19:45",
      "Lecce",
@@ -415,6 +436,26 @@
    ],
    "fixtures": [
     [
+     "2026-12-19T13:00",
+     "Sevilla FC",
+     "Santander"
+    ],
+    [
+     "2026-12-19T15:15",
+     "Valencia",
+     "Espanyol"
+    ],
+    [
+     "2026-12-19T17:30",
+     "Osasuna",
+     "Villarreal"
+    ],
+    [
+     "2026-12-19T20:00",
+     "Barça",
+     "Real Sociedad"
+    ],
+    [
      "2026-12-20T13:00",
      "Rayo Vallecano",
      "Málaga"
@@ -448,6 +489,41 @@
   },
   "bundesliga": {
    "results": [
+    [
+     "2026-12-19T17:30",
+     "RB Leipzig",
+     2,
+     0,
+     "Dortmund"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Augsburg",
+     3,
+     2,
+     "SC Paderborn"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Mainz",
+     2,
+     2,
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Leverkusen",
+     4,
+     1,
+     "Frankfurt"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Elversberg",
+     1,
+     1,
+     "HSV"
+    ],
     [
      "2026-12-18T19:30",
      "Bayern",
