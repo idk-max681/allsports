@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T11:49",
+ "asOf": "2026-12-19T13:06",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -208,11 +208,6 @@
    ],
    "fixtures": [
     [
-     "2026-12-19T12:30",
-     "Brentford",
-     "Newcastle"
-    ],
-    [
      "2026-12-19T15:00",
      "Leeds United",
      "Fulham"
@@ -398,11 +393,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-19T13:00",
-     "Sevilla FC",
-     "Santander"
-    ],
     [
      "2026-12-19T15:15",
      "Valencia",
