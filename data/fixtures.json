@@ -1,31 +1,10 @@
 {
- "asOf": "2026-12-19T21:49",
+ "asOf": "2026-12-19T22:48",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
-    [
-     "2026-12-19T19:45",
-     "Roma",
-     0,
-     3,
-     "Juventus"
-    ],
-    [
-     "2026-12-19T17:00",
-     "Milan",
-     1,
-     1,
-     "Como 1907"
-    ],
-    [
-     "2026-12-19T14:00",
-     "Sassuolo",
-     4,
-     1,
-     "Parma"
-    ],
     [
      "2026-12-18T19:45",
      "Lecce",
@@ -343,6 +322,13 @@
   "laliga": {
    "results": [
     [
+     "2026-12-19T20:00",
+     "Barça",
+     3,
+     0,
+     "Real Sociedad"
+    ],
+    [
      "2026-12-19T17:30",
      "Osasuna",
      1,
@@ -435,26 +421,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-19T13:00",
-     "Sevilla FC",
-     "Santander"
-    ],
-    [
-     "2026-12-19T15:15",
-     "Valencia",
-     "Espanyol"
-    ],
-    [
-     "2026-12-19T17:30",
-     "Osasuna",
-     "Villarreal"
-    ],
-    [
-     "2026-12-19T20:00",
-     "Barça",
-     "Real Sociedad"
-    ],
     [
      "2026-12-20T13:00",
      "Rayo Vallecano",

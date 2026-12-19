@@ -2653,5 +2653,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-564793",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T22:51:51.029Z",
+  "tr": {
+   "en": {
+    "t": "Barça Defeat Real Sociedad Three to Zero in LaLiga Match",
+    "p": "Barça secured a three to zero victory over Real Sociedad in LaLiga on 2026-12-19.",
+    "b": [
+     "In a LaLiga match played on 2026-12-19, home team Barça faced away team Real Sociedad. The home side took control of the score early during the contest. By the half-time break, Barça had scored two goals while Real Sociedad had scored zero goals.",
+     "The match concluded with Barça scoring another goal to reach a total of three goals. Real Sociedad finished the game without scoring, leaving their final tally at zero goals. Barça ended the LaLiga fixture as the winners with the final score standing at three to zero."
+    ]
+   },
+   "it": {
+    "t": "Barça Batte Real Sociedad Tre a Zero in LaLiga",
+    "p": "Il Barça ha vinto per tre a zero contro la Real Sociedad in LaLiga il 2026-12-19.",
+    "b": [
+     "Nella partita di LaLiga disputata il 2026-12-19, la squadra di casa Barça ha affrontato la squadra ospite Real Sociedad. La formazione di casa ha costruito il proprio vantaggio fin dalla prima parte dell'incontro. All'intervallo, il Barça conduceva con due reti segnate, mentre la Real Sociedad era ferma a quota zero.",
+     "L'incontro si è concluso con un altro gol per il Barça, che ha portato il proprio risultato finale a tre reti. La Real Sociedad non ha segnato alcun gol durante tutta la sfida. La partita valida per LaLiga è così terminata con la vittoria del Barça con il punteggio di tre a zero."
+    ]
+   }
+  }
  }
 ]
