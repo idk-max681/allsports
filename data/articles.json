@@ -2128,5 +2128,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565894",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-18",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T03:03:41.357Z",
+  "tr": {
+   "en": {
+    "t": "Bayern Defeats Bremen in Bundesliga Match",
+    "p": "Bayern secured a two to zero victory against Bremen in the Bundesliga.",
+    "b": [
+     "Bayern faced Bremen in a Bundesliga match on 2026-12-18. In this fixture, Bayern was the home side and Bremen was the away side. By the half time break, Bayern held a 1 to 0 lead over Bremen, having scored the single goal of that opening half.",
+     "The match concluded with Bayern recording 2 goals and Bremen finishing with 0 goals. Bayern retained the advantage to claim the win in this Bundesliga encounter. Bremen did not register any goals throughout the game, resulting in a final scoreline of 2 to 0 for Bayern."
+    ]
+   },
+   "it": {
+    "t": "Il Bayern batte il Bremen per 2 a 0 in Bundesliga",
+    "p": "Il Bayern ha sconfitto il Bremen con il risultato finale di 2 a 0 in Bundesliga.",
+    "b": [
+     "Il Bayern ha affrontato il Bremen in una partita di Bundesliga disputata il 2026-12-18. Il Bayern giocava come squadra di casa, mentre il Bremen era la formazione ospite. Alla fine del primo tempo, il punteggio parziale vedeva il Bayern in vantaggio per 1 a 0 sul Bremen.",
+     "L'incontro si è concluso con un totale di 2 gol per il Bayern e 0 gol per il Bremen. La squadra di casa ha così ottenuto la vittoria nella gara valida per la Bundesliga. Il Bremen non ha segnato alcuna rete durante l'evento, portando il risultato definitivo sul 2 a 0."
+    ]
+   }
+  }
  }
 ]
