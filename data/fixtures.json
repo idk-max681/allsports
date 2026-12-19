@@ -1,10 +1,17 @@
 {
- "asOf": "2026-12-19T18:58",
+ "asOf": "2026-12-19T19:49",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
+    [
+     "2026-12-19T17:00",
+     "Milan",
+     1,
+     1,
+     "Como 1907"
+    ],
     [
      "2026-12-19T14:00",
      "Sassuolo",
@@ -133,6 +140,13 @@
   "premier": {
    "results": [
     [
+     "2026-12-19T17:30",
+     "Liverpool",
+     2,
+     1,
+     "Tottenham"
+    ],
+    [
      "2026-12-19T15:00",
      "Bournemouth",
      1,
@@ -233,6 +247,31 @@
    ],
    "fixtures": [
     [
+     "2026-12-19T12:30",
+     "Brentford",
+     "Newcastle"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Leeds United",
+     "Fulham"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Man City",
+     "Hull City"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Bournemouth",
+     "Coventry City"
+    ],
+    [
+     "2026-12-19T17:30",
+     "Liverpool",
+     "Tottenham"
+    ],
+    [
      "2026-12-20T14:00",
      "Brighton Hove",
      "Ipswich Town"
@@ -326,6 +365,13 @@
   },
   "laliga": {
    "results": [
+    [
+     "2026-12-19T17:30",
+     "Osasuna",
+     1,
+     3,
+     "Villarreal"
+    ],
     [
      "2026-12-19T15:15",
      "Valencia",
@@ -451,6 +497,41 @@
   },
   "bundesliga": {
    "results": [
+    [
+     "2026-12-19T17:30",
+     "RB Leipzig",
+     2,
+     0,
+     "Dortmund"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Augsburg",
+     3,
+     2,
+     "SC Paderborn"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Mainz",
+     2,
+     2,
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Leverkusen",
+     4,
+     1,
+     "Frankfurt"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Elversberg",
+     1,
+     1,
+     "HSV"
+    ],
     [
      "2026-12-18T19:30",
      "Bayern",
