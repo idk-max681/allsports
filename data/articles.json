@@ -2163,5 +2163,75 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560695",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T15:54:35.821Z",
+  "tr": {
+   "en": {
+    "t": "Newcastle Defeat Brentford Four to One in Premier League Match",
+    "p": "Newcastle scored four goals to secure a victory away against Brentford.",
+    "b": [
+     "The Premier League fixture took place on 2026-12-19 between home team Brentford and away team Newcastle. The first half ended with both sides level after each team scored once, leaving the score at one to one at the break.",
+     "Newcastle added three more goals to finish the match with four goals in total. Brentford ended the game with one goal. The final result of the match was four to one in favor of Newcastle over the host team."
+    ]
+   },
+   "it": {
+    "t": "Newcastle vince quattro a uno contro Brentford in Premier League",
+    "p": "Newcastle ha superato Brentford fuori casa con il punteggio finale di quattro a uno.",
+    "b": [
+     "La partita di Premier League si è disputata in data 2026-12-19 tra la squadra di casa Brentford e Newcastle. La prima frazione di gioco si è conclusa in parità, con una rete segnata da ciascuna formazione per il parziale di uno a uno all'intervallo.",
+     "Al termine dell'incontro il punteggio totale ha visto Newcastle prevalere con quattro gol realizzati rispetto all'unico gol registrato da Brentford. L'esito finale della sfida ha quindi decretato la vittoria della formazione ospite contro i padroni di casa."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564797",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T15:57:15.000Z",
+  "tr": {
+   "en": {
+    "t": "Sevilla FC Defeat Santander 4-0 in LaLiga Match",
+    "p": "Sevilla FC secured a four-goal victory against Santander in their LaLiga fixture.",
+    "b": [
+     "Sevilla FC faced Santander in a LaLiga match on 2026-12-19. The home team established an early lead during the first half of the contest. By half-time, Sevilla FC were ahead with two goals, while Santander had not scored any goals before the break.",
+     "The match concluded with Sevilla FC scoring four goals in total. Santander did not manage to score throughout the game. The final result of this LaLiga fixture stood at 4-0 in favour of Sevilla FC, completing the home team's clean sheet."
+    ]
+   },
+   "it": {
+    "t": "Il Sevilla FC vince 4-0 contro il Santander in LaLiga",
+    "p": "Il Sevilla FC ha ottenuto una vittoria per quattro a zero contro il Santander in LaLiga.",
+    "b": [
+     "Il 2026-12-19 si è giocata la partita di LaLiga tra Sevilla FC e Santander. La squadra di casa ha preso il comando durante la prima frazione di gioco. All'intervallo, il punteggio parziale vedeva il Sevilla FC avanti per 2-0 rispetto agli avversari del Santander.",
+     "Nel corso della partita, il Sevilla FC ha segnato un totale di quattro reti. Il Santander non è riuscito a segnare alcun gol nell'arco dell'intero incontro. La sfida valida per LaLiga si è così chiusa sul risultato finale di 4-0 per il Sevilla FC."
+    ]
+   }
+  }
  }
 ]
