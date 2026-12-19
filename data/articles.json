@@ -2443,5 +2443,75 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560692",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T19:01:58.539Z",
+  "tr": {
+   "en": {
+    "t": "Leeds United defeat Fulham in Premier League match",
+    "p": "Leeds United secured a three to zero victory over Fulham on 2026-12-19.",
+    "b": [
+     "Leeds United played against Fulham in a Premier League match on 2026-12-19. The two sides were level when the first half ended. Neither Leeds United nor Fulham recorded a goal before the break, leaving the half-time score at zero to zero.",
+     "In the second half, the home team altered the scoreline. Leeds United scored three goals before the final whistle, while Fulham did not score any goals. The match finished with a final result of three goals for Leeds United and zero goals for Fulham."
+    ]
+   },
+   "it": {
+    "t": "Il Leeds United batte il Fulham in Premier League",
+    "p": "Il Leeds United ha vinto per tre a zero contro il Fulham il 2026-12-19.",
+    "b": [
+     "Il Leeds United ha affrontato il Fulham in una partita di Premier League il 2026-12-19. Durante la prima frazione di gioco nessuna delle due formazioni è riuscita a segnare. Al momento dell'intervallo, il punteggio tra Leeds United e Fulham era fermo sullo zero a zero.",
+     "Nella ripresa, la squadra di casa ha cambiato l'andamento della gara. Il Leeds United ha realizzato tre reti, mentre il Fulham non ha segnato alcun gol. L'incontro si è concluso con il risultato finale di tre a zero a favore del Leeds United."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560696",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T19:02:51.167Z",
+  "tr": {
+   "en": {
+    "t": "Man City defeat Hull City in Premier League match",
+    "p": "Man City secured a 2-1 victory over Hull City on 2026-12-19.",
+    "b": [
+     "Man City faced Hull City in a Premier League match on 2026-12-19. The home team took the lead during the first half, entering the break with a score of 1-0. Hull City did not score before halftime, leaving Man City ahead at the interval.",
+     "The match concluded with a final score of 2-1. Man City finished the contest with two goals, while Hull City scored one goal. This result confirmed the outcome for the two teams in their Premier League fixture held on that date."
+    ]
+   },
+   "it": {
+    "t": "Man City vince contro Hull City in Premier League",
+    "p": "Man City ha superato Hull City con il punteggio di 2-1 il 2026-12-19.",
+    "b": [
+     "Man City e Hull City si sono affrontate in Premier League nella data del 2026-12-19. La squadra di casa ha chiuso il primo tempo in vantaggio per 1-0. Hull City non ha segnato alcuna rete nella prima frazione di gioco prima dell'intervallo.",
+     "Al termine dell'incontro, il risultato finale è stato di 2-1. Man City ha totalizzato due reti complessive, mentre Hull City ha realizzato un solo gol. Questo esito ha stabilito il finale definitivo tra le due squadre nella competizione."
+    ]
+   }
+  }
  }
 ]

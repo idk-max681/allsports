@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T17:46",
+ "asOf": "2026-12-19T18:58",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -132,6 +132,34 @@
   },
   "premier": {
    "results": [
+    [
+     "2026-12-19T15:00",
+     "Bournemouth",
+     1,
+     1,
+     "Coventry City"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Man City",
+     2,
+     1,
+     "Hull City"
+    ],
+    [
+     "2026-12-19T15:00",
+     "Leeds United",
+     3,
+     0,
+     "Fulham"
+    ],
+    [
+     "2026-12-19T12:30",
+     "Brentford",
+     1,
+     4,
+     "Newcastle"
+    ],
     [
      "2026-12-14T20:00",
      "Hull City",
@@ -423,34 +451,6 @@
   },
   "bundesliga": {
    "results": [
-    [
-     "2026-12-19T14:30",
-     "Augsburg",
-     3,
-     2,
-     "SC Paderborn"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Mainz",
-     2,
-     2,
-     "1. FC Köln"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Leverkusen",
-     4,
-     1,
-     "Frankfurt"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Elversberg",
-     1,
-     1,
-     "HSV"
-    ],
     [
      "2026-12-18T19:30",
      "Bayern",
