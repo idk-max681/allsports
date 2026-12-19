@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T23:49",
+ "asOf": "2026-12-19T01:23",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -91,16 +91,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-18T17:30",
-     "Frosinone",
-     "Lazio"
-    ],
-    [
-     "2026-12-18T19:45",
-     "Lecce",
-     "Inter"
-    ],
     [
      "2026-12-19T14:00",
      "Sassuolo",
@@ -316,6 +306,21 @@
      "2026-12-27T19:00",
      "Crystal Palace",
      "Arsenal"
+    ],
+    [
+     "2026-12-29T19:30",
+     "Hull City",
+     "Leeds United"
+    ],
+    [
+     "2026-12-29T19:30",
+     "Tottenham",
+     "Brighton Hove"
+    ],
+    [
+     "2026-12-29T20:15",
+     "Everton",
+     "Man City"
     ]
    ]
   },
