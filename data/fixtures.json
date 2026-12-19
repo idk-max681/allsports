@@ -1,10 +1,17 @@
 {
- "asOf": "2026-12-19T15:50",
+ "asOf": "2026-12-19T16:54",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
+    [
+     "2026-12-19T14:00",
+     "Sassuolo",
+     4,
+     1,
+     "Parma"
+    ],
     [
      "2026-12-18T19:45",
      "Lecce",
@@ -91,6 +98,11 @@
     ]
    ],
    "fixtures": [
+    [
+     "2026-12-19T14:00",
+     "Sassuolo",
+     "Parma"
+    ],
     [
      "2026-12-19T17:00",
      "Milan",
@@ -452,6 +464,41 @@
   "bundesliga": {
    "results": [
     [
+     "2026-12-19T14:30",
+     "Augsburg",
+     3,
+     2,
+     "SC Paderborn"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Mainz",
+     2,
+     2,
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Leverkusen",
+     4,
+     1,
+     "Frankfurt"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Elversberg",
+     1,
+     1,
+     "HSV"
+    ],
+    [
+     "2026-12-18T19:30",
+     "Bayern",
+     2,
+     0,
+     "Bremen"
+    ],
+    [
      "2026-12-13T18:30",
      "Bremen",
      0,
@@ -516,6 +563,26 @@
     ]
    ],
    "fixtures": [
+    [
+     "2026-12-19T14:30",
+     "Elversberg",
+     "HSV"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Leverkusen",
+     "Frankfurt"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Mainz",
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Augsburg",
+     "SC Paderborn"
+    ],
     [
      "2026-12-19T17:30",
      "RB Leipzig",

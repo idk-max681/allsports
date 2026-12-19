@@ -2233,5 +2233,110 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565901",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T16:58:20.208Z",
+  "tr": {
+   "en": {
+    "t": "Augsburg Defeats SC Paderborn in Bundesliga Match",
+    "p": "Augsburg secured a home victory over SC Paderborn in their Bundesliga fixture.",
+    "b": [
+     "On 2026-12-19, Augsburg played against SC Paderborn in a Bundesliga match. The visiting side held an early advantage, leading 1-0 at half time. SC Paderborn scored one goal before the break, while the home team had zero goals at the end of the opening period.",
+     "The home team scored three goals in the game, while SC Paderborn finished with two goals. Augsburg concluded the match with a 3-2 victory over the visitors. This Bundesliga fixture ended with a total of five goals scored between the two competing sides."
+    ]
+   },
+   "it": {
+    "t": "Augsburg batte SC Paderborn nella partita di Bundesliga",
+    "p": "Augsburg ha ottenuto una vittoria casalinga contro SC Paderborn in Bundesliga.",
+    "b": [
+     "Il 2026-12-19, Augsburg ha affrontato SC Paderborn in una partita di Bundesliga. La squadra ospite era in vantaggio per 1-0 al termine del primo tempo. SC Paderborn ha segnato un gol prima dell'intervallo, mentre la squadra di casa non ha realizzato reti nella prima frazione.",
+     "Augsburg ha segnato tre reti durante l'incontro, mentre SC Paderborn ha concluso la gara con due reti. La partita si è conclusa con il risultato finale di 3-2 a favore dei padroni di casa. Questo incontro di Bundesliga ha visto un totale di cinque gol complessivi."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565899",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T16:59:53.490Z",
+  "tr": {
+   "en": {
+    "t": "Mainz and 1. FC Köln Draw in Bundesliga Match",
+    "p": "Mainz and 1. FC Köln finished with a two-two draw on 2026-12-19.",
+    "b": [
+     "A Bundesliga match took place on 2026-12-19 between Mainz and 1. FC Köln. Mainz played as the home team, while 1. FC Köln was the away side. By the half-time break, Mainz held the lead with two goals, whereas 1. FC Köln had scored one goal.",
+     "The match concluded with a final score of two goals for Mainz and two goals for 1. FC Köln. Mainz finished the game with two goals, and 1. FC Köln also finished with two goals, ending the Bundesliga contest in a draw."
+    ]
+   },
+   "it": {
+    "t": "Mainz e 1. FC Köln pareggiano in Bundesliga",
+    "p": "La partita tra Mainz e 1. FC Köln del 2026-12-19 è terminata due a due.",
+    "b": [
+     "Una partita di Bundesliga si è disputata il 2026-12-19 tra Mainz e 1. FC Köln. Mainz era la squadra di casa e 1. FC Köln era la formazione ospite. All'intervallo, Mainz aveva segnato due reti, mentre 1. FC Köln ne aveva realizzata una soltanto.",
+     "L'incontro si è concluso con due reti per Mainz e due reti per 1. FC Köln. Entrambe le formazioni hanno quindi chiuso la gara con due gol ciascuna, fissando il risultato finale della sfida di Bundesliga sulla parità assoluta."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565895",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T17:01:17.547Z",
+  "tr": {
+   "en": {
+    "t": "Elversberg and HSV Draw in Bundesliga Match",
+    "p": "Elversberg and HSV finished level at 1-1 after a scoreless first half.",
+    "b": [
+     "The Bundesliga match between Elversberg and HSV on 2026-12-19 ended in a 1-1 draw. The home team Elversberg faced away side HSV in the fixture. Neither team scored during the first half, leaving the score tied at 0-0 when the interval arrived.",
+     "Both clubs added to the scoreline after the break to conclude the game. Elversberg scored one goal as the host, and HSV also scored one goal as the visitor. With one goal for each side, the Bundesliga contest concluded with equal goals for both teams."
+    ]
+   },
+   "it": {
+    "t": "Pareggio tra Elversberg e HSV in Bundesliga",
+    "p": "La partita di Bundesliga tra Elversberg e HSV si è conclusa con il punteggio di 1-1.",
+    "b": [
+     "La partita di Bundesliga disputata il 2026-12-19 ha visto affrontarsi Elversberg in casa e HSV in trasferta. La prima frazione di gioco si è chiusa senza alcuna rete da ambo le parti, portando le due squadre all'intervallo con il risultato fermo sullo 0-0 iniziale.",
+     "Nel corso della sfida, la formazione di casa Elversberg ha segnato un gol, mentre HSV ha realizzato una rete per gli ospiti. La gara valida per la Bundesliga si è quindi conclusa con una rete per parte, fissando il risultato finale definitivo sul pareggio per 1-1."
+    ]
+   }
+  }
  }
 ]
