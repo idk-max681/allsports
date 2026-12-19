@@ -2338,5 +2338,110 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558480",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T17:49:54.033Z",
+  "tr": {
+   "en": {
+    "t": "Sassuolo Defeats Parma Four to One in Serie A",
+    "p": "Sassuolo earned a victory over Parma after trailing at the half-time break.",
+    "b": [
+     "Sassuolo played at home against Parma in a Serie A match on 2026-12-19. The away team held the advantage during the first part of the game. At half-time, Parma led the contest with one goal, while Sassuolo had not scored any goals yet.",
+     "Sassuolo changed the outcome later in the game by scoring four goals. Parma finished the fixture with only their single goal from earlier. The match concluded with a final result of four goals for Sassuolo and one goal for Parma in this Serie A fixture."
+    ]
+   },
+   "it": {
+    "t": "Il Sassuolo batte il Parma per quattro a uno in Serie A",
+    "p": "Il Sassuolo vince contro il Parma dopo essere stato in svantaggio al termine del primo tempo.",
+    "b": [
+     "Il Sassuolo ha affrontato in casa il Parma in una partita di Serie A disputata il 2026-12-19. La squadra ospite è andata in vantaggio durante la prima frazione di gioco. All'intervallo, il Parma conduceva l'incontro con un gol, mentre il Sassuolo non ne aveva ancora segnato alcuno.",
+     "Nel seguito della gara, la formazione di casa ha ribaltato la situazione realizzando quattro reti. Il Parma è rimasto fermo all'unica rete segnata. Il confronto di Serie A si è quindi concluso con il punteggio finale di quattro a uno in favore del Sassuolo."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565896",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T17:51:16.987Z",
+  "tr": {
+   "en": {
+    "t": "Leverkusen Defeats Frankfurt 4-1 in Bundesliga Match",
+    "p": "Leverkusen secured a 4-1 home victory against Frankfurt in the Bundesliga.",
+    "b": [
+     "In a Bundesliga match played on 2026-12-19, Leverkusen hosted Frankfurt. The home side took an early advantage during the opening period of the contest. By the half-time break, Leverkusen held a 1-0 lead over Frankfurt as the visiting team failed to score.",
+     "Leverkusen added three more goals in the second half, finishing the match with a total of four goals. Frankfurt scored once during the game, but it was not enough to alter the outcome. The Bundesliga fixture ended in a 4-1 victory for Leverkusen over Frankfurt."
+    ]
+   },
+   "it": {
+    "t": "Il Leverkusen batte il Frankfurt 4-1 in Bundesliga",
+    "p": "Il Leverkusen ha ottenuto una vittoria casalinga per 4-1 contro il Frankfurt in Bundesliga.",
+    "b": [
+     "In una partita di Bundesliga disputata il 2026-12-19, Leverkusen ha affrontato Frankfurt in casa. La squadra ospitante si è portata in vantaggio durante la prima frazione di gioco. All'intervallo, il punteggio della gara vedeva Leverkusen avanti per 1-0 contro la formazione ospite di Frankfurt.",
+     "Nel corso dell'incontro, Leverkusen ha incrementato il proprio bottino segnando altre reti per raggiungere un totale di quattro marcature. Frankfurt ha realizzato un solo gol durante la sfida. La partita valida per la Bundesliga si è quindi conclusa con il risultato finale di 4-1 per Leverkusen."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564791",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T17:51:46.766Z",
+  "tr": {
+   "en": {
+    "t": "Espanyol Defeat Valencia in LaLiga",
+    "p": "Espanyol earned a two-goal victory against Valencia in their LaLiga match.",
+    "b": [
+     "In a LaLiga fixture played on 2026-12-19, Valencia hosted Espanyol. The visiting team established an early lead during the first half. By the half-time break, Espanyol held a two-goal advantage over Valencia, who had not scored any goals yet in the match.",
+     "Neither team added to the scoreline during the remainder of the contest. Espanyol finished the match with two goals, while Valencia concluded the game with zero goals. The LaLiga encounter ended in a two to zero victory for the away side."
+    ]
+   },
+   "it": {
+    "t": "Espanyol Vince Due a Zero Contro Valencia in LaLiga",
+    "p": "Espanyol ha superato Valencia con due reti nella partita di LaLiga.",
+    "b": [
+     "Nella partita di LaLiga disputata il 2026-12-19, Valencia ha affrontato in casa Espanyol. La squadra ospite ha costruito il proprio vantaggio durante il primo tempo. All'intervallo, il punteggio vedeva Espanyol avanti per due a zero, mentre Valencia non aveva ancora segnato alcun gol nell'incontro.",
+     "Nel resto della sfida non ci sono state altre reti da parte di nessuna delle due formazioni. Espanyol ha concluso la gara con due gol, mentre Valencia è rimasta a quota zero reti. Il confronto di LaLiga si è così chiuso con il risultato finale di due a zero."
+    ]
+   }
+  }
  }
 ]

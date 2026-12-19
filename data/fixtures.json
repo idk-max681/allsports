@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T16:54",
+ "asOf": "2026-12-19T17:46",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -99,16 +99,6 @@
    ],
    "fixtures": [
     [
-     "2026-12-19T14:00",
-     "Sassuolo",
-     "Parma"
-    ],
-    [
-     "2026-12-19T17:00",
-     "Milan",
-     "Como 1907"
-    ],
-    [
      "2026-12-19T19:45",
      "Roma",
      "Juventus"
@@ -142,13 +132,6 @@
   },
   "premier": {
    "results": [
-    [
-     "2026-12-19T12:30",
-     "Brentford",
-     1,
-     4,
-     "Newcastle"
-    ],
     [
      "2026-12-14T20:00",
      "Hull City",
@@ -221,31 +204,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-19T12:30",
-     "Brentford",
-     "Newcastle"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Leeds United",
-     "Fulham"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Man City",
-     "Hull City"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Bournemouth",
-     "Coventry City"
-    ],
-    [
-     "2026-12-19T17:30",
-     "Liverpool",
-     "Tottenham"
-    ],
     [
      "2026-12-20T14:00",
      "Brighton Hove",
@@ -341,6 +299,13 @@
   "laliga": {
    "results": [
     [
+     "2026-12-19T15:15",
+     "Valencia",
+     0,
+     2,
+     "Espanyol"
+    ],
+    [
      "2026-12-19T13:00",
      "Sevilla FC",
      4,
@@ -419,11 +384,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-19T17:30",
-     "Osasuna",
-     "Villarreal"
-    ],
     [
      "2026-12-19T20:00",
      "Barça",
@@ -563,31 +523,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-19T14:30",
-     "Elversberg",
-     "HSV"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Leverkusen",
-     "Frankfurt"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Mainz",
-     "1. FC Köln"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Augsburg",
-     "SC Paderborn"
-    ],
-    [
-     "2026-12-19T17:30",
-     "RB Leipzig",
-     "Dortmund"
-    ],
     [
      "2026-12-20T14:30",
      "Freiburg",
