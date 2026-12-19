@@ -2688,5 +2688,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558481",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T23:48:52.073Z",
+  "tr": {
+   "en": {
+    "t": "Juventus Defeats Roma in Serie A Match",
+    "p": "Juventus beat Roma with three goals away from home in a Serie A fixture.",
+    "b": [
+     "In a Serie A match played on 2026-12-19, Roma hosted Juventus. The visiting side established a lead during the first half of the match. At half time, Juventus held an advantage of two goals to zero against the home team Roma in this league encounter.",
+     "Juventus added another goal during the remainder of the contest, bringing their total to three goals. Roma did not score any goals in the match. The Serie A game concluded with a final result of zero goals for Roma and three goals for the away team Juventus."
+    ]
+   },
+   "it": {
+    "t": "Juventus batte Roma in Serie A",
+    "p": "Juventus ha superato Roma con il risultato finale di tre a zero in Serie A.",
+    "b": [
+     "Nella partita di Serie A del 2026-12-19, Roma ha giocato in casa contro Juventus. La squadra in trasferta ha segnato nel primo tempo della sfida. All'intervallo, il punteggio registrato era di zero reti per la squadra di casa Roma e due reti per la formazione ospite Juventus.",
+     "La formazione ospite ha aumentato il proprio punteggio fino a tre reti complessive nel resto della gara. Roma non ha realizzato alcuna rete in questo incontro. La partita valida per Serie A si è chiusa con il punteggio finale di zero reti per Roma e tre reti per Juventus."
+    ]
+   }
+  }
  }
 ]
