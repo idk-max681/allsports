@@ -2618,5 +2618,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560700",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-19T20:55:01.359Z",
+  "tr": {
+   "en": {
+    "t": "Liverpool Defeat Tottenham in Premier League Match",
+    "p": "Liverpool earned a 2-1 victory over Tottenham in their Premier League fixture.",
+    "b": [
+     "Liverpool faced Tottenham in a Premier League match on 2026-12-19. The home team established an advantage in the opening period of the contest. At half time, Liverpool held a 1-0 lead over Tottenham after scoring once while keeping the visiting side from scoring.",
+     "In the second half, both teams added to the scoreline. Liverpool scored another goal to reach two goals, while Tottenham recorded one goal. The match concluded with a final result of 2-1, securing the victory for Liverpool at home against Tottenham."
+    ]
+   },
+   "it": {
+    "t": "Liverpool Vince Contro Tottenham in Premier League",
+    "p": "Il Liverpool ha battuto il Tottenham per 2-1 nella partita di Premier League.",
+    "b": [
+     "Liverpool ha affrontato Tottenham in una partita di Premier League il 2026-12-19. La squadra di casa è passata in vantaggio durante la prima metà dell'incontro. All'intervallo, il punteggio era di 1-0 a favore di Liverpool, mentre Tottenham non aveva ancora segnato alcuna rete nella sfida.",
+     "Nel secondo tempo entrambe le squadre hanno trovato la via della rete. Liverpool ha realizzato il secondo gol, mentre Tottenham ha segnato un gol. La partita si è conclusa con il risultato finale di 2-1 per i padroni di casa contro la formazione ospite."
+    ]
+   }
+  }
  }
 ]
