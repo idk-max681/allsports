@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T03:58",
+ "asOf": "2026-12-20T04:56",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -497,6 +497,41 @@
   },
   "bundesliga": {
    "results": [
+    [
+     "2026-12-19T17:30",
+     "RB Leipzig",
+     2,
+     0,
+     "Dortmund"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Augsburg",
+     3,
+     2,
+     "SC Paderborn"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Mainz",
+     2,
+     2,
+     "1. FC Köln"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Leverkusen",
+     4,
+     1,
+     "Frankfurt"
+    ],
+    [
+     "2026-12-19T14:30",
+     "Elversberg",
+     1,
+     1,
+     "HSV"
+    ],
     [
      "2026-12-18T19:30",
      "Bayern",
