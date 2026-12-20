@@ -3283,5 +3283,75 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558483",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T23:03:29.379Z",
+  "tr": {
+   "en": {
+    "t": "Atalanta and Napoli Draw 2-2 in Serie A Match",
+    "p": "Atalanta and Napoli played to a 2-2 draw in their Serie A match on 2026-12-20.",
+    "b": [
+     "A Serie A match between Atalanta and Napoli took place on 2026-12-20. The fixture concluded with both teams sharing the points after a 2-2 draw. The home team Atalanta and the visiting team Napoli each scored two goals during the course of the game.",
+     "At half time, Napoli led the contest with two goals to one goal for Atalanta. By the end of the match, Atalanta recorded two goals while Napoli also finished with two goals, resulting in a level final score for the two sides."
+    ]
+   },
+   "it": {
+    "t": "Atalanta e Napoli pareggiano 2-2 in Serie A",
+    "p": "La partita di Serie A del 2026-12-20 tra Atalanta e Napoli è finita 2-2.",
+    "b": [
+     "Il 2026-12-20 si è disputata una partita di Serie A tra Atalanta e Napoli. Il confronto si è concluso con un pareggio per 2-2. La squadra di casa Atalanta e la formazione ospite Napoli hanno terminato la sfida con due reti segnate ciascuna.",
+     "Alla fine del primo tempo, il punteggio era di una rete per Atalanta e due reti per Napoli. Al termine della partita, Atalanta ha raggiunto due reti, mentre Napoli ha confermato due reti, portando la sfida a un risultato definitivo di parità."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564796",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T23:04:37.725Z",
+  "tr": {
+   "en": {
+    "t": "Real Madrid Defeats Deportivo in LaLiga Match",
+    "p": "Real Madrid secured a three-goal victory over Deportivo in their LaLiga fixture on 2026-12-20.",
+    "b": [
+     "Real Madrid traveled to face Deportivo in a LaLiga match played on 2026-12-20. The away side took the lead during the first period of the game, entering the half-time break with a score of 1-0 after holding Deportivo without any goals.",
+     "In the second half, Real Madrid extended their advantage by scoring two more goals. Deportivo did not manage to score throughout the contest. The match ended with a final result of 3-0 in favor of Real Madrid in the LaLiga competition."
+    ]
+   },
+   "it": {
+    "t": "Real Madrid vince contro Deportivo nella partita di LaLiga",
+    "p": "Real Madrid ha ottenuto una vittoria per tre a zero contro Deportivo nella gara del 2026-12-20.",
+    "b": [
+     "Il 2026-12-20 si è disputata la partita di LaLiga tra Deportivo e Real Madrid. La squadra ospite è andata all'intervallo in vantaggio, registrando un parziale di 1-0 al termine del primo tempo, mentre Deportivo non ha realizzato gol.",
+     "Durante la seconda parte della gara, Real Madrid ha incrementato il proprio vantaggio realizzando altri due gol. Deportivo ha concluso l'incontro con zero reti all'attivo. La sfida di LaLiga è così terminata con il risultato finale di 3-0 per Real Madrid."
+    ]
+   }
+  }
  }
 ]
