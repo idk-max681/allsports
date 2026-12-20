@@ -2793,5 +2793,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-564795",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T17:22:15.803Z",
+  "tr": {
+   "en": {
+    "t": "Rayo Vallecano Defeat Málaga in LaLiga Match",
+    "p": "Rayo Vallecano earned a 3-2 victory against Málaga in a LaLiga match on 2026-12-20.",
+    "b": [
+     "Rayo Vallecano faced Málaga in a LaLiga match on 2026-12-20. The home team was Rayo Vallecano, and the away team was Málaga. During the first half of the match, both sides scored. At half time, the score stood level at 1-1 between the two teams.",
+     "By the end of the match, Rayo Vallecano had scored 3 goals in total. Málaga finished the match with 2 goals. Consequently, the final result was 3-2 in favor of Rayo Vallecano, concluding the LaLiga match between the home club and the visiting team."
+    ]
+   },
+   "it": {
+    "t": "Rayo Vallecano Vince Contro Málaga in Una Partita di LaLiga",
+    "p": "Il 2026-12-20 Rayo Vallecano ha sconfitto Málaga per 3-2 in LaLiga.",
+    "b": [
+     "Rayo Vallecano ha affrontato Málaga in una partita valida per LaLiga il 2026-12-20. Rayo Vallecano giocava in casa, mentre Málaga era la squadra ospite. Nel corso del primo tempo entrambe le formazioni hanno segnato una rete, portando il risultato provvisorio sull'1-1 all'intervallo.",
+     "Al termine dell'incontro, il totale dei gol segnati da Rayo Vallecano è salito a 3, mentre Málaga ha chiuso la gara con 2 reti. La partita di LaLiga si è quindi conclusa con la vittoria della squadra di casa per 3-2."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560693",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T17:22:55.782Z",
+  "tr": {
+   "en": {
+    "t": "Brighton Hove Defeat Ipswich Town Four to Zero in Premier League",
+    "p": "Brighton Hove secured a four to zero win against Ipswich Town in the Premier League.",
+    "b": [
+     "On 2026-12-20, Brighton Hove played at home against Ipswich Town in the Premier League. By half time, the home team had a score of 1, while the away team had 0 goals. Brighton Hove held the lead after the first half of the match.",
+     "The match ended with Brighton Hove scoring 4 goals and Ipswich Town scoring 0 goals. With this result, the home team concluded the Premier League fixture with 4 goals to 0 against the away team. No goals were recorded for Ipswich Town throughout the entire game."
+    ]
+   },
+   "it": {
+    "t": "Brighton Hove batte Ipswich Town quattro a zero in Premier League",
+    "p": "Brighton Hove ha vinto quattro a zero contro Ipswich Town nella partita di Premier League.",
+    "b": [
+     "Il 2026-12-20, Brighton Hove ha affrontato in casa Ipswich Town in una partita di Premier League. All'intervallo, la squadra di casa era sul punteggio di 1 a 0 contro la squadra ospite. Brighton Hove conduceva quindi la sfida al termine del primo tempo senza subire alcuna rete da Ipswich Town.",
+     "La partita si è conclusa con il risultato finale di 4 a 0 per la formazione di casa. Brighton Hove ha segnato 4 gol in questo incontro di Premier League, mentre Ipswich Town ha terminato la partita con 0 gol segnati complessivamente nell'arco della gara."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560697",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T17:24:10.664Z",
+  "tr": {
+   "en": {
+    "t": "Sunderland and Crystal Palace Draw Two All in Premier League Match",
+    "p": "Sunderland came back from two goals down at half time to draw with Crystal Palace.",
+    "b": [
+     "Sunderland and Crystal Palace played to a 2-2 draw in their Premier League match on 2026-12-20. The away team held an advantage during the opening period of the game. At half time, Crystal Palace led with two goals while Sunderland had not scored any goals yet.",
+     "In the second half, the home team managed to change the scoreline. Sunderland scored two goals to level the match before the final whistle. Crystal Palace did not add to their tally, leaving the contest tied at two goals each at the end of the fixture."
+    ]
+   },
+   "it": {
+    "t": "Sunderland e Crystal Palace pareggiano due a due in Premier League",
+    "p": "La partita tra Sunderland e Crystal Palace si è conclusa con due reti per parte.",
+    "b": [
+     "Il 2026-12-20 si è disputata la gara di Premier League tra Sunderland e Crystal Palace. La squadra ospite ha trovato due reti nel corso della prima frazione di gioco. All'intervallo il punteggio vedeva Crystal Palace in vantaggio per due a zero, mentre Sunderland era ancora fermo a quota zero reti.",
+     "Nel secondo tempo la formazione di casa ha segnato due gol pareggiando il confronto. La squadra di Crystal Palace non ha realizzato altre reti dopo l'intervallo. Il confronto si è concluso con il punteggio finale di due a due tra Sunderland e Crystal Palace."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-558488",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T17:26:04.403Z",
+  "tr": {
+   "en": {
+    "t": "Monza Defeat Venezia FC in Serie A Match",
+    "p": "Monza secured a two to one victory against Venezia FC in Serie A.",
+    "b": [
+     "In a Serie A match played on 2026-12-20, Venezia FC hosted Monza. Both teams scored during the first half of the game. At half-time, the score was level at 1-1, with Venezia FC having one goal and Monza having one goal.",
+     "Monza added another goal to their tally before the end of the match. The Serie A fixture finished with Monza scoring two goals and Venezia FC finishing with one goal. The final result of the contest was a 2-1 win for away side Monza."
+    ]
+   },
+   "it": {
+    "t": "Monza vince contro Venezia FC in Serie A",
+    "p": "Monza ha battuto Venezia FC con il risultato finale di due a uno.",
+    "b": [
+     "Nella partita di Serie A del 2026-12-20, Venezia FC ha giocato in casa contro Monza. Nel corso del primo tempo entrambe le formazioni hanno segnato una rete ciascuna. All'intervallo il punteggio parziale dell'incontro era in perfetta parità, fermo sul risultato di uno a uno.",
+     "Monza ha trovato un'altra rete nel corso della sfida, portando il proprio totale a due gol. La partita si è conclusa con il punteggio di due a uno in favore della formazione ospite, mentre Venezia FC ha chiuso l'incontro con un solo gol realizzato."
+    ]
+   }
+  }
  }
 ]
