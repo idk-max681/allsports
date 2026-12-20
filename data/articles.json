@@ -3038,5 +3038,110 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560699",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T19:55:59.081Z",
+  "tr": {
+   "en": {
+    "t": "Arsenal Win 3-2 Against Man United in Premier League",
+    "p": "Arsenal defeated Man United by three goals to two in their Premier League meeting.",
+    "b": [
+     "On 2026-12-20, Arsenal played at home against Man United in the Premier League. Arsenal scored two goals in the first half, while Man United scored one goal. This left the home team leading 2-1 at the half-time break of the match.",
+     "The fixture concluded with a final result of 3-2 to Arsenal. In total, Arsenal recorded three goals and Man United recorded two goals during the Premier League game. The match ended with Arsenal claiming the victory over the away side."
+    ]
+   },
+   "it": {
+    "t": "Arsenal batte Man United 3-2 in Premier League",
+    "p": "Arsenal ha superato Man United con il punteggio di 3-2 in Premier League.",
+    "b": [
+     "Il 2026-12-20, Arsenal ha affrontato in casa Man United in una partita di Premier League. La squadra di casa ha chiuso la prima frazione in vantaggio, portandosi sul risultato di 2-1 al riposo. Man United ha infatti realizzato una rete, mentre Arsenal ne ha segnate due prima dell'intervallo.",
+     "L'incontro di Premier League si è concluso con la vittoria di Arsenal per 3-2. Complessivamente, la squadra di casa ha segnato tre gol nel corso della gara, mentre Man United ne ha segnati due. Con questo punteggio finale si è chiusa la sfida disputata il 2026-12-20."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560694",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T19:57:08.363Z",
+  "tr": {
+   "en": {
+    "t": "Nottingham Defeats Everton in Premier League Match",
+    "p": "Nottingham secured a two to one victory against Everton in their Premier League fixture.",
+    "b": [
+     "A Premier League match took place on 2026-12-20 between Nottingham and Everton. Nottingham played at home, while Everton was the away team. By the end of the first half, the home side held a lead, as Nottingham had scored one goal and Everton had scored zero.",
+     "The fixture concluded with a final score of two goals for Nottingham and one goal for Everton. With this result, Nottingham finished the Premier League game as the winner, having scored more goals than Everton by the conclusion of the match."
+    ]
+   },
+   "it": {
+    "t": "Nottingham batte Everton in Premier League",
+    "p": "Nottingham ha superato Everton con il risultato finale di due a uno in Premier League.",
+    "b": [
+     "Una partita di Premier League si è svolta in data 2026-12-20 tra Nottingham ed Everton. La squadra di casa era Nottingham, mentre Everton giocava come squadra ospite. Al termine del primo tempo, il punteggio registrato era di una rete a zero in favore di Nottingham.",
+     "La partita si è conclusa con due reti segnate da Nottingham e una rete segnata da Everton. Nottingham ha così chiuso la gara di Premier League con la vittoria, avendo totalizzato più reti rispetto a Everton al termine del confronto disputato."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-558487",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T19:57:59.225Z",
+  "tr": {
+   "en": {
+    "t": "Torino Defeat Cagliari 1-0 in Serie A Match",
+    "p": "Torino secured a 1-0 victory over Cagliari in their Serie A match on 2026-12-20.",
+    "b": [
+     "Torino met Cagliari in a Serie A match played on 2026-12-20. During the first half of the contest, the home side scored one goal while Cagliari did not score any goals. Torino led 1-0 at the half-time break.",
+     "Neither team added any goals in the second half of the match. Torino finished the game with one goal, while Cagliari ended the match with zero goals. The match concluded with a 1-0 win for Torino in this Serie A fixture."
+    ]
+   },
+   "it": {
+    "t": "Il Torino batte il Cagliari 1-0 in Serie A",
+    "p": "Il Torino ha ottenuto una vittoria per 1-0 contro il Cagliari nella partita di Serie A del 2026-12-20.",
+    "b": [
+     "Torino e Cagliari si sono affrontate in una partita di Serie A disputata il 2026-12-20. La squadra di casa ha segnato un gol nel corso del primo tempo, mentre Cagliari non ha segnato alcuna rete. Torino era dunque in vantaggio per 1-0 all'intervallo.",
+     "Nessuna delle due formazioni ha segnato ulteriori reti durante il resto dell'incontro. Torino ha concluso la sfida con un gol all'attivo, mentre Cagliari è rimasto a quota zero gol. L'incontro di Serie A si è chiuso con il risultato finale di 1-0 per Torino."
+    ]
+   }
+  }
  }
 ]
