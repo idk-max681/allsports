@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T23:44",
+ "asOf": "2026-12-20T01:18",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -102,13 +102,6 @@
      0,
      0,
      "Venezia FC"
-    ],
-    [
-     "2026-12-11T19:45",
-     "Udinese",
-     2,
-     3,
-     "Frosinone"
     ]
    ],
    "fixtures": [
@@ -249,31 +242,6 @@
    ],
    "fixtures": [
     [
-     "2026-12-19T12:30",
-     "Brentford",
-     "Newcastle"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Leeds United",
-     "Fulham"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Man City",
-     "Hull City"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Bournemouth",
-     "Coventry City"
-    ],
-    [
-     "2026-12-19T17:30",
-     "Liverpool",
-     "Tottenham"
-    ],
-    [
      "2026-12-20T14:00",
      "Brighton Hove",
      "Ipswich Town"
@@ -362,11 +330,74 @@
      "2026-12-29T20:15",
      "Everton",
      "Man City"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Fulham",
+     "Arsenal"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Coventry City",
+     "Brentford"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Newcastle",
+     "Nottingham"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Man United",
+     "Sunderland"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Crystal Palace",
+     "Bournemouth"
+    ],
+    [
+     "2026-12-30T20:15",
+     "Aston Villa",
+     "Liverpool"
+    ],
+    [
+     "2026-12-30T20:15",
+     "Ipswich Town",
+     "Chelsea"
     ]
    ]
   },
   "laliga": {
    "results": [
+    [
+     "2026-12-19T20:00",
+     "Barça",
+     3,
+     0,
+     "Real Sociedad"
+    ],
+    [
+     "2026-12-19T17:30",
+     "Osasuna",
+     1,
+     3,
+     "Villarreal"
+    ],
+    [
+     "2026-12-19T15:15",
+     "Valencia",
+     0,
+     2,
+     "Espanyol"
+    ],
+    [
+     "2026-12-19T13:00",
+     "Sevilla FC",
+     4,
+     0,
+     "Santander"
+    ],
     [
      "2026-12-14T20:00",
      "Espanyol",
@@ -429,13 +460,6 @@
      3,
      3,
      "Alavés"
-    ],
-    [
-     "2026-12-11T20:00",
-     "Elche",
-     0,
-     0,
-     "Sevilla FC"
     ]
    ],
    "fixtures": [
@@ -570,13 +594,6 @@
      1,
      4,
      "Elversberg"
-    ],
-    [
-     "2026-12-11T19:30",
-     "HSV",
-     1,
-     3,
-     "Schalke"
     ]
    ],
    "fixtures": [
@@ -654,13 +671,6 @@
      2,
      0,
      "Paris FC"
-    ],
-    [
-     "2026-12-11T19:45",
-     "Auxerre",
-     1,
-     1,
-     "Toulouse"
     ]
    ],
    "fixtures": []

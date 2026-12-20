@@ -2723,5 +2723,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565898",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-19",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T01:23:57.225Z",
+  "tr": {
+   "en": {
+    "t": "RB Leipzig Defeat Dortmund Two to Zero in Bundesliga Match",
+    "p": "RB Leipzig secured a two-goal victory over Dortmund in their Bundesliga fixture.",
+    "b": [
+     "On 2026-12-19, RB Leipzig played at home against Dortmund in a Bundesliga match. The home side took the lead during the first half of the game. At half-time, RB Leipzig held a one to zero advantage over Dortmund.",
+     "RB Leipzig added another goal to finish the Bundesliga fixture with two goals in total. Dortmund did not score during the match, ending the game with zero goals. The final result concluded with a two to zero victory for RB Leipzig."
+    ]
+   },
+   "it": {
+    "t": "RB Leipzig Vince Due a Zero Contro Dortmund in Bundesliga",
+    "p": "RB Leipzig ha superato Dortmund con due reti nell'incontro di Bundesliga.",
+    "b": [
+     "Il 2026-12-19, RB Leipzig ha affrontato Dortmund in una partita valida per la Bundesliga. La squadra di casa ha aperto il punteggio durante la prima parte della gara. All'intervallo, RB Leipzig era in vantaggio per una rete a zero contro Dortmund.",
+     "Nel secondo tempo la formazione di casa ha segnato ancora, portando il proprio totale a due gol. Dortmund non ha realizzato reti nell'arco della sfida. La partita si è così conclusa con il risultato finale di due a zero per RB Leipzig."
+    ]
+   }
+  }
  }
 ]
