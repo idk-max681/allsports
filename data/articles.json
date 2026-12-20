@@ -2758,5 +2758,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-558484",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T15:57:41.912Z",
+  "tr": {
+   "en": {
+    "t": "Bologna Defeat Fiorentina in Serie A Match",
+    "p": "Bologna secured a victory away against Fiorentina after trailing at half time.",
+    "b": [
+     "Fiorentina faced Bologna in a Serie A match on 2026-12-20. The home team held the advantage during the opening period. At half time, Fiorentina led the game with one goal, while Bologna had not scored any goals yet.",
+     "Bologna changed the outcome of the match in the second half. By the end of the competition, Bologna recorded three goals to finish the fixture. Fiorentina remained with one goal, concluding the meeting with a three to one final score."
+    ]
+   },
+   "it": {
+    "t": "Bologna Vince Contro Fiorentina in Serie A",
+    "p": "Bologna ha vinto la partita di Serie A in trasferta contro Fiorentina.",
+    "b": [
+     "La partita di Serie A tra Fiorentina e Bologna si è giocata il 2026-12-20. Durante la prima parte della gara, la squadra di casa è andata in vantaggio. Al termine del primo tempo, Fiorentina conduceva la sfida con un gol segnato, mentre Bologna era ferma a zero reti.",
+     "Nel corso della partita la situazione è cambiata a favore della formazione ospite. Bologna ha terminato l'incontro segnando tre gol complessivi. Fiorentina ha chiuso con una sola rete all'attivo, determinando il risultato finale definitivo di tre a uno per la squadra in trasferta."
+    ]
+   }
+  }
  }
 ]

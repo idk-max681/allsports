@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T15:00",
+ "asOf": "2026-12-20T15:54",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -112,21 +112,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-20T11:30",
-     "Fiorentina",
-     "Bologna"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Torino",
-     "Cagliari"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Venezia FC",
-     "Monza"
-    ],
     [
      "2026-12-20T17:00",
      "Genoa",
@@ -363,6 +348,13 @@
   "laliga": {
    "results": [
     [
+     "2026-12-20T13:00",
+     "Rayo Vallecano",
+     3,
+     2,
+     "Málaga"
+    ],
+    [
      "2026-12-19T20:00",
      "Barça",
      3,
@@ -456,11 +448,6 @@
    ],
    "fixtures": [
     [
-     "2026-12-20T15:15",
-     "Celta",
-     "Atleti"
-    ],
-    [
      "2026-12-20T17:30",
      "Getafe",
      "Levante"
@@ -549,11 +536,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-20T14:30",
-     "Freiburg",
-     "Stuttgart"
-    ],
     [
      "2026-12-20T16:30",
      "Union Berlin",
