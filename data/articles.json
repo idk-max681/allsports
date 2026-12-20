@@ -2933,5 +2933,110 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565900",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T19:11:40.535Z",
+  "tr": {
+   "en": {
+    "t": "Hoffenheim Defeat Union Berlin Five to One in Bundesliga Match",
+    "p": "Hoffenheim secured a five to one away victory against Union Berlin in the Bundesliga.",
+    "b": [
+     "A Bundesliga fixture took place on 2026-12-20 between home team Union Berlin and visiting side Hoffenheim. The away team established an early advantage during the opening period of the game. By half time, Hoffenheim held a lead of three goals to zero over the hosts.",
+     "In the second half, the scoring continued as the visiting team added to their tally. Union Berlin recorded one goal in the match, while Hoffenheim scored five goals in total. The Bundesliga contest concluded with a five to one win for Hoffenheim over Union Berlin."
+    ]
+   },
+   "it": {
+    "t": "Hoffenheim batte Union Berlin cinque a uno in Bundesliga",
+    "p": "Hoffenheim ha ottenuto una vittoria in trasferta per cinque a uno contro Union Berlin.",
+    "b": [
+     "Il 2026-12-20 si è giocata una partita di Bundesliga tra i padroni di casa di Union Berlin e Hoffenheim. La formazione ospite ha preso il controllo del punteggio nella prima frazione di gioco. Al termine del primo tempo, Hoffenheim si trovava in vantaggio per tre a zero sulla squadra locale.",
+     "Nel corso del secondo tempo sono state segnate altre reti da entrambe le parti. Union Berlin ha realizzato un gol, mentre Hoffenheim ha raggiunto un totale di cinque reti. La sfida di campionato si è conclusa con il risultato finale di cinque a uno a favore di Hoffenheim."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-565897",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T19:12:17.802Z",
+  "tr": {
+   "en": {
+    "t": "Freiburg Defeat Stuttgart in Bundesliga Match",
+    "p": "Freiburg secured a two to one victory against Stuttgart in a Bundesliga match.",
+    "b": [
+     "Freiburg hosted Stuttgart in a Bundesliga match on 2026-12-20. The home team took the lead during the first half of the contest. By half-time, Freiburg had scored one goal, while Stuttgart had not scored any goals, making the score one to zero.",
+     "The match concluded with a final result of two to one in favor of Freiburg. The home side scored two goals in total, and the away side scored one goal. This fixture was part of the Bundesliga competition played on 2026-12-20."
+    ]
+   },
+   "it": {
+    "t": "Freiburg batte Stuttgart per due a uno in Bundesliga",
+    "p": "Il Freiburg ha sconfitto lo Stuttgart con il risultato di due a uno in Bundesliga.",
+    "b": [
+     "La partita di Bundesliga tra Freiburg e Stuttgart si è disputata nella data del 2026-12-20. La squadra di casa è andata a segno prima dell'intervallo. Al termine del primo tempo, il Freiburg conduceva con il punteggio di una rete a zero rispetto alla formazione dello Stuttgart.",
+     "Nel secondo tempo la gara si è chiusa con il punteggio finale di due a uno per il Freiburg. La formazione di casa ha segnato due gol complessivi, mentre lo Stuttgart ha concluso la partita con un gol all'attivo nell'incontro di campionato del 2026-12-20."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564794",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T19:12:38.513Z",
+  "tr": {
+   "en": {
+    "t": "Atleti Defeat Celta in LaLiga Match",
+    "p": "Atleti secured a two-goal victory against Celta on 2026-12-20 in LaLiga.",
+    "b": [
+     "In a LaLiga match played on 2026-12-20, Celta hosted Atleti. The visiting side took the lead during the first half of the contest, entering the break with a one to zero advantage over the home team while Celta failed to score.",
+     "Atleti added another goal to their tally before the end of the game to finalize a two to zero victory. Celta finished the match without scoring any goals, leaving the final score at zero for Celta and two for Atleti."
+    ]
+   },
+   "it": {
+    "t": "Atleti vince contro Celta in LaLiga",
+    "p": "Atleti ha ottenuto una vittoria per due a zero contro Celta in LaLiga.",
+    "b": [
+     "Nella partita di LaLiga disputata il 2026-12-20, Celta ha affrontato in casa Atleti. La squadra ospite ha sbloccato il risultato nella prima frazione di gioco, chiudendo il primo tempo in vantaggio per uno a zero, mentre la formazione locale non ha segnato.",
+     "Durante la seconda parte dell'incontro Atleti ha incrementato il proprio vantaggio, portando il risultato complessivo sul due a zero finale. Celta non è riuscita a realizzare alcuna rete, concludendo l'incontro casalingo con zero gol rispetto ai due realizzati dalla squadra di Atleti."
+    ]
+   }
+  }
  }
 ]
