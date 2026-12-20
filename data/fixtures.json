@@ -1,10 +1,17 @@
 {
- "asOf": "2026-12-20T21:11",
+ "asOf": "2026-12-20T22:00",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [
+    [
+     "2026-12-20T19:45",
+     "Atalanta",
+     2,
+     2,
+     "Napoli"
+    ],
     [
      "2026-12-20T17:00",
      "Genoa",
@@ -380,6 +387,13 @@
   },
   "laliga": {
    "results": [
+    [
+     "2026-12-20T20:00",
+     "Deportivo",
+     0,
+     3,
+     "Real Madrid"
+    ],
     [
      "2026-12-20T17:30",
      "Alavés",
