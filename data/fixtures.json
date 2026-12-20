@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T19:52",
+ "asOf": "2026-12-20T21:11",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -132,33 +132,7 @@
      "Venezia FC"
     ]
    ],
-   "fixtures": [
-    [
-     "2026-12-20T11:30",
-     "Fiorentina",
-     "Bologna"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Torino",
-     "Cagliari"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Venezia FC",
-     "Monza"
-    ],
-    [
-     "2026-12-20T17:00",
-     "Genoa",
-     "Udinese"
-    ],
-    [
-     "2026-12-20T19:45",
-     "Atalanta",
-     "Napoli"
-    ]
-   ]
+   "fixtures": []
   },
   "premier": {
    "results": [
@@ -528,11 +502,6 @@
    ],
    "fixtures": [
     [
-     "2026-12-20T20:00",
-     "Deportivo",
-     "Real Madrid"
-    ],
-    [
      "2026-12-21T20:00",
      "Athletic",
      "Real Betis"
@@ -541,6 +510,13 @@
   },
   "bundesliga": {
    "results": [
+    [
+     "2026-12-20T18:30",
+     "Schalke",
+     2,
+     1,
+     "M'gladbach"
+    ],
     [
      "2026-12-20T16:30",
      "Union Berlin",

@@ -3143,5 +3143,145 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-565893",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T21:16:12.679Z",
+  "tr": {
+   "en": {
+    "t": "Schalke Defeat M'gladbach 2-1 in Bundesliga Match",
+    "p": "Schalke secured a home victory against M'gladbach in their Bundesliga meeting.",
+    "b": [
+     "A Bundesliga match took place on 2026-12-20 between Schalke and M'gladbach. Schalke played as the home team, while M'gladbach were the away side. By the half-time break, Schalke held a 1-0 lead over their opponents after scoring the only goal of the opening half.",
+     "In the second half of the contest, both teams added to the scoreline. M'gladbach scored one goal as the visitors, but Schalke scored once more to finish with two goals. The fixture concluded with a 2-1 win for Schalke in the Bundesliga competition."
+    ]
+   },
+   "it": {
+    "t": "Schalke batte M'gladbach 2-1 nella partita di Bundesliga",
+    "p": "Schalke ha ottenuto una vittoria casalinga contro M'gladbach nella sfida di Bundesliga.",
+    "b": [
+     "Il 2026-12-20 si è giocata una partita di Bundesliga tra Schalke e M'gladbach. Schalke ha disputato l'incontro in casa, mentre M'gladbach ha giocato in trasferta. All'intervallo, la squadra di Schalke era in vantaggio per 1-0 rispetto alla formazione ospite dopo aver segnato l'unico gol della prima frazione.",
+     "Nel secondo tempo entrambe le formazioni hanno trovato la via della rete. M'gladbach ha segnato un gol, mentre Schalke ha realizzato un'altra marcatura arrivando a due gol totali. La sfida di Bundesliga si è così conclusa con il risultato finale di 2-1 a favore di Schalke."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-558485",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T21:17:36.148Z",
+  "tr": {
+   "en": {
+    "t": "Udinese Defeat Genoa in Serie A Match",
+    "p": "Udinese earned a two to zero victory against Genoa after a scoreless first half.",
+    "b": [
+     "Udinese played against Genoa in a Serie A fixture on 2026-12-20. The home side hosted the match, which remained level throughout the opening period. At half time, the score stood at 0-0 between the two clubs, with neither team finding the net before the break.",
+     "The visiting side secured the win by scoring two goals before the final whistle. Genoa finished the match with zero goals. Udinese concluded the contest with two goals, confirming a 2-0 result in this Serie A encounter between the two sides."
+    ]
+   },
+   "it": {
+    "t": "Udinese vince contro Genoa in Serie A",
+    "p": "Udinese ha battuto Genoa per due a zero dopo un primo tempo terminato in parità.",
+    "b": [
+     "Genoa e Udinese si sono affrontate in Serie A il 2026-12-20. La partita ha visto Genoa giocare in casa contro la squadra ospite. Il primo tempo dell'incontro si è concluso sul punteggio di 0-0, con nessuna delle due formazioni capace di segnare una rete prima dell'intervallo.",
+     "Nel corso della partita Udinese ha realizzato due reti, mentre Genoa ha chiuso con zero gol segnati. Il confronto valido per la competizione si è quindi concluso con il risultato finale di 2-0 a favore della compagine in trasferta."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564790",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T21:17:57.662Z",
+  "tr": {
+   "en": {
+    "t": "Alavés Defeat Elche in LaLiga Match",
+    "p": "Alavés secured a home win against Elche on 2026-12-20.",
+    "b": [
+     "Alavés faced Elche in a LaLiga match on 2026-12-20. The game remained completely level during the opening period, as the half-time score stood at 0-0. Neither the home team nor the away team managed to record a goal before the break.",
+     "The home team scored two goals before the final whistle to take the victory. Elche could not find the net and finished the match with zero goals. The LaLiga contest concluded with a final result of 2-0 in favor of Alavés."
+    ]
+   },
+   "it": {
+    "t": "Alavés batte Elche nella partita di LaLiga",
+    "p": "Alavés ha sconfitto Elche con il risultato finale di due a zero.",
+    "b": [
+     "Alavés ha affrontato Elche in una partita di LaLiga giocata il 2026-12-20. La prima parte dell'incontro si è conclusa senza reti per entrambe le formazioni. Al momento dell'intervallo, il punteggio era fissato su un pareggio di 0-0 tra la squadra di casa e la squadra ospite.",
+     "Nel corso dell'incontro, la squadra di casa ha segnato due gol, mentre Elche non ha realizzato alcuna rete. La partita si è così conclusa con il risultato finale di 2-0 in favore di Alavés, che ha conquistato la vittoria in questa sfida di campionato."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-564789",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-20T21:18:17.036Z",
+  "tr": {
+   "en": {
+    "t": "Getafe Defeat Levante in LaLiga Match",
+    "p": "Getafe earned a home victory against Levante with a single goal.",
+    "b": [
+     "Getafe faced Levante in a LaLiga match on 2026-12-20. The home side and the visiting team did not score any goals during the opening period. When the referee ended the first half, the score remained tied at 0-0 between the two clubs.",
+     "The game finished with a 1-0 result in favor of Getafe. The home team managed to score one goal, while Levante did not record any goals during the match. With this final scoreline, Getafe secured the victory over Levante in the competition."
+    ]
+   },
+   "it": {
+    "t": "Getafe batte Levante nella partita di LaLiga",
+    "p": "Getafe ha ottenuto una vittoria casalinga contro Levante per una rete a zero.",
+    "b": [
+     "Il 2026-12-20 si è disputata la partita di LaLiga tra Getafe e Levante. Durante la prima frazione di gioco nessuna delle due squadre è riuscita a segnare. Il primo tempo si è quindi concluso sul risultato di parità, con il punteggio fermo sullo 0-0.",
+     "Nella seconda parte della gara il risultato è cambiato in favore della squadra di casa. Getafe ha segnato un gol, mentre Levante ha chiuso l'incontro senza reti all'attivo. La partita è terminata sul definitivo 1-0 per Getafe in questo confronto di campionato."
+    ]
+   }
+  }
  }
 ]
