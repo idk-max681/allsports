@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T23:56",
+ "asOf": "2026-12-21T01:48",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -116,27 +116,6 @@
      2,
      1,
      "Roma"
-    ],
-    [
-     "2026-12-12T19:45",
-     "Como 1907",
-     2,
-     1,
-     "Bologna"
-    ],
-    [
-     "2026-12-12T17:00",
-     "Lecce",
-     0,
-     1,
-     "Sassuolo"
-    ],
-    [
-     "2026-12-12T14:00",
-     "Cagliari",
-     0,
-     0,
-     "Venezia FC"
     ]
    ],
    "fixtures": []
@@ -247,57 +226,9 @@
      2,
      2,
      "Nottingham"
-    ],
-    [
-     "2026-12-12T17:30",
-     "Man City",
-     3,
-     3,
-     "Chelsea"
-    ],
-    [
-     "2026-12-12T15:00",
-     "Fulham",
-     0,
-     2,
-     "Brentford"
-    ],
-    [
-     "2026-12-12T15:00",
-     "Liverpool",
-     0,
-     0,
-     "Leeds United"
-    ],
-    [
-     "2026-12-12T15:00",
-     "Ipswich Town",
-     0,
-     3,
-     "Newcastle"
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-20T14:00",
-     "Brighton Hove",
-     "Ipswich Town"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Nottingham",
-     "Everton"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Sunderland",
-     "Crystal Palace"
-    ],
-    [
-     "2026-12-20T16:30",
-     "Arsenal",
-     "Man United"
-    ],
     [
      "2026-12-21T20:00",
      "Chelsea",
@@ -504,34 +435,6 @@
      2,
      2,
      "Valencia"
-    ],
-    [
-     "2026-12-12T20:00",
-     "Real Betis",
-     1,
-     1,
-     "Santander"
-    ],
-    [
-     "2026-12-12T17:30",
-     "Málaga",
-     0,
-     6,
-     "Barça"
-    ],
-    [
-     "2026-12-12T15:15",
-     "Villarreal",
-     2,
-     0,
-     "Rayo Vallecano"
-    ],
-    [
-     "2026-12-12T13:00",
-     "Levante",
-     3,
-     3,
-     "Alavés"
     ]
    ],
    "fixtures": [
@@ -627,41 +530,6 @@
      1,
      4,
      "Freiburg"
-    ],
-    [
-     "2026-12-12T17:30",
-     "M'gladbach",
-     2,
-     2,
-     "Frankfurt"
-    ],
-    [
-     "2026-12-12T14:30",
-     "1. FC Köln",
-     4,
-     1,
-     "RB Leipzig"
-    ],
-    [
-     "2026-12-12T14:30",
-     "Dortmund",
-     4,
-     2,
-     "Augsburg"
-    ],
-    [
-     "2026-12-12T14:30",
-     "Stuttgart",
-     2,
-     1,
-     "Union Berlin"
-    ],
-    [
-     "2026-12-12T14:30",
-     "SC Paderborn",
-     1,
-     4,
-     "Elversberg"
     ]
    ],
    "fixtures": []
@@ -688,41 +556,6 @@
      2,
      0,
      "Lille"
-    ],
-    [
-     "2026-12-12T19:45",
-     "Le Havre",
-     2,
-     0,
-     "Le Mans"
-    ],
-    [
-     "2026-12-12T19:45",
-     "Brest",
-     0,
-     1,
-     "Troyes"
-    ],
-    [
-     "2026-12-12T19:45",
-     "Angers SCO",
-     1,
-     0,
-     "Strasbourg"
-    ],
-    [
-     "2026-12-12T19:45",
-     "Nice",
-     1,
-     2,
-     "RC Lens"
-    ],
-    [
-     "2026-12-12T16:15",
-     "PSG",
-     2,
-     0,
-     "Paris FC"
     ]
    ],
    "fixtures": []
