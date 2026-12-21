@@ -3505,5 +3505,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-premier-2026-12-21",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-21",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-21T23:58:20.002Z",
+  "sig": 10,
+  "tr": {
+   "en": {
+    "t": "Premier League roundup with match results and updated standings",
+    "p": "Arsenal lead the standings after ten matches played between 2026-12-19 and 2026-12-21.",
+    "b": [
+     "On 2026-12-19, five Premier League matches took place. Liverpool defeated Tottenham 2-1, and Leeds United won 3-0 against Fulham. Man City secured a 2-1 win over Hull City. Bournemouth and Coventry City finished in a 1-1 draw, while Newcastle achieved a 4-1 away victory over Brentford.",
+     "On 2026-12-20, Arsenal won 3-2 against Man United, and Brighton Hove defeated Ipswich Town 4-0. Nottingham earned a 2-1 win against Everton, while Sunderland and Crystal Palace drew 2-2. On 2026-12-21, Aston Villa completed the round with a 2-0 victory away at Chelsea.",
+     "In the standings, Arsenal occupy first place with 37 points. Man City hold second position with 31 points, followed by Brighton Hove in third with 30 points. Liverpool sit in fourth place with 29 points, and Leeds United are fifth with 27 points."
+    ]
+   },
+   "it": {
+    "t": "Risultati della Premier League e classifica aggiornata dopo dieci partite",
+    "p": "Arsenal guida la classifica dopo le dieci partite disputate nella competizione.",
+    "b": [
+     "Il 2026-12-19 si sono giocate cinque partite di Premier League. Liverpool ha superato Tottenham per 2-1, mentre Leeds United ha battuto Fulham 3-0. Man City ha vinto 2-1 contro Hull City. Bournemouth e Coventry City hanno pareggiato 1-1, mentre Newcastle ha vinto 4-1 sul campo di Brentford.",
+     "Il 2026-12-20 Arsenal ha vinto 3-2 contro Man United e Brighton Hove ha battuto Ipswich Town 4-0. Nottingham ha superato Everton per 2-1, mentre Sunderland e Crystal Palace hanno pareggiato 2-2. Il 2026-12-21 Aston Villa ha vinto 2-0 in trasferta contro Chelsea per chiudere il turno.",
+     "Nella classifica della Premier League, Arsenal occupa il primo posto con 37 punti. Man City si trova in seconda posizione con 31 punti, seguito da Brighton Hove al terzo posto con 30 punti. Liverpool si posiziona al quarto posto con 29 punti, mentre Leeds United è quinto con 27 punti."
+    ]
+   }
+  }
  }
 ]
