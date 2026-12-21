@@ -3353,5 +3353,81 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-seriea-2026-12-20",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-21T12:05:39.222Z",
+  "sig": 8,
+  "tr": {
+   "en": {
+    "t": "Serie A roundup: match results and standings on 2026-12-20",
+    "p": "Eight Serie A matches were played while Lazio lead the standings with 42 points.",
+    "b": [
+     "In Serie A, eight matches were completed. On 2026-12-19, Juventus won 3-0 at Roma, Milan drew 1-1 with Como 1907, and Sassuolo defeated Parma 4-1. On 2026-12-20, Atalanta drew 2-2 against Napoli, Udinese won 2-0 at Genoa, Torino defeated Cagliari 1-0, Monza won 2-1 against Venezia FC, and Bologna beat Fiorentina 3-1.",
+     "The Serie A standings show Lazio in first place with 42 points. Inter hold second place with 37 points, followed by Milan in third place with 35 points. Roma occupy fourth position with 33 points, while Como 1907 also have 33 points to sit in fifth position in the table.",
+     "No upcoming fixtures or future match dates are included in the facts for Serie A. The available information concludes with the results and standings recorded on 2026-12-20. Further details regarding what comes next for Lazio, Inter, Milan, Roma, Como 1907, or the other teams are not present in the provided report."
+    ]
+   },
+   "it": {
+    "t": "Serie A: risultati delle partite e classifica al 2026-12-20",
+    "p": "Sono state giocate otto partite di Serie A con Lazio al primo posto.",
+    "b": [
+     "In Serie A sono state disputate otto partite. Il 2026-12-19, Juventus ha vinto 3-0 contro Roma, Milan ha pareggiato 1-1 con Como 1907 e Sassuolo ha superato Parma per 4-1. Il 2026-12-20, Atalanta ha pareggiato 2-2 con Napoli, Udinese ha battuto Genoa 2-0, Torino ha vinto 1-0 su Cagliari, Monza ha superato Venezia FC 2-1 e Bologna ha vinto 3-1 contro Fiorentina.",
+     "La classifica di Serie A vede Lazio al primo posto con 42 punti. Inter occupa la seconda posizione con 37 punti, seguita da Milan al terzo posto con 35 punti. Roma si trova in quarta posizione a quota 33 punti, mentre Como 1907 occupa il quinto posto con gli stessi 33 punti.",
+     "Nessuna informazione sui prossimi incontri o sulle date future è inclusa nei dati per la Serie A. Le informazioni disponibili si fermano ai risultati e alla classifica registrati al 2026-12-20. Ulteriori dettagli su cosa attende Lazio, Inter, Milan, Roma, Como 1907 o le altre squadre non sono presenti nel testo fornito."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ru-laliga-2026-12-20",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-21T12:13:25.176Z",
+  "sig": 9,
+  "tr": {
+   "en": {
+    "t": "LaLiga Results and Standings on 2026-12-20",
+    "p": "Barça lead the standings with 51 points after nine matches in LaLiga.",
+    "b": [
+     "In LaLiga matches on 2026-12-19, Barça defeated Real Sociedad 3-0, Sevilla FC beat Santander 4-0, Villarreal won 3-1 at Osasuna, and Espanyol won 2-0 at Valencia. On 2026-12-20, Real Madrid won 3-0 at Deportivo, Atleti won 2-0 at Celta, Getafe beat Levante 1-0, Alavés defeated Elche 2-0, and Rayo Vallecano beat Málaga 3-2.",
+     "Following these nine games, the standings show Barça in first position with 51 points. Real Madrid occupy second place with 43 points, while Atleti sit in third position with 38 points. Real Betis are fourth in the table with 31 points, and Sevilla FC hold fifth place with a total of 29 points.",
+     "Regarding what comes next in LaLiga, the provided facts do not list any future matches, upcoming rounds, or scheduled dates. No further fixtures are specified for Barça, Real Madrid, Atleti, Real Betis, Sevilla FC, or the other clubs. Information on following games is not included in the data."
+    ]
+   },
+   "it": {
+    "t": "Risultati e classifica di LaLiga del 2026-12-20",
+    "p": "Barça è al primo posto con 51 punti dopo nove partite di LaLiga.",
+    "b": [
+     "Nelle partite di LaLiga del 2026-12-19, Barça ha battuto Real Sociedad 3-0, Sevilla FC ha superato Santander 4-0, Villarreal ha vinto 3-1 contro Osasuna ed Espanyol ha sconfitto Valencia 2-0. Il 2026-12-20, Real Madrid ha vinto 3-0 contro Deportivo, Atleti ha superato Celta 2-0, Getafe ha battuto Levante 1-0, Alavés ha vinto 2-0 su Elche e Rayo Vallecano ha sconfitto Málaga 3-2.",
+     "Dopo queste nove partite, la classifica vede Barça al primo posto con 51 punti. Real Madrid occupa la seconda posizione a quota 43 punti, mentre Atleti è al terzo posto con 38 punti. Real Betis si trova in quarta posizione con 31 punti e Sevilla FC chiude le prime cinque posizioni con 29 punti totali.",
+     "Per quanto riguarda i prossimi impegni in LaLiga, i dati forniti non indicano partite future, turni successivi o date stabilite. Non ci sono ulteriori incontri specificati per Barça, Real Madrid, Atleti, Real Betis, Sevilla FC o per le altre squadre del torneo. Le informazioni sul seguito della competizione non sono presenti nel resoconto."
+    ]
+   }
+  }
  }
 ]

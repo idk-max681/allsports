@@ -4086,6 +4086,296 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-558498": {
+   "h": "Lazio",
+   "a": "Roma",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(188 55% 38%)",
+    "hsl(16 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "4",
+     "h",
+     "g",
+     "Tijjani Noslin",
+     ""
+    ],
+    [
+     "31",
+     "a",
+     "g",
+     "Donyell Malen",
+     ""
+    ],
+    [
+     "39",
+     "a",
+     "y",
+     "Paulo Dybala"
+    ],
+    [
+     "42",
+     "h",
+     "y",
+     "Diogo Leite"
+    ],
+    [
+     "45+6",
+     "a",
+     "y",
+     "Leonardo Balerdi"
+    ],
+    [
+     "46",
+     "a",
+     "y",
+     "Evan Ndicka"
+    ],
+    [
+     "71",
+     "a",
+     "y",
+     "Mile Svilar"
+    ],
+    [
+     "73",
+     "h",
+     "g",
+     "Mattia Zaccagni",
+     "pen."
+    ],
+    [
+     "80",
+     "a",
+     "y",
+     "Mario Hermoso"
+    ],
+    [
+     "84",
+     "h",
+     "y",
+     "Oliver Provstgaard"
+    ],
+    [
+     "90",
+     "h",
+     "y",
+     "Nicolò Rovella"
+    ],
+    [
+     "90+4",
+     "a",
+     "y",
+     "Santiago Castro"
+    ],
+    [
+     "90+4",
+     "h",
+     "y",
+     "Luca Pellegrini"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558495": {
+   "h": "Inter",
+   "a": "Torino",
+   "s": [
+    3,
+    3
+   ],
+   "c": [
+    "hsl(341 55% 38%)",
+    "hsl(162 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "8",
+     "a",
+     "g",
+     "Ché Adams",
+     ""
+    ],
+    [
+     "14",
+     "h",
+     "g",
+     "Nicolò Barella",
+     ""
+    ],
+    [
+     "29",
+     "a",
+     "g",
+     "Rolando Mandragora",
+     ""
+    ],
+    [
+     "50",
+     "h",
+     "g",
+     "Lautaro Martínez",
+     ""
+    ],
+    [
+     "60",
+     "a",
+     "g",
+     "Giovanni Simeone",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "y",
+     "Pietro Comuzzo"
+    ],
+    [
+     "62",
+     "a",
+     "y",
+     ""
+    ],
+    [
+     "89",
+     "h",
+     "g",
+     "Lautaro Martínez",
+     ""
+    ],
+    [
+     "90+2",
+     "h",
+     "y",
+     "Djed Spence"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558493": {
+   "h": "Parma",
+   "a": "Fiorentina",
+   "s": [
+    1,
+    0
+   ],
+   "c": [
+    "hsl(294 55% 38%)",
+    "hsl(326 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "11",
+     "a",
+     "y",
+     "Álex Jiménez"
+    ],
+    [
+     "38",
+     "h",
+     "g",
+     "Nesta Elphege",
+     ""
+    ],
+    [
+     "43",
+     "a",
+     "y",
+     "Joao Victor"
+    ],
+    [
+     "44",
+     "h",
+     "y",
+     "Pontus Almqvist"
+    ],
+    [
+     "67",
+     "h",
+     "y",
+     "Abdoulaye Ndiaye"
+    ],
+    [
+     "81",
+     "h",
+     "y",
+     "Adrián Bernabé"
+    ],
+    [
+     "87",
+     "h",
+     "y",
+     "José Romero"
+    ],
+    [
+     "90+1",
+     "h",
+     "y",
+     "Emanuele Valeri"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558489": {
+   "h": "Napoli",
+   "a": "Milan",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(198 55% 38%)",
+    "hsl(294 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "46",
+     "a",
+     "g",
+     "Christian Pulisic",
+     ""
+    ],
+    [
+     "52",
+     "h",
+     "g",
+     "Scott McTominay",
+     ""
+    ],
+    [
+     "73",
+     "h",
+     "y",
+     "Mathías Olivera"
+    ],
+    [
+     "90+2",
+     "a",
+     "y",
+     "Luka Modric"
+    ],
+    [
+     "90+4",
+     "a",
+     "y",
+     "Gonçalo Ramos"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
