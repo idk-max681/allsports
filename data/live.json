@@ -4376,6 +4376,135 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560701": {
+   "h": "Chelsea",
+   "a": "Aston Villa",
+   "s": [
+    0,
+    2
+   ],
+   "c": [
+    "hsl(220 55% 38%)",
+    "hsl(40 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-21",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "a",
+     "g",
+     "Alysson",
+     ""
+    ],
+    [
+     "21",
+     "a",
+     "y",
+     "John McGinn"
+    ],
+    [
+     "36",
+     "h",
+     "y",
+     "Levi Colwill"
+    ],
+    [
+     "36",
+     "a",
+     "y",
+     "Zion Suzuki"
+    ],
+    [
+     "37",
+     "a",
+     "g",
+     "Alysson",
+     ""
+    ],
+    [
+     "42",
+     "a",
+     "y",
+     "João Gomes"
+    ],
+    [
+     "68",
+     "a",
+     "y",
+     "Alysson"
+    ],
+    [
+     "90+7",
+     "h",
+     "y",
+     "Valentín Barco"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564788": {
+   "h": "Athletic",
+   "a": "Real Betis",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(191 55% 38%)",
+    "hsl(0 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-21",
+   "st": null,
+   "ev": [
+    [
+     "10",
+     "a",
+     "g",
+     "Nelson Deossa",
+     ""
+    ],
+    [
+     "45+4",
+     "h",
+     "y",
+     "Aymeric Laporte"
+    ],
+    [
+     "49",
+     "h",
+     "g",
+     "Robert Navarro",
+     ""
+    ],
+    [
+     "51",
+     "a",
+     "y",
+     "Junior Firpo"
+    ],
+    [
+     "66",
+     "h",
+     "g",
+     "Nico Williams",
+     ""
+    ],
+    [
+     "90+7",
+     "a",
+     "y",
+     "Natan"
+    ],
+    [
+     "90+7",
+     "a",
+     "y",
+     "Nelson Deossa"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
