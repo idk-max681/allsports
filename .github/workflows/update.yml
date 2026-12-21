@@ -5,11 +5,12 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency: update-articles
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,15 +22,25 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
-      - name: Publish (save straight to main; the host rebuilds the site)
+      - name: Save the update to the repository
+        id: save
         run: |
           git config user.name "allsports-bot"
           git config user.email "allsports-bot@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then
-            echo "Nothing new to publish"
+            echo "Nothing new to publish"; echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "Automatic update $(date -u '+%Y-%m-%d %H:%M') UTC"
             git pull --rebase origin main
             git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      # A push made by this bot does not start other GitHub workflows, so with GitHub Pages the site would never
+      # be rebuilt. This step starts the "Deploy site" workflow by hand. (Cloudflare rebuilds on its own after the push.)
+      - name: Rebuild the site on GitHub Pages
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run deploy.yml --ref main || echo "No deploy.yml here (the host rebuilds the site by itself)"
