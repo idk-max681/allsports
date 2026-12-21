@@ -3429,5 +3429,81 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-premier-2026-12-20",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-21T21:03:26.892Z",
+  "sig": 9,
+  "tr": {
+   "en": {
+    "t": "Premier League round-up with latest match results and current standings",
+    "p": "Arsenal lead the Premier League table following the latest round of matches.",
+    "b": [
+     "On 2026-12-20, Arsenal won 3-2 against Man United, while Brighton Hove recorded a 4-0 win over Ipswich Town. Nottingham defeated Everton 2-1 in their home fixture. In the other match played that day, Sunderland and Crystal Palace ended their game in a 2-2 draw.",
+     "Earlier on 2026-12-19, Liverpool earned a 2-1 victory over Tottenham, and Leeds United defeated Fulham 3-0. Man City secured a 2-1 home win against Hull City. Meanwhile, Bournemouth and Coventry City finished in a 1-1 draw, while Newcastle achieved a 4-1 away victory against Brentford.",
+     "In the Premier League standings, Arsenal occupy first place with 37 points. Man City are in second place with 31 points, followed by Brighton Hove in third place with 30 points. Liverpool hold fourth position with 29 points, while Leeds United stand in fifth place with 27 points."
+    ]
+   },
+   "it": {
+    "t": "Risultati e classifica aggiornata della Premier League",
+    "p": "Arsenal guida la classifica della Premier League dopo le ultime partite disputate.",
+    "b": [
+     "Il 2026-12-20, Arsenal ha superato Man United per 3-2, mentre Brighton Hove ha vinto 4-0 contro Ipswich Town. Nottingham ha sconfitto Everton con il risultato di 2-1. Nella stessa data, la partita tra Sunderland e Crystal Palace si è conclusa in parità con il punteggio di 2-2.",
+     "Il 2026-12-19, Liverpool ha battuto Tottenham 2-1, mentre Leeds United ha ottenuto un successo per 3-0 contro Fulham. Man City ha superato Hull City per 2-1. Inoltre, Bournemouth e Coventry City hanno pareggiato 1-1, mentre Newcastle ha vinto per 4-1 sul campo di Brentford.",
+     "Nella classifica della Premier League, Arsenal si trova al primo posto con 37 punti. Man City occupa la seconda posizione con 31 punti, seguito da Brighton Hove al terzo posto con 30 punti. Liverpool è quarto a quota 29 punti, mentre Leeds United occupa il quinto posto con 27 punti."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ru-bundesliga-2026-12-20",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2026-12-20",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-21T21:05:44.699Z",
+  "sig": 8,
+  "tr": {
+   "en": {
+    "t": "Bundesliga roundup with results and standings on 2026-12-20",
+    "p": "Leverkusen lead the Bundesliga standings following eight matches played on 2026-12-19 and 2026-12-20.",
+    "b": [
+     "In the Bundesliga, eight matches took place across 2026-12-19 and 2026-12-20. On 2026-12-19, RB Leipzig beat Dortmund 2-0, Leverkusen defeated Frankfurt 4-1, and Augsburg won 3-2 against SC Paderborn, while Elversberg drew 1-1 with HSV and Mainz drew 2-2 with 1. FC Köln. On 2026-12-20, Schalke beat M'gladbach 2-1, Freiburg beat Stuttgart 2-1, and Hoffenheim defeated Union Berlin 5-1.",
+     "Following these results, Leverkusen lead the Bundesliga standings with 31 points. Freiburg hold second place with 30 points, while Dortmund also have 30 points in third position. Bayern sit in fourth place with 29 points. RB Leipzig occupy fifth position with 25 points, completing the top five teams listed in the standings for the competition.",
+     "As for what comes next, no upcoming matches, future rounds, or subsequent dates are listed in the provided facts for the Bundesliga competition. The available facts do not indicate any future fixtures for Leverkusen, Freiburg, Dortmund, Bayern, or RB Leipzig, leaving the upcoming schedule unrecorded in the report."
+    ]
+   },
+   "it": {
+    "t": "Resoconto della Bundesliga con risultati e classifica al 2026-12-20",
+    "p": "Leverkusen guida la classifica della Bundesliga dopo otto partite giocate il 2026-12-19 e 2026-12-20.",
+    "b": [
+     "Nella Bundesliga si sono giocate otto partite tra 2026-12-19 e 2026-12-20. Il 2026-12-19, RB Leipzig ha battuto Dortmund 2-0, Leverkusen ha superato Frankfurt 4-1 e Augsburg ha vinto 3-2 su SC Paderborn; Elversberg ha pareggiato 1-1 con HSV e Mainz 2-2 con 1. FC Köln. Il 2026-12-20, Schalke ha vinto 2-1 con M'gladbach, Freiburg 2-1 su Stuttgart e Hoffenheim 5-1 su Union Berlin.",
+     "In classifica di Bundesliga, Leverkusen si trova al primo posto con 31 punti. Freiburg occupa la seconda posizione con 30 punti, a pari punteggio con Dortmund, terzo a quota 30 punti. Bayern segue al quarto posto con 29 punti, mentre RB Leipzig è in quinta posizione con 25 punti dopo gli otto incontri disputati.",
+     "Per quanto riguarda il programma successivo, i fatti disponibili non includono incontri futuri, prossime date o turni seguenti per la Bundesliga. Non sono presenti indicazioni sul calendario per Leverkusen, Freiburg, Dortmund, Bayern o RB Leipzig, poiché le informazioni si fermano ai risultati e alla graduatoria forniti."
+    ]
+   }
+  }
  }
 ]

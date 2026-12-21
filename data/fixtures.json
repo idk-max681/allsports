@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T19:57",
+ "asOf": "2026-12-21T20:58",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -261,11 +261,6 @@
    ],
    "fixtures": [
     [
-     "2026-12-21T20:00",
-     "Chelsea",
-     "Aston Villa"
-    ],
-    [
      "2026-12-26T12:30",
      "Aston Villa",
      "Leeds United"
@@ -481,13 +476,7 @@
      "fd-564787"
     ]
    ],
-   "fixtures": [
-    [
-     "2026-12-21T20:00",
-     "Athletic",
-     "Real Betis"
-    ]
-   ]
+   "fixtures": []
   },
   "bundesliga": {
    "results": [
