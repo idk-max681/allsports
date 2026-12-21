@@ -1,0 +1,4 @@
+{"events":[
+ {"id":"9001","date":"2026-12-13T00:30Z","status":{"type":{"completed":true}},"competitions":[{"competitors":[{"homeAway":"home","team":{"id":"11","displayName":"Boston Celtics"},"score":"112"},{"homeAway":"away","team":{"id":"12","displayName":"Miami Heat"},"score":"104"}]}]},
+ {"id":"9002","date":"2026-12-13T03:00Z","status":{"type":{"completed":true}},"competitions":[{"competitors":[{"homeAway":"home","team":{"id":"13","displayName":"Denver Nuggets"},"score":"99"},{"homeAway":"away","team":{"id":"14","displayName":"Phoenix Suns"},"score":"101"}]}]},
+ {"id":"9003","date":"2026-12-13T23:00Z","status":{"type":{"completed":false}},"competitions":[{"competitors":[{"homeAway":"home","team":{"id":"15","displayName":"Utah Jazz"},"score":"10"},{"homeAway":"away","team":{"id":"16","displayName":"Dallas Mavericks"},"score":"8"}]}]}]}

@@ -1,8 +1,8 @@
 // Hourly updater: pulls data, refreshes tables and live scores, drafts new articles with Gemini.
-// Nothing is published here: the workflow opens a pull request and a person merges it.
+// The workflow saves the result straight to the repository and the host rebuilds the site.
 import fs from 'node:fs';
 import path from 'node:path';
-import { getJSON, sleep, MOCK, writeArticle, validateArticleText } from './lib.mjs';
+import { getJSON, sleep, MOCK, writeArticle, validateArticleText, espnBoard, sameTeam, espnToEvents } from './lib.mjs';
 
 const DIR = process.env.DATA_DIR || 'data';
 const cfg = JSON.parse(fs.readFileSync(process.env.CONFIG || 'config/config.json', 'utf8'));
@@ -61,7 +61,7 @@ if (cfg.f1 && !only.length) {
 // ---- results + fixtures shown on the home panel, the league pages and the Results / Fixtures pages
 const side = (t, x) => (t?.id === x.homeTeam?.id ? 'h' : 'a');
 const minute = (g) => (g.injuryTime ? `${g.minute}+${g.injuryTime}` : g.minute);
-let lookups = 0;
+let lookups = 0, fdGoals = 0;
 for (const [sec, box] of Object.entries(fxNew)) { // keep the old data of a competition whose request failed
   if (!box.results.length && !box.fixtures.length) continue;
   const old = new Map((fx.comps[sec]?.results || []).filter((r) => r[5]).map((r) => [`${r[0]}|${r[1]}|${r[4]}`, r[5]]));
@@ -72,11 +72,29 @@ for (const [sec, box] of Object.entries(fxNew)) { // keep the old data of a comp
     box.todo = (box.todo || []).concat([[r, x, key]]);
   });
 }
+const compName = (sec) => comps.find((c) => c.section === sec)?.name || sec;
+if (cfg.espn?.enabled) { // 1st choice for goals/cards: ESPN's public scoreboard (unofficial; see README)
+  let matched = 0, tried = 0;
+  for (const [sec, slug] of Object.entries(cfg.espn.football || {})) {
+    const need = (fxNew[sec]?.todo || []).filter(([r]) => !r[5]); if (!need.length) continue;
+    const dates = [...new Set(need.map(([r]) => r[0].slice(0, 10)))].sort().reverse().slice(0, 4), events = [];
+    for (const d of dates) { try { events.push(...await espnBoard(`soccer/${slug}`, d.replaceAll('-', ''))); } catch (e) { log.push(`WARNING ESPN ${slug} ${d}: ${e.message}`); } }
+    for (const [r, , key] of need) {
+      tried++;
+      const ev = events.find((e) => e.done && Math.abs(Date.parse(e.date) - Date.parse(r[0] + ':00Z')) < 30 * 36e5 && sameTeam(e.home.name, r[1]) && sameTeam(e.away.name, r[4]));
+      const evs = ev ? espnToEvents(ev) : []; if (!evs.length) continue;
+      live.MATCH[key] = { h: r[1], a: r[4], s: [r[2], r[3]], c: [color(r[1]), color(r[4])], d: `${compName(sec)} · ${r[0].slice(0, 10)}`, st: null, ev: evs, src: 'ESPN' };
+      r[5] = key; matched++;
+    }
+  }
+  log.push(`EVENTS espn: goals/cards found for ${matched} of ${tried} matches`);
+}
 // Goals and cards: best effort, newest matches first. The free football-data.org plan may not include them;
 // in that case the match dialog simply says that the details are not available.
 if (cfg.fetchEvents) {
   const todo = Object.values(fxNew).flatMap((b) => b.todo || []).sort((p, q) => (p[0][0] < q[0][0] ? 1 : -1));
   for (const [r, x, key] of todo) {
+    if (r[5]) continue;
     if (lookups >= (cfg.maxEventLookups ?? 6)) break;
     lookups++;
     try {
@@ -86,32 +104,64 @@ if (cfg.fetchEvents) {
       for (const g of d.goals || []) ev.push([minute(g), side(g.team, x), 'g', g.scorer?.name || '', g.assist?.name || (g.type === 'PENALTY' ? 'pen.' : g.type === 'OWN' ? 'o.g.' : '')]);
       for (const bk of d.bookings || []) if (/YELLOW/.test(bk.card || '')) ev.push([minute(bk), side(bk.team, x), 'y', bk.player?.name || '']);
       if (!ev.length) continue;
+      fdGoals++;
       ev.sort((p, q) => parseInt(p[0]) - parseInt(q[0]));
       live.MATCH[key] = { h: nm(x.homeTeam), a: nm(x.awayTeam), s: [r[2], r[3]], c: [color(nm(x.homeTeam)), color(nm(x.awayTeam))], d: `${x.competition?.name || ''} · ${r[0].slice(0, 10)}`.replace(/^ · /, ''), st: null, ev, src: 'football-data.org' };
       r[5] = key;
     } catch (e) { log.push(`WARNING events ${x.id}: ${e.message}`); if (/^(401|403|429)/.test(e.message)) break; }
   }
 }
+if (cfg.fetchEvents && lookups) log.push(`EVENTS football-data: goals/cards found for ${fdGoals} of ${lookups} lookups${fdGoals ? '' : ' (the free plan may not include them)'}`);
 for (const [sec, box] of Object.entries(fxNew)) {
   if (!box.results.length && !box.fixtures.length) continue;
   fx.comps[sec] = { results: box.results.sort((p, q) => (p[0] < q[0] ? 1 : -1)), fixtures: box.fixtures.sort((p, q) => (p[0] < q[0] ? -1 : 1)) };
 }
 if (Object.keys(fxNew).length) { fx.asOf = now.toISOString().slice(0, 16); fx.source = 'football-data.org'; log.push(`results and fixtures updated (${Object.keys(fxNew).join(', ')})`); }
 
-// ---- draft new articles (most interesting first, limited per run to stay inside the free quota)
+// ---- more content: league round-ups, previews of the coming matches, extra sports
+const topTable = (sec, n) => (tables.tables[sec] || '').split('|').filter(Boolean).slice(0, n).map((x, i) => { const q = x.split(' '); q.pop(); const d = +q.pop(), w = +q.pop(); return { pos: i + 1, team: q.join(' '), pts: 3 * w + d }; });
+const to3 = iso(new Date(+now + 3 * 864e5));
+for (const [sec, box] of Object.entries(fxNew)) {
+  const recent = box.results.filter((r) => MOCK || r[0].slice(0, 10) >= from).sort((p, q) => (p[0] < q[0] ? 1 : -1));
+  if (cfg.roundups !== false && recent.length >= 2) {
+    const md = recent[0][0].slice(0, 10);
+    candidates.push({ score: 400, sig: recent.length, upsert: true, meta: { section: sec, category: compName(sec) }, facts: { type: 'roundup', id: `ru-${sec}-${md}`, competition: compName(sec), section: sec, date: md, count: recent.length,
+      results: recent.slice(0, 10).map((r) => ({ date: r[0].slice(0, 10), home: r[1], homeGoals: r[2], awayGoals: r[3], away: r[4] })), standings: topTable(sec, 5) } });
+  }
+  const soon = [...box.fixtures].sort((p, q) => (p[0] < q[0] ? -1 : 1)).filter((f) => MOCK || f[0].slice(0, 10) <= to3).slice(0, 8);
+  if (cfg.previews !== false && soon.length >= 2) {
+    candidates.push({ score: 200, meta: { section: sec, category: compName(sec) }, facts: { type: 'preview', id: `pv-${sec}-${soon[0][0].slice(0, 10)}`, competition: compName(sec), section: sec, date: to,
+      fixtures: soon.map((f) => ({ date: f[0].slice(0, 10), home: f[1], away: f[2] })), standings: topTable(sec, 3) } });
+  }
+}
+for (const x of cfg.espn?.enabled ? cfg.espn.extraSports || [] : []) { // other sports from ESPN's public scoreboard (unofficial)
+  try {
+    const evs = new Map();
+    for (const d of [to, iso(new Date(now - 864e5))]) for (const e of await espnBoard(x.path, d.replaceAll('-', ''))) evs.set(e.id, e);
+    const done = [...evs.values()].filter((e) => e.done && Number.isFinite(e.home.score) && Number.isFinite(e.away.score)).sort((p, q) => (q.date < p.date ? -1 : 1));
+    if (done.length >= 2) {
+      const md = done[0].date.slice(0, 10);
+      candidates.push({ score: 350, sig: done.length, upsert: true, meta: { section: x.section, category: x.name, art: x.art, bg: x.bg, source: { name: 'ESPN', url: 'https://www.espn.com' } },
+        facts: { type: 'roundup', id: `ru-${x.section}-${md}`, competition: x.name, section: x.section, date: md, count: done.length, results: done.slice(0, 10).map((e) => ({ date: e.date.slice(0, 10), home: e.home.name, homeGoals: e.home.score, awayGoals: e.away.score, away: e.away.name })) } });
+    }
+  } catch (e) { log.push(`WARNING ${x.name}: ${e.message}`); }
+}
+
+// ---- write the articles (most interesting first, limited per run to stay inside the free quota)
 let added = 0, attempts = 0;
-for (const c of candidates.sort((a, b) => b.score - a.score)) {
+for (const c of candidates.sort((p, q) => q.score - p.score)) {
+  const f = c.facts, ex = articles.find((a) => a.id === f.id), m = c.meta || {}, f1 = f.type === 'f1';
+  if (ex && (!c.upsert || ex.sig === c.sig)) continue;          // already written (round-ups are rewritten only when more results arrive)
   if (added >= cfg.maxArticlesPerRun || attempts >= cfg.maxArticlesPerRun * 2) break; // never hammer the API
   attempts++;
-  const f = c.facts;
   try {
     const tr = await writeArticle(f, cfg.languages, cfg);
     const errs = validateArticleText(tr, f);
     if (errs.length) { log.push(`REJECTED ${f.id}: ${errs.join('; ')}`); continue; }
-    const f1 = f.type === 'f1';
-    articles.push({ id: f.id, sections: [f1 ? 'f1' : f.section], category: f1 ? 'Formula 1' : f.competition, date: f.date, art: f1 ? 'car' : 'stadium', bg: f1 ? '#7A2A0B' : '#0F5B3E', ai: true,
-      source: f1 ? { name: 'Jolpica F1 API', url: 'https://api.jolpi.ca' } : { name: 'football-data.org', url: 'https://www.football-data.org' }, extraSources: [], generated: new Date().toISOString(), tr });
-    log.push(`DRAFT ${f.id}`); added++;
+    const rec = { id: f.id, sections: [m.section || (f1 ? 'f1' : f.section)], category: m.category || (f1 ? 'Formula 1' : f.competition), date: f.date, art: m.art || (f1 ? 'car' : 'stadium'), bg: m.bg || (f1 ? '#7A2A0B' : '#0F5B3E'), ai: true,
+      source: m.source || (f1 ? { name: 'Jolpica F1 API', url: 'https://api.jolpi.ca' } : { name: 'football-data.org', url: 'https://www.football-data.org' }), extraSources: [], generated: new Date().toISOString(), sig: c.sig, tr };
+    if (ex) Object.assign(ex, rec); else articles.push(rec);
+    log.push(`${ex ? 'UPDATED' : 'DRAFT'} ${f.id}`); added++;
     if (!MOCK) await sleep(6000); // stay under free-tier requests per minute
   } catch (e) {
     log.push(`WARNING ${f.id}: ${e.message}`);

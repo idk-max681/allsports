@@ -35,11 +35,14 @@ export function validateArticleText(a, facts) {
   return errs;
 }
 
+const SHAPE = { match: 'exactly 2 paragraphs of 35-60 words', f1: 'exactly 2 paragraphs of 35-60 words',
+  roundup: 'exactly 3 paragraphs of 40-70 words: first the results, then the league table, then what comes next (only if it is in the facts)',
+  preview: 'exactly 2 paragraphs of 35-60 words about the coming matches (mention dates, never times)' };
 const PROMPT = (facts, langs) => `You are a careful sports news writer for the site AllSports.
 Write ONE short news article using ONLY the facts in the JSON below.
 Rules:
 - Do not add any name, number, date, cause, opinion or quote that is not in the facts.
-- Neutral tone, plain words. Title up to 14 words. "subtitle" is one sentence. "body" has exactly 2 paragraphs of 35-60 words.
+- Neutral tone, plain words. Title up to 14 words. "subtitle" is one sentence. "body" has ${SHAPE[facts.type] || SHAPE.match}.
 - Do not copy sentences from any source; write in your own words.
 - Write the article in these languages: ${langs.map((l) => `${l} (${LANGNAME[l]})`).join(', ')}. Keep names of people, teams and places unchanged.
 - Answer with JSON only, in this exact shape: {${langs.map((l) => `"${l}":{"title":"","subtitle":"","body":["",""]}`).join(',')}}
@@ -97,6 +100,20 @@ function mockWrite(f, langs) {
       body: [`${f.home} played ${f.away} in ${f.competition} on ${f.date}. The final score was ${f.homeGoals}-${f.awayGoals}, according to the match data used for this report.${bad}`, `This is an automatic summary based only on the final score. More details will be added when the data provider publishes them.`] };
     it = { title: `${res} in ${f.competition}`, subtitle: `${f.home} e ${f.away} si sono affrontate in ${f.competition} il ${f.date}.`,
       body: [`${f.home} ha giocato contro ${f.away} in ${f.competition} il ${f.date}. Il risultato finale è stato ${f.homeGoals}-${f.awayGoals}, secondo i dati della partita usati per questo resoconto.${bad}`, `Questo è un riassunto automatico basato solo sul risultato finale. Altri dettagli saranno aggiunti quando il fornitore dei dati li pubblicherà.`] };
+  } else if (f.type === 'roundup') {
+    const list = f.results.map((r) => `${r.home} ${r.homeGoals}-${r.awayGoals} ${r.away}`).join('; ');
+    const tab = (f.standings || []).map((t) => `${t.pos}. ${t.team} (${t.pts})`).join(', ');
+    en = { title: `${f.competition}: ${f.count} results to catch up on`, subtitle: `A quick look at the latest ${f.competition} results.`,
+      body: [`These are the latest results in ${f.competition}: ${list}.${bad}`, tab ? `The table now reads: ${tab}.` : `The table is not part of this summary because the data provider did not send it.`, `This is an automatic summary based only on the data published by the provider.`] };
+    it = { title: `${f.competition}: ${f.count} risultati da recuperare`, subtitle: `Uno sguardo agli ultimi risultati di ${f.competition}.`,
+      body: [`Questi sono gli ultimi risultati in ${f.competition}: ${list}.${bad}`, tab ? `La classifica ora è: ${tab}.` : `La classifica non fa parte di questo riassunto perché il fornitore dei dati non l’ha inviata.`, `Questo è un riassunto automatico basato solo sui dati pubblicati dal fornitore.`] };
+  } else if (f.type === 'preview') {
+    const list = f.fixtures.map((x) => `${x.home} v ${x.away} on ${x.date}`).join('; ');
+    const listIt = f.fixtures.map((x) => `${x.home} contro ${x.away} il ${x.date}`).join('; ');
+    en = { title: `${f.competition}: ${f.fixtures.length} matches coming up`, subtitle: `The next ${f.competition} fixtures.`,
+      body: [`Coming up in ${f.competition}: ${list}.${bad}`, `This is an automatic preview based only on the published schedule. Kick-off times are in the match list on the site.`] };
+    it = { title: `${f.competition}: in arrivo ${f.fixtures.length} partite`, subtitle: `Le prossime partite di ${f.competition}.`,
+      body: [`In arrivo in ${f.competition}: ${listIt}.${bad}`, `Questa è un’anteprima automatica basata solo sul calendario pubblicato. Gli orari delle partite sono nell’elenco del sito.`] };
   } else {
     const top = f.results.slice(0, 3).map((r) => r.driver).join(', ');
     en = { title: `${f.raceName}: ${f.results[0].driver} wins`, subtitle: `${f.results[0].driver} won the round ${f.round} race on ${f.date}.`,
@@ -106,4 +123,36 @@ function mockWrite(f, langs) {
   }
   const all = { en, it };
   return Object.fromEntries(langs.map((l) => [l, all[l] || all.en]));
+}
+
+// ---------- ESPN scoreboard (unofficial public JSON, no key): used for goals/cards and for extra sports
+const ESPN = 'https://site.api.espn.com/apis/site/v2/sports';
+function normEspn(e) {
+  const c = e.competitions?.[0] || {}, cs = c.competitors || [];
+  const h = cs.find((x) => x.homeAway === 'home') || cs[0] || {}, a = cs.find((x) => x.homeAway === 'away') || cs[1] || {};
+  const t = (x) => ({ id: String(x.team?.id ?? x.id ?? ''), name: x.team?.displayName || x.team?.shortDisplayName || x.team?.name || '', score: Number(x.score) });
+  return { id: String(e.id), date: e.date, done: !!e.status?.type?.completed, home: t(h), away: t(a), details: c.details || [] };
+}
+export async function espnBoard(sport, ymd) {
+  const j = await getJSON(`${ESPN}/${sport}/scoreboard?dates=${ymd}`, { fixture: `espn-${sport.replace(/[^a-z0-9]+/gi, '_')}` });
+  return (j.events || []).map(normEspn);
+}
+const ALIAS = { psg: 'paris saint germain', 'man city': 'manchester city', 'man united': 'manchester united', spurs: 'tottenham', 'nott m forest': 'nottingham forest', 'paris fc': 'paris fc' };
+const toks = (n) => { let x = n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); x = ALIAS[x] || x;
+  return x.replace(/\b(fc|cf|afc|ac|as|ss|sc|ssc|us|rc|cd|ud|real|club|calcio|de|the|1)\b/g, ' ').split(/\s+/).filter((t) => t.length >= 3); };
+/** True when two team names probably mean the same club ("Man City" / "Manchester City", "Inter" / "Internazionale"). */
+export function sameTeam(a, b) {
+  const x = toks(a), y = toks(b);
+  return x.some((t) => y.some((u) => t === u || (t.length >= 5 && u.length >= 5 && (t.startsWith(u) || u.startsWith(t)))));
+}
+/** Goals and yellow cards from an ESPN event -> [minute, 'h'|'a', 'g'|'y', player, extra] */
+export function espnToEvents(ev) {
+  const out = [];
+  for (const d of ev.details || []) {
+    const txt = (d.type?.text || '').toLowerCase(), side = String(d.team?.id) === ev.home.id ? 'h' : 'a';
+    const m = String(d.clock?.displayValue || '').replace(/'/g, '').trim(), who = d.athletesInvolved?.[0]?.displayName || '';
+    if (d.scoringPlay) out.push([m, side, 'g', who, d.penaltyKick ? 'pen.' : d.ownGoal ? 'o.g.' : '']);
+    else if (/yellow/.test(txt)) out.push([m, side, 'y', who]);
+  }
+  return out.sort((p, q) => parseInt(p[0]) - parseInt(q[0]));
 }

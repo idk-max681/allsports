@@ -1,0 +1,5 @@
+{"events":[{"id":"7001","date":"2026-12-12T14:00Z","status":{"type":{"completed":true}},"competitions":[{"competitors":[
+ {"homeAway":"home","team":{"id":"1","displayName":"AC Milan"},"score":"1"},{"homeAway":"away","team":{"id":"2","displayName":"Genoa"},"score":"1"}],
+ "details":[{"type":{"text":"Goal"},"clock":{"displayValue":"31'"},"team":{"id":"2"},"athletesInvolved":[{"displayName":"Espn Scorer A"}],"scoringPlay":true,"penaltyKick":false,"ownGoal":false},
+            {"type":{"text":"Yellow Card"},"clock":{"displayValue":"55'"},"team":{"id":"1"},"athletesInvolved":[{"displayName":"Espn Booked"}],"scoringPlay":false},
+            {"type":{"text":"Penalty - Scored"},"clock":{"displayValue":"90'+3'"},"team":{"id":"1"},"athletesInvolved":[{"displayName":"Espn Scorer B"}],"scoringPlay":true,"penaltyKick":true,"ownGoal":false}]}]}]}

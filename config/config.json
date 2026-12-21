@@ -3,7 +3,7 @@
     "en",
     "it"
   ],
-  "maxArticlesPerRun": 4,
+  "maxArticlesPerRun": 10,
   "geminiModel": "gemini-3.8-flash",
   "footballDataDelayMs": 7000,
   "competitions": [
@@ -47,5 +47,29 @@
   "f1": true,
   "paused": false,
   "fetchEvents": true,
-  "maxEventLookups": 6
+  "maxEventLookups": 6,
+  "roundups": true,
+  "previews": true,
+  "siteArticles": 120,
+  "rotate": true,
+  "espn": {
+    "enabled": true,
+    "football": {
+      "seriea": "ita.1",
+      "premier": "eng.1",
+      "laliga": "esp.1",
+      "bundesliga": "ger.1",
+      "ligue1": "fra.1",
+      "ucl": "uefa.champions"
+    },
+    "extraSports": [
+      {
+        "path": "basketball/nba",
+        "section": "basketball",
+        "name": "NBA",
+        "art": "court",
+        "bg": "#7A3A0B"
+      }
+    ]
+  }
 }

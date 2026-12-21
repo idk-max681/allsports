@@ -135,6 +135,9 @@ dialog::backdrop{background:rgba(2,6,16,.72)}
 .lt.sm{font-size:13px;border:0;background:none}.lt.sm td,.lt.sm th{padding:5px 6px}
 .lsel{width:100%;margin:0 0 8px;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:inherit;font-weight:600}.lsel[hidden]{display:none}
 @media(max-width:860px){.lgrid{grid-template-columns:1fr}.sbx{position:static}}
+.latest{margin:26px 0 6px}.latest .rh{margin:0 0 10px}
+.chips button{padding:8px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}.chips button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue)}
+.more{display:block;margin:16px auto 0;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;cursor:pointer}.more:hover{background:var(--panel2)}
 .note{margin:16px 4px 4px;color:var(--mute);font-size:13px}
 @media(max-width:1100px){.hero,.side,.cards{grid-column:1/-1}.side{grid-template-columns:1fr 1fr}.trend{grid-column:1/7;grid-row:auto}.ana{grid-column:7/13}.oth{grid-column:1/7}.ban{grid-column:7/13}.logo{font-size:30px}}
 @media(max-width:760px){.hero,.side,.cards,.trend,.ana,.oth,.ban{grid-column:1/-1;grid-row:auto}.cards{grid-template-columns:repeat(2,1fr)}.hero{min-height:340px}.page{padding:12px}.grid{gap:12px}}
@@ -169,8 +172,9 @@ dialog::backdrop{background:rgba(2,6,16,.72)}
 <div class="ic"><a href="#s-basketball"><span>🏀</span>NBA</a><a href="#s-more"><span>🚴</span>Cycling</a><a href="#s-more"><span>👟</span>Athletics</a><a href="#s-more"><span>→</span>More</a></div></section>
 <section class="panel ban">THE SPORTS WORLD<br>IN ONE PLACE</section>
 </main>
+<section id="latest" class="latest"></section>
 <section id="artpage" class="apage" hidden></section>
-<p class="note">Real headlines and results as of 11 December 2026, summarised by AI from the sources listed in each article. Photos will be added with credit and licence. Check details with each source.</p>
+<p class="note">Real headlines and results as of 11 December 2026, summarised by AI from the sources listed in each article. Photos will be added with credit and licence. Check details with each source. <span id="upd"></span></p>
 </div>
 <dialog id="dlg"></dialog>
 <script>
@@ -178,7 +182,7 @@ dialog::backdrop{background:rgba(2,6,16,.72)}
 var $=function(i){return document.getElementById(i)};
 $("menu").innerHTML=["Home","Football","F1","MotoGP","Tennis","Basketball","More"].map(function(n,i){return '<button type="button"'+(i?"":' aria-current="page"')+">"+n+"</button>"}).join("");
 $("menu").onclick=function(e){var b=e.target.closest("button");if(!b)return;var mi=[].indexOf.call(this.children,b);if(mi)location.hash='s-'+MK[mi];else if(location.hash)location.hash='';this.querySelectorAll("button").forEach(function(x){x.removeAttribute("aria-current")});b.setAttribute("aria-current","page")};
-var ART={stadium:'<path d="M0 120L50 55H150L200 120Z" fill="#12805a"/><path d="M60 55L30 120M100 55V120M140 55L170 120" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><ellipse cx="100" cy="90" rx="28" ry="9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><circle cx="100" cy="76" r="6" fill="#fff"/><circle cx="28" cy="20" r="5" fill="#ffe9a8"/><circle cx="172" cy="20" r="5" fill="#ffe9a8"/><path d="M28 20L0 62M172 20L200 62" stroke="#ffe9a8" stroke-opacity=".45" stroke-width="3"/>',
+var ART={court:'<rect x="25" y="20" width="150" height="80" fill="#9a4a14"/><g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"><rect x="25" y="20" width="150" height="80"/><line x1="100" y1="20" x2="100" y2="100"/><circle cx="100" cy="60" r="14"/><path d="M25 42v36M175 42v36"/></g><circle cx="140" cy="38" r="9" fill="#f97316" stroke="#7c2d12" stroke-width="2"/><path d="M131 38h18M140 29v18" stroke="#7c2d12" stroke-width="1.5"/>',stadium:'<path d="M0 120L50 55H150L200 120Z" fill="#12805a"/><path d="M60 55L30 120M100 55V120M140 55L170 120" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/><ellipse cx="100" cy="90" rx="28" ry="9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><circle cx="100" cy="76" r="6" fill="#fff"/><circle cx="28" cy="20" r="5" fill="#ffe9a8"/><circle cx="172" cy="20" r="5" fill="#ffe9a8"/><path d="M28 20L0 62M172 20L200 62" stroke="#ffe9a8" stroke-opacity=".45" stroke-width="3"/>',
 car:'<path d="M0 100H200M0 108H200" stroke="#fff" stroke-opacity=".12"/><path d="M22 84h22l14-20 36-8 20-14h30l10 12 28 6 4 24z" fill="#f97316"/><rect x="170" y="38" width="22" height="5" fill="#fff"/><rect x="180" y="43" width="3" height="20" fill="#fff"/><rect x="8" y="82" width="30" height="5" fill="#fff"/><circle cx="108" cy="52" r="6" fill="#111"/><circle cx="56" cy="88" r="13" fill="#111"/><circle cx="56" cy="88" r="5" fill="#888"/><circle cx="150" cy="88" r="14" fill="#111"/><circle cx="150" cy="88" r="5" fill="#888"/>',
 bike:'<circle cx="55" cy="85" r="20" fill="none" stroke="#fff" stroke-width="5"/><circle cx="150" cy="85" r="20" fill="none" stroke="#fff" stroke-width="5"/><path d="M55 85L85 62H120L150 85M85 62L100 85H55" stroke="#a855f7" stroke-width="6" fill="none" stroke-linejoin="round"/><path d="M82 58c10-18 34-20 46-8l-12 14z" fill="#a855f7"/><circle cx="132" cy="38" r="8" fill="#fff"/>',
 tennis:'<path d="M20 112L60 20H140L180 112Z" fill="#3f6212"/><path d="M60 20L90 112M140 20L110 112M40 70H160" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><ellipse cx="55" cy="45" rx="16" ry="22" fill="none" stroke="#fff" stroke-width="3"/><path d="M55 67V100" stroke="#fff" stroke-width="5"/><circle cx="150" cy="30" r="10" fill="#d9f99d"/><path d="M142 26q8 6 16 0M142 34q8-6 16 0" stroke="#4d7c0f" fill="none" stroke-width="1.5"/>'};
@@ -220,6 +224,12 @@ function sbox(k){var h=HL[lg]||HL.en,r=LG[k].split('|').map(function(x,i){var q=
 function lgPage(k){var f=MODE==='f',a=f?mfx(k):mres(k),b=LG[k]?sbox(k):'';return '<div class="lgrid'+(b?'':' one')+'"><div class="lmain"><div class="mtabs"><button class="tabm" type="button" data-m="r" aria-selected="'+(!f)+'">Results</button><button class="tabm" type="button" data-m="f" aria-selected="'+f+'">Upcoming</button></div>'+mlist(a,f,false)+'<p class="meta2">'+snap()+'</p></div>'+b+'</div>'}
 function mpage(m,k){var f=m==='f';if(k!=='all'&&!FX.comps[k])k='all';return '<a class="back" href="#">← <span>Back to home</span></a>'+chips(f?'fixtures':'results')+'<h1 class="at">'+(f?'Fixtures':'Results')+'</h1><p class="al">'+(f?'Upcoming matches by competition.':'Latest results from the past days.')+'</p><div class="chips">'+['all'].concat(LK).map(function(c){return '<a href="#'+m+'-'+c+'"'+(c===k?' aria-current="page"':'')+'>'+(c==='all'?'All competitions':CLN[c])+'</a>'}).join('')+'</div>'+mlist(f?mfx(k):mres(k),f,k==='all')+'<p class="meta2">'+snap()+'</p>'}
 function curM(){var m=/^#([rf])-([a-z0-9]+)$/.exec(location.hash);return m||null}
+var LF='all',LN=12,SPORTS=[['all','All'],['football','Football'],['f1','F1'],['motogp','MotoGP'],['tennis','Tennis'],['basketball','Basketball'],['more','More']];
+function sportOf(id){var f=['f1','motogp','tennis','basketball','more'];for(var i=0;i<f.length;i++)if((SEC[f[i]]||[]).indexOf(id)>-1)return f[i];return 'football'}
+function updStamp(){return pd(FX.asOf).toLocaleString(loc(),{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC'}
+function renderLatest(){var ids=Object.keys(ARTS).sort(function(a,b){var x=ARTS[a].iso||'',y=ARTS[b].iso||'';return x<y?1:x>y?-1:0}),list=LF==='all'?ids:ids.filter(function(i){return sportOf(i)===LF});
+$('latest').innerHTML='<h2 class="rh">Latest news</h2><div class="chips">'+SPORTS.filter(function(q){return q[0]==='all'||ids.some(function(i){return sportOf(i)===q[0]})}).map(function(q){return '<button type="button" data-f="'+q[0]+'" aria-pressed="'+(q[0]===LF)+'">'+q[1]+'</button>'}).join('')+'</div><div class="sl">'+list.slice(0,LN).map(ch).join('')+'</div>'+(list.length>LN?'<button class="more" id="lmore" type="button">Show more</button>':'')}
+$('latest').addEventListener('click',function(e){var c=e.target.closest('[data-f]');if(c){LF=c.dataset.f;LN=12;renderLatest();return}if(e.target.closest('#lmore')){LN+=12;renderLatest()}});
 function sc(){$("stabs").innerHTML=Object.keys(SC).map(function(k){return '<button type="button" role="tab" aria-selected="'+(k===cs)+'" data-k="'+k+'">'+k+"</button>"}).join("");
 var fb=cs==='Football',sl=$('lgsel');sl.hidden=!fb;
 if(!sl.options.length){sl.innerHTML=['all'].concat(LK).map(function(c){return '<option value="'+c+'">'+(c==='all'?'Latest results':CLN[c])+'</option>'}).join('');sl.onchange=function(){LSEL=this.value;sc()}}
@@ -292,6 +302,13 @@ Object.assign(X2.fr,{'Results':'Résultats','Fixtures':'Prochains matchs','Upcom
 Object.assign(X2.de,{'Results':'Ergebnisse','Fixtures':'Spielplan','Upcoming':'Anstehend','All competitions':'Alle Wettbewerbe','Latest results':'Letzte Ergebnisse','No matches to show.':'Keine Spiele vorhanden.','Competition':'Wettbewerb','Kickoff':'Anstoß'});
 Object.assign(X2.pt,{'Results':'Resultados','Fixtures':'Próximos jogos','Upcoming':'Próximos','All competitions':'Todas as competições','Latest results':'Últimos resultados','No matches to show.':'Nenhum jogo para mostrar.','Competition':'Competição','Kickoff':'Início'});
 
+
+Object.assign(X2.it,{'Latest news':'Ultime notizie','All':'Tutte','Show more':'Mostra altre','Last update':'Ultimo aggiornamento'});
+Object.assign(X2.es,{'Latest news':'Últimas noticias','All':'Todas','Show more':'Mostrar más','Last update':'Última actualización'});
+Object.assign(X2.fr,{'Latest news':'Dernières actualités','All':'Toutes','Show more':'Afficher plus','Last update':'Dernière mise à jour'});
+Object.assign(X2.de,{'Latest news':'Neueste Nachrichten','All':'Alle','Show more':'Mehr anzeigen','Last update':'Letzte Aktualisierung'});
+Object.assign(X2.pt,{'Latest news':'Últimas notícias','All':'Todas','Show more':'Mostrar mais','Last update':'Última atualização'});
+
 var BUSY={},NM={it:'Italian',es:'Spanish',fr:'French',de:'German',pt:'Brazilian Portuguese'},SM=null,SMR=false;
 try{TX=JSON.parse(localStorage.getItem('tx')||'{}')}catch(e){TX={}}
 Object.assign(TX,__D.TX);
@@ -306,20 +323,20 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
 function curSec(){var m=/^#s-([a-z0-9]+)$/.exec(location.hash);return m&&SEC[m[1]]?m[1]:null}
 function secOf(id){for(var k in SEC)if(k!=='football'&&SEC[k].indexOf(id)>-1)return k;return SEC.football.indexOf(id)>-1?'football':''}
 function rel(id){var o=(SEC[secOf(id)]||[]).filter(function(q){return q!==id}),r=Object.keys(ARTS).filter(function(q){return q!==id&&o.indexOf(q)<0});return o.concat(r).slice(0,3)}
-function ch(id){var a=ARTS[id];return '<article class="card" style="--bg2:linear-gradient(160deg,'+a.bg+',#08142E)">'+art(a.a,a.bg,true,id).replace('<svg','<svg class="art"')+'<span class="chip" style="--cc:'+(CC[a.k]||'var(--fb)')+'">'+a.k+'</span><h3><a href="#a-'+id+'">'+T(id,'t',a.t)+'</a></h3><div class="mt"><span>'+a.d+'</span><span class="go">→</span></div></article>'}
+function ch(id){var a=ARTS[id];return '<article class="card" style="--bg2:linear-gradient(160deg,'+a.bg+',#08142E)">'+art(a.a,a.bg,true,id).replace('<svg','<svg class="art"')+'<span class="chip" style="--cc:'+(a.cc||CC[a.k]||'var(--fb)')+'">'+a.k+'</span><h3><a href="#a-'+id+'">'+T(id,'t',a.t)+'</a></h3><div class="mt"><span>'+a.d+'</span><span class="go">→</span></div></article>'}
 function nav(k){k=PAR[k]||k;document.querySelectorAll('#menu button').forEach(function(b,i){if(MK[i]===k)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
 function chips(cur){return '<div class="chips">'+FBK.map(function(k){return '<a href="#s-'+k+'"'+(k===cur?' aria-current="page"':'')+'>'+(k==='football'?'All football':SN[k])+'</a>'}).join('')+'<a href="#r-all"'+(cur==='results'?' aria-current="page"':'')+'>Results</a><a href="#f-all"'+(cur==='fixtures'?' aria-current="page"':'')+'>Fixtures</a></div>'}
 function tbl(k){var h=HL[lg]||HL.en,r=LG[k].split('|').map(function(x,i){var q=x.split(' '),l=+q.pop(),d=+q.pop(),w=+q.pop();return '<tr><td>'+(i+1)+'</td><td>'+q.join(' ')+'</td><td>'+(w+d+l)+'</td><td>'+w+'</td><td>'+d+'</td><td>'+l+'</td><td><b>'+(3*w+d)+'</b></td></tr>'}).join('');return '<div class="tw"><table class="lt"><thead><tr>'+h.map(function(c){return '<th>'+c+'</th>'}).join('')+'</tr></thead><tbody>'+r+'</tbody></table></div>'}
 function route(e){var id=curId(),sk=curSec(),mm=curM(),mn=document.querySelector('main'),p=$('artpage'),hd='<a class="back" href="#">← <span>Back to home</span></a>';
-if(!id&&!sk&&!mm){p.hidden=true;mn.hidden=false;nav('');document.title='ALLSPORTS – One world. Every sport.'}
-else{mn.hidden=true;p.hidden=false;p.className=(mm||sk)?'apage wide':'apage';
+if(!id&&!sk&&!mm){p.hidden=true;mn.hidden=false;$('latest').hidden=false;nav('');document.title='ALLSPORTS – One world. Every sport.'}
+else{mn.hidden=true;p.hidden=false;$('latest').hidden=true;p.className=(mm||sk)?'apage wide':'apage';
 if(mm){nav('football');p.innerHTML=mpage(mm[1],mm[2]);document.title=(mm[1]==='f'?'Fixtures':'Results')+' – ALLSPORTS'}
 else if(sk){nav(sk);p.innerHTML=hd+(FBK.indexOf(sk)>-1?chips(sk):'')+'<h1 class="at">'+SN[sk]+'</h1>'+(INFO[sk]?'<p class="al">'+INFO[sk]+'</p>':'')+(FX.comps[sk]?lgPage(sk):'')+(SEC[sk].length?(FX.comps[sk]?'<h2 class="rh">Latest stories</h2>':'')+'<div class="sl">'+SEC[sk].map(ch).join('')+'</div>':'<p class="al">No stories in this section yet.</p>');document.title=SN[sk]+' – ALLSPORTS'}
 else{var a=ARTS[id],x=function(f){return T(id,f,a[f])},bd=x('b'),ph=PH[id],sr=[[a.n,a.u]].concat(XS[id]||[]);if(!Array.isArray(bd))bd=a.b;nav(secOf(id));
 p.innerHTML=hd+'<figure class="fg"><div class="aimg">'+art(a.a,a.bg,true,id)+'</div>'+(ph?'<figcaption>'+esc(ph.c||'')+(ph.l?' · '+esc(ph.l):'')+'</figcaption>':'')+'</figure><p class="ak"><span>'+a.k+'</span> · <span>'+a.d+'</span></p><h1 class="at">'+x('t')+'</h1><p class="al">'+x('p')+'</p>'+bd.map(function(q){return '<p class="ab">'+q+'</p>'}).join('')+'<p class="meta2">Summarised by AI from the sources below.</p><h2 class="rh">Sources</h2><ul class="srl">'+sr.map(function(q){return '<li>'+(q[1]?'<a href="'+q[1]+'" target="_blank" rel="noopener">'+q[0]+'</a>':q[0])+'</li>'}).join('')+'</ul><h2 class="rh">Related articles</h2><div class="sl">'+rel(id).map(ch).join('')+'</div>';
 document.title=((TX&&lg!=='en'&&TX[lg]&&TX[lg][id]&&TX[lg][id].t)||a.t)+' – ALLSPORTS'}}
 if(e&&e.type==='hashchange'){window.scrollTo(0,0);if(lg!=='en')xlate(lg)}}
-function rr(){slide();rc();rt();var a=ARTS.ana;$('ah').innerHTML=T('ana','t',a.t);$('ap').innerHTML=T('ana','p',a.p);route()}
+function rr(){slide();rc();rt();renderLatest();$('upd').textContent=tr('Last update')+': '+updStamp();var a=ARTS.ana;$('ah').innerHTML=T('ana','t',a.t);$('ap').innerHTML=T('ana','p',a.p);route()}
 function run(l,ids,b){var k=l+(b?'b':'l');if(BUSY[k])return;BUSY[k]=1;xs(tr('Translating articles…'));
 var src={};ids.forEach(function(id){var a=ARTS[id];src[id]=b?{b:a.b}:{t:a.t,p:a.p}});
 SM.json('Translate every string value in this JSON from English into '+NM[l]+'. Keep the keys and the structure. Keep names of people, teams and places, and keep numbers. Return only the JSON.\n'+JSON.stringify(src),{modelTier:'quick'}).then(function(r){TX[l]=TX[l]||{};ids.forEach(function(id){if(r&&r[id])TX[l][id]=Object.assign(TX[l][id]||{},r[id])});sv();if(lg===l)rr()}).catch(function(){}).then(function(){BUSY[k]=0;if(!Object.keys(BUSY).some(function(q){return BUSY[q]}))xs('')})}

@@ -16,9 +16,9 @@ const d1 = copy(), before = rd(d1, 'articles.json').length;
 const r1 = run(d1); console.log(r1.stdout.trim().split('\n').map((l) => '   ' + l).join('\n'));
 assert.equal(r1.status, 0, r1.stderr);
 const a1 = rd(d1, 'articles.json');
-assert.equal(a1.length, before + 4); ok('4 new drafts added (3 matches + 1 Grand Prix)');
+assert.equal(a1.length, before + 7); ok('7 new articles (3 match reports, 2 round-ups, 1 preview, 1 Grand Prix)');
 const fresh = a1.slice(before);
-assert.ok(fresh.every((a) => a.ai && a.tr.en.t && a.tr.it.t && a.tr.it.b.length === 2 && a.sections.length === 1)); ok('each draft has English + Italian text, AI flag and a section');
+assert.ok(fresh.every((a) => a.ai && a.tr.en.t && a.tr.it.t && a.tr.it.b.length >= 2 && a.sections.length === 1)); ok('each draft has English + Italian text, AI flag and a section');
 assert.ok(rd(d1, 'tables.json').tables.seriea.startsWith('Lazio 12 3 0|Roma 10 3 2')); ok('Serie A table refreshed from the data feed');
 const live = rd(d1, 'live.json'); const fx = rd(d1, 'fixtures.json');
 assert.equal(fx.source, 'football-data.org'); assert.equal(fx.comps.seriea.results.length, 2); assert.equal(fx.comps.seriea.fixtures.length, 2); assert.equal(fx.comps.ucl.results.length, 1);
@@ -30,7 +30,16 @@ ok('goals and cards are fetched for new matches and attached to the result row (
 const d3 = copy(); { const f3 = rd(d3, 'fixtures.json'); f3.comps.seriea.results.unshift(['2026-12-12T17:00', 'Lazio', 3, 1, 'Napoli', 'hand-key']); fs.writeFileSync(path.join(d3, 'fixtures.json'), JSON.stringify(f3)); }
 run(d3); assert.equal(rd(d3, 'fixtures.json').comps.seriea.results.find((r) => r[1] === 'Lazio')[5], 'hand-key');
 ok('details already attached to a match (e.g. added by hand) survive the hourly refresh');
-const r1b = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 4); ok('second run adds nothing (no duplicates)');
+const m2 = live.MATCH['fd-900002']; assert.equal(m2.src, 'ESPN'); assert.deepEqual(m2.ev.map((e) => e.slice(0, 4)), [['31', 'a', 'g', 'Espn Scorer A'], ['55', 'h', 'y', 'Espn Booked'], ['90+3', 'h', 'g', 'Espn Scorer B']]); assert.equal(m2.ev[2][4], 'pen.');
+ok('goals and cards also come from the ESPN scoreboard (team names "AC Milan"/"Genoa" matched to "Milan"/"Genoa")');
+const nba = a1.find((a) => a.id.startsWith('ru-basketball')); assert.deepEqual([nba.category, nba.sections[0], nba.art, nba.source.name], ['NBA', 'basketball', 'court', 'ESPN']);
+assert.ok(!/Jazz/.test(JSON.stringify(nba.tr)), 'games still in progress are not reported'); ok('NBA round-up created from completed games only');
+const ru = a1.find((a) => a.id === 'ru-seriea-2026-12-12'); assert.equal(ru.tr.en.b.length, 3); assert.ok(a1.some((a) => a.id.startsWith('pv-seriea')));
+ok('league round-up (3 paragraphs) and preview of the coming matches are written');
+const r1b = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 7); assert.doesNotMatch(r1b.stdout, /DRAFT|UPDATED/); ok('second run adds nothing (no duplicates, round-ups not rewritten)');
+{ const arts = rd(d1, 'articles.json'); arts.find((a) => a.id === 'ru-seriea-2026-12-12').sig = 1; fs.writeFileSync(path.join(d1, 'articles.json'), JSON.stringify(arts));
+  const r1c = run(d1); assert.match(r1c.stdout, /UPDATED ru-seriea-2026-12-12/); assert.equal(rd(d1, 'articles.json').length, before + 7); }
+ok('a round-up is rewritten in place (not duplicated) when more results arrive');
 
 // 2) a writer that invents a number must be rejected
 const d2 = copy(), r2 = run(d2, { MOCK_BAD: '1' });
@@ -40,7 +49,7 @@ assert.equal(rd(d2, 'articles.json').length, before); assert.match(r2.stdout, /R
 const out = fs.mkdtempSync(path.join(os.tmpdir(), 'site-'));
 const res = build({ articles: a1, tables: rd(d1, 'tables.json'), live, fixtures: fx, home: { mode: 'auto' }, out });
 const html = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
-assert.equal(res.articles, before + 4);
+assert.equal(res.articles, before + 7);
 assert.ok(html.includes('Lazio 3-1 Napoli in Serie A') && html.includes('Australian Grand Prix: Test Driver One wins')); ok('site contains the new English articles');
 assert.ok(html.includes('vince Test Driver One')); ok('site contains the Italian versions');
 console.log(`\nAll ${n} checks passed. Site written to ${out}`);
