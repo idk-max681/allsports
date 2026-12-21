@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T11:06",
+ "asOf": "2026-12-21T11:28",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -10,84 +10,96 @@
      "Atalanta",
      2,
      2,
-     "Napoli"
+     "Napoli",
+     "fd-558483"
     ],
     [
      "2026-12-20T17:00",
      "Genoa",
      0,
      2,
-     "Udinese"
+     "Udinese",
+     "fd-558485"
     ],
     [
      "2026-12-20T14:00",
      "Venezia FC",
      1,
      2,
-     "Monza"
+     "Monza",
+     "fd-558488"
     ],
     [
      "2026-12-20T14:00",
      "Torino",
      1,
      0,
-     "Cagliari"
+     "Cagliari",
+     "fd-558487"
     ],
     [
      "2026-12-20T11:30",
      "Fiorentina",
      1,
      3,
-     "Bologna"
+     "Bologna",
+     "fd-558484"
     ],
     [
      "2026-12-19T19:45",
      "Roma",
      0,
      3,
-     "Juventus"
+     "Juventus",
+     "fd-558481"
     ],
     [
      "2026-12-19T17:00",
      "Milan",
      1,
      1,
-     "Como 1907"
+     "Como 1907",
+     "fd-558479"
     ],
     [
      "2026-12-19T14:00",
      "Sassuolo",
      4,
      1,
-     "Parma"
+     "Parma",
+     "fd-558480"
     ],
     [
      "2026-12-18T19:45",
      "Lecce",
      1,
      5,
-     "Inter"
+     "Inter",
+     "fd-558486"
     ],
     [
      "2026-12-18T17:30",
      "Frosinone",
      2,
      6,
-     "Lazio"
+     "Lazio",
+     "fd-558482"
     ],
     [
      "2026-12-14T19:45",
      "Juventus",
      1,
      2,
-     "Monza"
+     "Monza",
+     "fd-558496"
     ],
     [
      "2026-12-14T17:30",
      "Atalanta",
      3,
      0,
-     "Genoa"
+     "Genoa",
+     "fd-558497"
     ],
     [
      "2026-12-13T19:45",
@@ -127,105 +139,120 @@
      "Arsenal",
      3,
      2,
-     "Man United"
+     "Man United",
+     "fd-560699"
     ],
     [
      "2026-12-20T14:00",
      "Sunderland",
      2,
      2,
-     "Crystal Palace"
+     "Crystal Palace",
+     "fd-560697"
     ],
     [
      "2026-12-20T14:00",
      "Nottingham",
      2,
      1,
-     "Everton"
+     "Everton",
+     "fd-560694"
     ],
     [
      "2026-12-20T14:00",
      "Brighton Hove",
      4,
      0,
-     "Ipswich Town"
+     "Ipswich Town",
+     "fd-560693"
     ],
     [
      "2026-12-19T17:30",
      "Liverpool",
      2,
      1,
-     "Tottenham"
+     "Tottenham",
+     "fd-560700"
     ],
     [
      "2026-12-19T15:00",
      "Bournemouth",
      1,
      1,
-     "Coventry City"
+     "Coventry City",
+     "fd-560698"
     ],
     [
      "2026-12-19T15:00",
      "Man City",
      2,
      1,
-     "Hull City"
+     "Hull City",
+     "fd-560696"
     ],
     [
      "2026-12-19T15:00",
      "Leeds United",
      3,
      0,
-     "Fulham"
+     "Fulham",
+     "fd-560692"
     ],
     [
      "2026-12-19T12:30",
      "Brentford",
      1,
      4,
-     "Newcastle"
+     "Newcastle",
+     "fd-560695"
     ],
     [
      "2026-12-14T20:00",
      "Hull City",
      2,
      0,
-     "Tottenham"
+     "Tottenham",
+     "fd-560684"
     ],
     [
      "2026-12-13T19:00",
      "Crystal Palace",
      2,
      1,
-     "Man United"
+     "Man United",
+     "fd-560683"
     ],
     [
      "2026-12-13T16:30",
      "Coventry City",
      0,
      6,
-     "Aston Villa"
+     "Aston Villa",
+     "fd-560687"
     ],
     [
      "2026-12-13T14:00",
      "Arsenal",
      4,
      1,
-     "Bournemouth"
+     "Bournemouth",
+     "fd-560688"
     ],
     [
      "2026-12-13T14:00",
      "Brighton Hove",
      2,
      1,
-     "Everton"
+     "Everton",
+     "fd-560685"
     ],
     [
      "2026-12-13T14:00",
      "Sunderland",
      2,
      2,
-     "Nottingham"
+     "Nottingham",
+     "fd-560682"
     ]
    ],
    "fixtures": [
@@ -343,35 +370,40 @@
      "Deportivo",
      0,
      3,
-     "Real Madrid"
+     "Real Madrid",
+     "fd-564796"
     ],
     [
      "2026-12-20T17:30",
      "Alavés",
      2,
      0,
-     "Elche"
+     "Elche",
+     "fd-564790"
     ],
     [
      "2026-12-20T17:30",
      "Getafe",
      1,
      0,
-     "Levante"
+     "Levante",
+     "fd-564789"
     ],
     [
      "2026-12-20T15:15",
      "Celta",
      0,
      2,
-     "Atleti"
+     "Atleti",
+     "fd-564794"
     ],
     [
      "2026-12-20T13:00",
      "Rayo Vallecano",
      3,
      2,
-     "Málaga"
+     "Málaga",
+     "fd-564795"
     ],
     [
      "2026-12-19T20:00",
@@ -385,56 +417,64 @@
      "Osasuna",
      1,
      3,
-     "Villarreal"
+     "Villarreal",
+     "fd-564792"
     ],
     [
      "2026-12-19T15:15",
      "Valencia",
      0,
      2,
-     "Espanyol"
+     "Espanyol",
+     "fd-564791"
     ],
     [
      "2026-12-19T13:00",
      "Sevilla FC",
      4,
      0,
-     "Santander"
+     "Santander",
+     "fd-564797"
     ],
     [
      "2026-12-14T20:00",
      "Espanyol",
      1,
      1,
-     "Celta"
+     "Celta",
+     "fd-564778"
     ],
     [
      "2026-12-13T20:00",
      "Real Madrid",
      5,
      0,
-     "Osasuna"
+     "Osasuna",
+     "fd-564780"
     ],
     [
      "2026-12-13T17:30",
      "Real Sociedad",
      2,
      0,
-     "Getafe"
+     "Getafe",
+     "fd-564786"
     ],
     [
      "2026-12-13T15:15",
      "Deportivo",
      1,
      1,
-     "Athletic"
+     "Athletic",
+     "fd-564781"
     ],
     [
      "2026-12-13T13:00",
      "Atleti",
      2,
      2,
-     "Valencia"
+     "Valencia",
+     "fd-564787"
     ]
    ],
    "fixtures": [
@@ -459,28 +499,32 @@
      "Union Berlin",
      1,
      5,
-     "Hoffenheim"
+     "Hoffenheim",
+     "fd-565900"
     ],
     [
      "2026-12-20T14:30",
      "Freiburg",
      2,
      1,
-     "Stuttgart"
+     "Stuttgart",
+     "fd-565897"
     ],
     [
      "2026-12-19T17:30",
      "RB Leipzig",
      2,
      0,
-     "Dortmund"
+     "Dortmund",
+     "fd-565898"
     ],
     [
      "2026-12-19T14:30",
      "Augsburg",
      3,
      2,
-     "SC Paderborn"
+     "SC Paderborn",
+     "fd-565901"
     ],
     [
      "2026-12-19T14:30",
@@ -494,7 +538,8 @@
      "Leverkusen",
      4,
      1,
-     "Frankfurt"
+     "Frankfurt",
+     "fd-565896"
     ],
     [
      "2026-12-19T14:30",
@@ -508,28 +553,32 @@
      "Bayern",
      2,
      0,
-     "Bremen"
+     "Bremen",
+     "fd-565894"
     ],
     [
      "2026-12-13T18:30",
      "Bremen",
      0,
      3,
-     "Leverkusen"
+     "Leverkusen",
+     "fd-565885"
     ],
     [
      "2026-12-13T16:30",
      "Hoffenheim",
      3,
      1,
-     "Bayern"
+     "Bayern",
+     "fd-565891"
     ],
     [
      "2026-12-13T14:30",
      "Mainz",
      1,
      4,
-     "Freiburg"
+     "Freiburg",
+     "fd-565889"
     ]
    ],
    "fixtures": []
@@ -541,21 +590,24 @@
      "Olympique Lyon",
      1,
      2,
-     "Marseille"
+     "Marseille",
+     "fd-559594"
     ],
     [
      "2026-12-13T16:15",
      "Stade Rennais",
      4,
      2,
-     "Monaco"
+     "Monaco",
+     "fd-559600"
     ],
     [
      "2026-12-13T14:00",
      "Lorient",
      2,
      0,
-     "Lille"
+     "Lille",
+     "fd-559601"
     ]
    ],
    "fixtures": []

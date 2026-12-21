@@ -577,6 +577,3515 @@
      "Marc Marquez is set for his final MotoGP outing at the test"
     ]
    ]
+  },
+  "fd-558497": {
+   "h": "Atalanta",
+   "a": "Genoa",
+   "s": [
+    3,
+    0
+   ],
+   "c": [
+    "hsl(183 55% 38%)",
+    "hsl(107 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-14",
+   "st": null,
+   "ev": [
+    [
+     "28",
+     "h",
+     "g",
+     "Eljif Elmas",
+     ""
+    ],
+    [
+     "31",
+     "a",
+     "y",
+     "Mario Mitaj"
+    ],
+    [
+     "45+1",
+     "h",
+     "y",
+     "Giorgio Scalvini"
+    ],
+    [
+     "56",
+     "h",
+     "g",
+     "Nikola Krstovic",
+     ""
+    ],
+    [
+     "90+1",
+     "h",
+     "g",
+     "Gianluca Scamacca",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558496": {
+   "h": "Juventus",
+   "a": "Monza",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "hsl(245 55% 38%)",
+    "hsl(284 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-14",
+   "st": null,
+   "ev": [
+    [
+     "5",
+     "h",
+     "y",
+     "Kerim Alajbegovic"
+    ],
+    [
+     "15",
+     "a",
+     "y",
+     "Jan Ziólkowski"
+    ],
+    [
+     "35",
+     "h",
+     "g",
+     "Nick Woltemade",
+     ""
+    ],
+    [
+     "40",
+     "a",
+     "y",
+     "Jay Robinson"
+    ],
+    [
+     "77",
+     "a",
+     "g",
+     "Idrissa Touré",
+     ""
+    ],
+    [
+     "85",
+     "a",
+     "y",
+     ""
+    ],
+    [
+     "87",
+     "a",
+     "g",
+     "Federico Gatti",
+     "o.g."
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558482": {
+   "h": "Frosinone",
+   "a": "Lazio",
+   "s": [
+    2,
+    6
+   ],
+   "c": [
+    "hsl(234 55% 38%)",
+    "hsl(188 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-18",
+   "st": null,
+   "ev": [
+    [
+     "8",
+     "h",
+     "y",
+     "Tomas Bobcek"
+    ],
+    [
+     "10",
+     "a",
+     "y",
+     "Mattia Zaccagni"
+    ],
+    [
+     "29",
+     "a",
+     "g",
+     "Fisayo Dele-Bashiru",
+     ""
+    ],
+    [
+     "37",
+     "a",
+     "y",
+     "Romano Floriani"
+    ],
+    [
+     "44",
+     "a",
+     "g",
+     "Gustav Isaksen",
+     ""
+    ],
+    [
+     "46",
+     "a",
+     "g",
+     "Nicolò Rovella",
+     ""
+    ],
+    [
+     "55",
+     "a",
+     "g",
+     "Nicolò Rovella",
+     ""
+    ],
+    [
+     "58",
+     "a",
+     "y",
+     "Manuel Lazzari"
+    ],
+    [
+     "58",
+     "h",
+     "y",
+     "Giorgio Cittadini"
+    ],
+    [
+     "63",
+     "a",
+     "g",
+     "Mattia Zaccagni",
+     ""
+    ],
+    [
+     "64",
+     "a",
+     "g",
+     "Davide Frattesi",
+     ""
+    ],
+    [
+     "82",
+     "h",
+     "g",
+     "Antonio Raimondo",
+     "pen."
+    ],
+    [
+     "86",
+     "h",
+     "g",
+     "Romano Schmid",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558486": {
+   "h": "Lecce",
+   "a": "Inter",
+   "s": [
+    1,
+    5
+   ],
+   "c": [
+    "hsl(213 55% 38%)",
+    "hsl(341 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-18",
+   "st": null,
+   "ev": [
+    [
+     "15",
+     "a",
+     "g",
+     "Pio Esposito",
+     ""
+    ],
+    [
+     "17",
+     "a",
+     "g",
+     "Nicolò Barella",
+     ""
+    ],
+    [
+     "43",
+     "a",
+     "g",
+     "Nicolò Barella",
+     ""
+    ],
+    [
+     "55",
+     "h",
+     "g",
+     "Willem Geubbels",
+     ""
+    ],
+    [
+     "64",
+     "a",
+     "g",
+     "Marcus Thuram",
+     ""
+    ],
+    [
+     "83",
+     "a",
+     "g",
+     "Ange-Yoan Bonny",
+     ""
+    ],
+    [
+     "88",
+     "a",
+     "y",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558480": {
+   "h": "Sassuolo",
+   "a": "Parma",
+   "s": [
+    4,
+    1
+   ],
+   "c": [
+    "hsl(354 55% 38%)",
+    "hsl(294 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "29",
+     "a",
+     "y",
+     "Pontus Almqvist"
+    ],
+    [
+     "40",
+     "a",
+     "g",
+     "Emanuele Valeri",
+     ""
+    ],
+    [
+     "51",
+     "h",
+     "y",
+     "Domenico Berardi"
+    ],
+    [
+     "54",
+     "a",
+     "y",
+     "Mandela Keita"
+    ],
+    [
+     "59",
+     "a",
+     "y",
+     "Nesta Elphege"
+    ],
+    [
+     "68",
+     "h",
+     "g",
+     "Sebastiano Esposito",
+     "pen."
+    ],
+    [
+     "72",
+     "a",
+     "y",
+     "Adrián Bernabé"
+    ],
+    [
+     "76",
+     "a",
+     "y",
+     "Christian Ordoñez"
+    ],
+    [
+     "79",
+     "h",
+     "y",
+     "Benjamín Domínguez"
+    ],
+    [
+     "81",
+     "a",
+     "y",
+     "Vincent Sierro"
+    ],
+    [
+     "89",
+     "h",
+     "g",
+     "Kristian Thorstvedt",
+     ""
+    ],
+    [
+     "90+1",
+     "h",
+     "g",
+     "Emanuele Valeri",
+     "o.g."
+    ],
+    [
+     "90+6",
+     "h",
+     "g",
+     "Benjamín Domínguez",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558479": {
+   "h": "Milan",
+   "a": "Como 1907",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(294 55% 38%)",
+    "hsl(226 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "40",
+     "h",
+     "g",
+     "Christian Pulisic",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "g",
+     "Nico Paz",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558481": {
+   "h": "Roma",
+   "a": "Juventus",
+   "s": [
+    0,
+    3
+   ],
+   "c": [
+    "hsl(16 55% 38%)",
+    "hsl(245 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "18",
+     "a",
+     "g",
+     "Randal Kolo Muani",
+     ""
+    ],
+    [
+     "39",
+     "h",
+     "y",
+     "Matìas Soulè"
+    ],
+    [
+     "42",
+     "a",
+     "g",
+     "Nick Woltemade",
+     "pen."
+    ],
+    [
+     "44",
+     "h",
+     "y",
+     "Marten de Roon"
+    ],
+    [
+     "63",
+     "h",
+     "y",
+     "Evan Ndicka"
+    ],
+    [
+     "67",
+     "a",
+     "y",
+     "Teun Koopmeiners"
+    ],
+    [
+     "79",
+     "a",
+     "g",
+     "Francisco Conceição",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558484": {
+   "h": "Fiorentina",
+   "a": "Bologna",
+   "s": [
+    1,
+    3
+   ],
+   "c": [
+    "hsl(326 55% 38%)",
+    "hsl(323 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "12",
+     "h",
+     "g",
+     "Mateo Pellegrino",
+     ""
+    ],
+    [
+     "19",
+     "h",
+     "y",
+     "Radu Dragusin"
+    ],
+    [
+     "34",
+     "a",
+     "y",
+     "Oussama El Azzouzi"
+    ],
+    [
+     "37",
+     "h",
+     "y",
+     "Viery"
+    ],
+    [
+     "41",
+     "a",
+     "y",
+     "Nadir Zortea"
+    ],
+    [
+     "45",
+     "h",
+     "y",
+     "Christ Inao Oulaï"
+    ],
+    [
+     "51",
+     "a",
+     "g",
+     "Matteo Darmian",
+     ""
+    ],
+    [
+     "59",
+     "a",
+     "y",
+     "Matteo Darmian"
+    ],
+    [
+     "66",
+     "a",
+     "g",
+     "Roberto Piccoli",
+     "pen."
+    ],
+    [
+     "79",
+     "a",
+     "y",
+     "Juan Miranda"
+    ],
+    [
+     "87",
+     "a",
+     "g",
+     "Jens Odgaard",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558487": {
+   "h": "Torino",
+   "a": "Cagliari",
+   "s": [
+    1,
+    0
+   ],
+   "c": [
+    "hsl(162 55% 38%)",
+    "hsl(113 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "11",
+     "h",
+     "y",
+     "Nathan Patterson"
+    ],
+    [
+     "30",
+     "a",
+     "y",
+     "Yerry Mina"
+    ],
+    [
+     "31",
+     "h",
+     "g",
+     "Rolando Mandragora",
+     "pen."
+    ],
+    [
+     "83",
+     "h",
+     "y",
+     "Cesare Casadei"
+    ],
+    [
+     "86",
+     "h",
+     "y",
+     ""
+    ],
+    [
+     "88",
+     "h",
+     "y",
+     "Zakaria Aboukhlal"
+    ],
+    [
+     "90+1",
+     "h",
+     "y",
+     "Lucas Perri"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558488": {
+   "h": "Venezia FC",
+   "a": "Monza",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "hsl(208 55% 38%)",
+    "hsl(284 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "21",
+     "h",
+     "g",
+     "Akor Adams",
+     ""
+    ],
+    [
+     "27",
+     "h",
+     "y",
+     "Antoine Hainaut"
+    ],
+    [
+     "28",
+     "a",
+     "g",
+     "Ebenezer Akinsanmiro",
+     ""
+    ],
+    [
+     "35",
+     "a",
+     "y",
+     "Leonardo Colombo"
+    ],
+    [
+     "45",
+     "h",
+     "y",
+     "Akor Adams"
+    ],
+    [
+     "63",
+     "a",
+     "g",
+     "Gustavo Varela",
+     ""
+    ],
+    [
+     "63",
+     "a",
+     "y",
+     "Gustavo Varela"
+    ],
+    [
+     "63",
+     "h",
+     "y",
+     "Filip Stankovic"
+    ],
+    [
+     "81",
+     "h",
+     "y",
+     "Juan Jesus"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558485": {
+   "h": "Genoa",
+   "a": "Udinese",
+   "s": [
+    0,
+    2
+   ],
+   "c": [
+    "hsl(107 55% 38%)",
+    "hsl(244 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "24",
+     "h",
+     "y",
+     ""
+    ],
+    [
+     "68",
+     "a",
+     "g",
+     "Oier Zarraga",
+     ""
+    ],
+    [
+     "77",
+     "a",
+     "g",
+     "Idrissa Gueye",
+     ""
+    ],
+    [
+     "83",
+     "a",
+     "y",
+     "Oier Zarraga"
+    ],
+    [
+     "90+4",
+     "a",
+     "y",
+     "Enzo Ebosse"
+    ],
+    [
+     "90+4",
+     "h",
+     "y",
+     "Vitinha"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558483": {
+   "h": "Atalanta",
+   "a": "Napoli",
+   "s": [
+    2,
+    2
+   ],
+   "c": [
+    "hsl(183 55% 38%)",
+    "hsl(198 55% 38%)"
+   ],
+   "d": "Serie A · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "15",
+     "a",
+     "g",
+     "Rasmus Højlund",
+     ""
+    ],
+    [
+     "40",
+     "h",
+     "g",
+     "Franck Kessié",
+     "pen."
+    ],
+    [
+     "45+1",
+     "a",
+     "g",
+     "Scott McTominay",
+     ""
+    ],
+    [
+     "55",
+     "h",
+     "y",
+     "Franck Kessié"
+    ],
+    [
+     "65",
+     "h",
+     "g",
+     "Nikola Krstovic",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560682": {
+   "h": "Sunderland",
+   "a": "Nottingham",
+   "s": [
+    2,
+    2
+   ],
+   "c": [
+    "hsl(207 55% 38%)",
+    "hsl(186 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "4",
+     "h",
+     "g",
+     "Wilson Isidor",
+     ""
+    ],
+    [
+     "45+2",
+     "a",
+     "g",
+     "Dan Ndoye",
+     ""
+    ],
+    [
+     "52",
+     "a",
+     "g",
+     "Liam Delap",
+     ""
+    ],
+    [
+     "56",
+     "h",
+     "y",
+     "Luke O'Nien"
+    ],
+    [
+     "61",
+     "h",
+     "g",
+     "Luke O'Nien",
+     ""
+    ],
+    [
+     "71",
+     "a",
+     "y",
+     "Ousmane Diomande"
+    ],
+    [
+     "81",
+     "a",
+     "y",
+     "Murillo"
+    ],
+    [
+     "86",
+     "h",
+     "y",
+     "Nordi Mukiele"
+    ],
+    [
+     "90+5",
+     "a",
+     "y",
+     "Ibrahim Sangaré"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560685": {
+   "h": "Brighton Hove",
+   "a": "Everton",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(70 55% 38%)",
+    "hsl(206 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "21",
+     "h",
+     "g",
+     "Pascal Gross",
+     ""
+    ],
+    [
+     "39",
+     "h",
+     "y",
+     "Pascal Struijk"
+    ],
+    [
+     "40",
+     "a",
+     "y",
+     "Jack Grealish"
+    ],
+    [
+     "59",
+     "h",
+     "y",
+     "Mats Wieffer"
+    ],
+    [
+     "61",
+     "h",
+     "g",
+     "Charalambos Kostoulas",
+     ""
+    ],
+    [
+     "72",
+     "a",
+     "g",
+     "Tyler Dibling",
+     ""
+    ],
+    [
+     "90+2",
+     "a",
+     "y",
+     "Charly Alcaraz"
+    ],
+    [
+     "90+4",
+     "a",
+     "y",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560688": {
+   "h": "Arsenal",
+   "a": "Bournemouth",
+   "s": [
+    4,
+    1
+   ],
+   "c": [
+    "hsl(207 55% 38%)",
+    "hsl(103 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "h",
+     "g",
+     "Kai Havertz",
+     "pen."
+    ],
+    [
+     "32",
+     "a",
+     "g",
+     "James Hill",
+     ""
+    ],
+    [
+     "52",
+     "h",
+     "g",
+     "Martin Ødegaard",
+     "pen."
+    ],
+    [
+     "56",
+     "h",
+     "g",
+     "Bruno Guimarães",
+     ""
+    ],
+    [
+     "75",
+     "h",
+     "g",
+     "Martin Ødegaard",
+     ""
+    ],
+    [
+     "90+3",
+     "a",
+     "y",
+     "Ryan Christie"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560687": {
+   "h": "Coventry City",
+   "a": "Aston Villa",
+   "s": [
+    0,
+    6
+   ],
+   "c": [
+    "hsl(196 55% 38%)",
+    "hsl(40 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "13",
+     "a",
+     "g",
+     "Nicolas Jackson",
+     ""
+    ],
+    [
+     "18",
+     "a",
+     "g",
+     "Johan Manzambi",
+     ""
+    ],
+    [
+     "40",
+     "h",
+     "y",
+     "Milan van Ewijk"
+    ],
+    [
+     "49",
+     "a",
+     "g",
+     "Nicolas Jackson",
+     ""
+    ],
+    [
+     "51",
+     "a",
+     "y",
+     "Johan Manzambi"
+    ],
+    [
+     "52",
+     "a",
+     "y",
+     "Victor Lindelöf"
+    ],
+    [
+     "68",
+     "h",
+     "y",
+     "Gustavo Hamer"
+    ],
+    [
+     "78",
+     "a",
+     "g",
+     "Alysson",
+     ""
+    ],
+    [
+     "80",
+     "a",
+     "g",
+     "Alysson",
+     ""
+    ],
+    [
+     "89",
+     "a",
+     "g",
+     "Nicolas Jackson",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560683": {
+   "h": "Crystal Palace",
+   "a": "Man United",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(9 55% 38%)",
+    "hsl(40 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "14",
+     "h",
+     "y",
+     "Yéremy Pino"
+    ],
+    [
+     "35",
+     "h",
+     "g",
+     "Jean-Philippe Mateta",
+     ""
+    ],
+    [
+     "59",
+     "h",
+     "g",
+     "Jean-Philippe Mateta",
+     ""
+    ],
+    [
+     "61",
+     "a",
+     "y",
+     "Bryan Mbeumo"
+    ],
+    [
+     "81",
+     "a",
+     "g",
+     "Bryan Mbeumo",
+     ""
+    ],
+    [
+     "90+6",
+     "h",
+     "y",
+     "Daichi Kamada"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560684": {
+   "h": "Hull City",
+   "a": "Tottenham",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(343 55% 38%)",
+    "hsl(25 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-14",
+   "st": null,
+   "ev": [
+    [
+     "10",
+     "h",
+     "g",
+     "Antonín Kinsky",
+     "o.g."
+    ],
+    [
+     "12",
+     "h",
+     "y",
+     "Matt Crooks"
+    ],
+    [
+     "21",
+     "h",
+     "g",
+     "Oliver McBurnie",
+     "pen."
+    ],
+    [
+     "21",
+     "h",
+     "y",
+     "Oliver McBurnie"
+    ],
+    [
+     "31",
+     "h",
+     "y",
+     "John Egan"
+    ],
+    [
+     "51",
+     "h",
+     "y",
+     "Ryan Giles"
+    ],
+    [
+     "54",
+     "a",
+     "y",
+     "Marcos Senesi"
+    ],
+    [
+     "90+1",
+     "a",
+     "y",
+     "Rodrigo Bentancur"
+    ],
+    [
+     "90+7",
+     "a",
+     "y",
+     "Pedro Porro"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560695": {
+   "h": "Brentford",
+   "a": "Newcastle",
+   "s": [
+    1,
+    4
+   ],
+   "c": [
+    "hsl(311 55% 38%)",
+    "hsl(161 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "4",
+     "h",
+     "g",
+     "Dango Ouattara",
+     ""
+    ],
+    [
+     "34",
+     "a",
+     "g",
+     "Harvey Barnes",
+     ""
+    ],
+    [
+     "42",
+     "a",
+     "y",
+     "Joelinton"
+    ],
+    [
+     "47",
+     "a",
+     "g",
+     "Joelinton",
+     ""
+    ],
+    [
+     "47",
+     "a",
+     "y",
+     "Jacob Ramsey"
+    ],
+    [
+     "51",
+     "a",
+     "g",
+     "Harvey Barnes",
+     ""
+    ],
+    [
+     "57",
+     "a",
+     "g",
+     "Matias Fernandez-Pardo",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "y",
+     "Nico González"
+    ],
+    [
+     "85",
+     "a",
+     "y",
+     "Yoane Wissa"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560692": {
+   "h": "Leeds United",
+   "a": "Fulham",
+   "s": [
+    3,
+    0
+   ],
+   "c": [
+    "hsl(39 55% 38%)",
+    "hsl(102 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "h",
+     "y",
+     "Nico Elvedi"
+    ],
+    [
+     "32",
+     "a",
+     "y",
+     "Antonee Robinson"
+    ],
+    [
+     "58",
+     "a",
+     "y",
+     ""
+    ],
+    [
+     "61",
+     "a",
+     "y",
+     "Shea Charles"
+    ],
+    [
+     "70",
+     "h",
+     "y",
+     "Ethan Ampadu"
+    ],
+    [
+     "78",
+     "h",
+     "g",
+     "Dominic Calvert-Lewin",
+     ""
+    ],
+    [
+     "86",
+     "h",
+     "g",
+     "Daniel James",
+     ""
+    ],
+    [
+     "90",
+     "h",
+     "y",
+     "Sean Longstaff"
+    ],
+    [
+     "90+2",
+     "h",
+     "g",
+     "Dominic Calvert-Lewin",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560696": {
+   "h": "Man City",
+   "a": "Hull City",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(192 55% 38%)",
+    "hsl(343 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "35",
+     "a",
+     "y",
+     "Sorba Thomas"
+    ],
+    [
+     "41",
+     "a",
+     "y",
+     "Brooke Norton-Cuffy"
+    ],
+    [
+     "42",
+     "h",
+     "g",
+     "Erling Haaland",
+     ""
+    ],
+    [
+     "55",
+     "a",
+     "y",
+     "Konstantinos Tzolakis"
+    ],
+    [
+     "65",
+     "h",
+     "y",
+     "Rúben Dias"
+    ],
+    [
+     "73",
+     "a",
+     "y",
+     "John Egan"
+    ],
+    [
+     "76",
+     "h",
+     "g",
+     "Erling Haaland",
+     ""
+    ],
+    [
+     "86",
+     "a",
+     "g",
+     "Ilyas Ansah",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560698": {
+   "h": "Bournemouth",
+   "a": "Coventry City",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(103 55% 38%)",
+    "hsl(196 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "27",
+     "a",
+     "y",
+     "Caleb Yirenkyi"
+    ],
+    [
+     "45+1",
+     "h",
+     "g",
+     "António Silva",
+     ""
+    ],
+    [
+     "89",
+     "a",
+     "g",
+     "Tatsuhiro Sakamoto",
+     ""
+    ],
+    [
+     "90+1",
+     "h",
+     "y",
+     "Lewis Cook"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560700": {
+   "h": "Liverpool",
+   "a": "Tottenham",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(243 55% 38%)",
+    "hsl(25 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "35",
+     "h",
+     "y",
+     "Milos Kerkez"
+    ],
+    [
+     "37",
+     "h",
+     "g",
+     "Cody Gakpo",
+     ""
+    ],
+    [
+     "48",
+     "h",
+     "y",
+     "Jérémy Jacquet"
+    ],
+    [
+     "55",
+     "a",
+     "g",
+     "James Maddison",
+     ""
+    ],
+    [
+     "59",
+     "a",
+     "y",
+     "Mohammed Kudus"
+    ],
+    [
+     "61",
+     "a",
+     "y",
+     "Mateus Fernandes"
+    ],
+    [
+     "70",
+     "a",
+     "y",
+     "Mathys Tel"
+    ],
+    [
+     "76",
+     "h",
+     "y",
+     "Alisson Becker"
+    ],
+    [
+     "77",
+     "h",
+     "y",
+     "Ronald Araujo"
+    ],
+    [
+     "83",
+     "h",
+     "g",
+     "Cody Gakpo",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560693": {
+   "h": "Brighton Hove",
+   "a": "Ipswich Town",
+   "s": [
+    4,
+    0
+   ],
+   "c": [
+    "hsl(70 55% 38%)",
+    "hsl(110 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "7",
+     "a",
+     "y",
+     "Jacob Greaves"
+    ],
+    [
+     "36",
+     "h",
+     "g",
+     "Diego Gómez",
+     ""
+    ],
+    [
+     "49",
+     "h",
+     "y",
+     "Jack Hinshelwood"
+    ],
+    [
+     "59",
+     "h",
+     "g",
+     "Diego Gómez",
+     ""
+    ],
+    [
+     "68",
+     "h",
+     "g",
+     "Pascal Gross",
+     ""
+    ],
+    [
+     "82",
+     "h",
+     "g",
+     "Yankuba Minteh",
+     ""
+    ],
+    [
+     "86",
+     "a",
+     "y",
+     "Christian Walton"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560694": {
+   "h": "Nottingham",
+   "a": "Everton",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(186 55% 38%)",
+    "hsl(206 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "35",
+     "a",
+     "y",
+     "James Garner"
+    ],
+    [
+     "36",
+     "a",
+     "y",
+     "Jordan Pickford"
+    ],
+    [
+     "42",
+     "h",
+     "g",
+     "Dan Ndoye",
+     ""
+    ],
+    [
+     "60",
+     "h",
+     "g",
+     "Liam Delap",
+     ""
+    ],
+    [
+     "63",
+     "a",
+     "y",
+     "Harrison Armstrong"
+    ],
+    [
+     "68",
+     "h",
+     "y",
+     "Ousmane Diomande"
+    ],
+    [
+     "75",
+     "a",
+     "g",
+     "Harrison Armstrong",
+     ""
+    ],
+    [
+     "90+2",
+     "h",
+     "y",
+     "Callum Hudson-Odoi"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560697": {
+   "h": "Sunderland",
+   "a": "Crystal Palace",
+   "s": [
+    2,
+    2
+   ],
+   "c": [
+    "hsl(207 55% 38%)",
+    "hsl(9 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "18",
+     "a",
+     "g",
+     "Darío Osorio",
+     ""
+    ],
+    [
+     "39",
+     "a",
+     "y",
+     "Darío Osorio"
+    ],
+    [
+     "41",
+     "a",
+     "y",
+     ""
+    ],
+    [
+     "45+1",
+     "h",
+     "y",
+     "Jules Ahoka"
+    ],
+    [
+     "45+3",
+     "a",
+     "g",
+     "Darío Osorio",
+     ""
+    ],
+    [
+     "54",
+     "h",
+     "g",
+     "Nordi Mukiele",
+     ""
+    ],
+    [
+     "61",
+     "h",
+     "y",
+     "Nilson Angulo"
+    ],
+    [
+     "69",
+     "a",
+     "y",
+     "Daichi Kamada"
+    ],
+    [
+     "90+5",
+     "h",
+     "g",
+     "Kevin Danso",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560699": {
+   "h": "Arsenal",
+   "a": "Man United",
+   "s": [
+    3,
+    2
+   ],
+   "c": [
+    "hsl(207 55% 38%)",
+    "hsl(40 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "7",
+     "h",
+     "g",
+     "Christos Tzolis",
+     ""
+    ],
+    [
+     "32",
+     "h",
+     "g",
+     "Piero Hincapié",
+     ""
+    ],
+    [
+     "35",
+     "a",
+     "y",
+     "Mason Mount"
+    ],
+    [
+     "45+1",
+     "h",
+     "y",
+     "Christos Tzolis"
+    ],
+    [
+     "45+2",
+     "h",
+     "y",
+     "Gabriel Magalhães"
+    ],
+    [
+     "45+4",
+     "a",
+     "g",
+     "Bruno Fernandes",
+     "pen."
+    ],
+    [
+     "49",
+     "h",
+     "g",
+     "Kai Havertz",
+     ""
+    ],
+    [
+     "52",
+     "a",
+     "g",
+     "Bruno Fernandes",
+     ""
+    ],
+    [
+     "64",
+     "a",
+     "y",
+     "Andrey Santos"
+    ],
+    [
+     "74",
+     "a",
+     "y",
+     "Marcus Rashford"
+    ],
+    [
+     "83",
+     "a",
+     "y",
+     "Noussair Mazraoui"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564787": {
+   "h": "Atleti",
+   "a": "Valencia",
+   "s": [
+    2,
+    2
+   ],
+   "c": [
+    "hsl(168 55% 38%)",
+    "hsl(0 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "18",
+     "h",
+     "g",
+     "Copete",
+     "o.g."
+    ],
+    [
+     "29",
+     "a",
+     "g",
+     "Umar Sadiq",
+     ""
+    ],
+    [
+     "33",
+     "a",
+     "y",
+     "Guido Rodríguez"
+    ],
+    [
+     "34",
+     "h",
+     "g",
+     "Alejandro Grimaldo",
+     ""
+    ],
+    [
+     "42",
+     "h",
+     "y",
+     "Pablo Barrios"
+    ],
+    [
+     "44",
+     "a",
+     "g",
+     "Arnaut Danjuma",
+     ""
+    ],
+    [
+     "45+1",
+     "h",
+     "y",
+     "Giuliano Simeone"
+    ],
+    [
+     "90+1",
+     "h",
+     "y",
+     "Jonathan David"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564781": {
+   "h": "Deportivo",
+   "a": "Athletic",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(273 55% 38%)",
+    "hsl(191 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "19",
+     "h",
+     "g",
+     "Bil Nsongo",
+     ""
+    ],
+    [
+     "56",
+     "a",
+     "y",
+     "Aitor Paredes"
+    ],
+    [
+     "79",
+     "h",
+     "y",
+     ""
+    ],
+    [
+     "82",
+     "h",
+     "y",
+     "José María Giménez"
+    ],
+    [
+     "85",
+     "a",
+     "g",
+     "Diego Villares",
+     "o.g."
+    ],
+    [
+     "87",
+     "h",
+     "y",
+     "Luismi Cruz"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564786": {
+   "h": "Real Sociedad",
+   "a": "Getafe",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(143 55% 38%)",
+    "hsl(25 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "17",
+     "h",
+     "y",
+     "Aihen Muñoz"
+    ],
+    [
+     "32",
+     "h",
+     "y",
+     "Mamadou Sarr"
+    ],
+    [
+     "32",
+     "h",
+     "y",
+     "Carlos Soler"
+    ],
+    [
+     "36",
+     "h",
+     "g",
+     "Carlos Soler",
+     ""
+    ],
+    [
+     "45+4",
+     "a",
+     "y",
+     "Martín Satriano"
+    ],
+    [
+     "53",
+     "h",
+     "y",
+     "Jon Gorrotxategi"
+    ],
+    [
+     "58",
+     "h",
+     "y",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "y",
+     "Zaid Romero"
+    ],
+    [
+     "63",
+     "h",
+     "g",
+     "Mikel Oyarzabal",
+     "pen."
+    ],
+    [
+     "90+2",
+     "h",
+     "y",
+     "Luka Sucic"
+    ],
+    [
+     "90+2",
+     "a",
+     "y",
+     "Nemanja Gudelj"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564780": {
+   "h": "Real Madrid",
+   "a": "Osasuna",
+   "s": [
+    5,
+    0
+   ],
+   "c": [
+    "hsl(240 55% 38%)",
+    "hsl(107 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "20",
+     "a",
+     "y",
+     "Raúl Moro"
+    ],
+    [
+     "23",
+     "h",
+     "g",
+     "Kylian Mbappé",
+     "pen."
+    ],
+    [
+     "27",
+     "a",
+     "y",
+     "Valentin Rosier"
+    ],
+    [
+     "51",
+     "h",
+     "g",
+     "Bernardo Silva",
+     ""
+    ],
+    [
+     "65",
+     "a",
+     "y",
+     ""
+    ],
+    [
+     "69",
+     "h",
+     "g",
+     "Arda Güler",
+     ""
+    ],
+    [
+     "73",
+     "h",
+     "y",
+     "Álvaro Carreras"
+    ],
+    [
+     "77",
+     "h",
+     "g",
+     "Vinícius Júnior",
+     ""
+    ],
+    [
+     "87",
+     "h",
+     "g",
+     "Carlos Espí",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564778": {
+   "h": "Espanyol",
+   "a": "Celta",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(70 55% 38%)",
+    "hsl(16 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-14",
+   "st": null,
+   "ev": [
+    [
+     "16",
+     "h",
+     "g",
+     "Javi Hernandez",
+     ""
+    ],
+    [
+     "25",
+     "a",
+     "y",
+     "Javi Rodríguez"
+    ],
+    [
+     "48",
+     "h",
+     "y",
+     "Javi Hernandez"
+    ],
+    [
+     "84",
+     "a",
+     "g",
+     "Ilaix Moriba",
+     ""
+    ],
+    [
+     "90+2",
+     "a",
+     "y",
+     "Ferran Jutglà"
+    ],
+    [
+     "90+3",
+     "a",
+     "y",
+     "Aleix Febas"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564797": {
+   "h": "Sevilla FC",
+   "a": "Santander",
+   "s": [
+    4,
+    0
+   ],
+   "c": [
+    "hsl(56 55% 38%)",
+    "hsl(185 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "14",
+     "h",
+     "g",
+     "Robbie Ure",
+     ""
+    ],
+    [
+     "34",
+     "h",
+     "g",
+     "Rubén Vargas",
+     ""
+    ],
+    [
+     "40",
+     "a",
+     "y",
+     "Facundo González"
+    ],
+    [
+     "47",
+     "a",
+     "y",
+     "Pedro Felipe"
+    ],
+    [
+     "61",
+     "a",
+     "y",
+     "Iñigo Vicente"
+    ],
+    [
+     "72",
+     "h",
+     "y",
+     "Lucien Agoumé"
+    ],
+    [
+     "80",
+     "h",
+     "y",
+     "Isaac Romero"
+    ],
+    [
+     "83",
+     "h",
+     "g",
+     "Giorgi Kochorashvili",
+     ""
+    ],
+    [
+     "90",
+     "h",
+     "g",
+     "Marc Scuri",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564791": {
+   "h": "Valencia",
+   "a": "Espanyol",
+   "s": [
+    0,
+    2
+   ],
+   "c": [
+    "hsl(0 55% 38%)",
+    "hsl(70 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "a",
+     "g",
+     "Roberto Fernández",
+     ""
+    ],
+    [
+     "32",
+     "h",
+     "y",
+     "César Tárrega"
+    ],
+    [
+     "37",
+     "h",
+     "y",
+     "Umar Sadiq"
+    ],
+    [
+     "45",
+     "h",
+     "y",
+     "Luis Rioja"
+    ],
+    [
+     "45+1",
+     "a",
+     "g",
+     "Copete",
+     "o.g."
+    ],
+    [
+     "47",
+     "a",
+     "y",
+     "Vanja Drkusic"
+    ],
+    [
+     "51",
+     "h",
+     "y",
+     "Javi Guerra"
+    ],
+    [
+     "66",
+     "h",
+     "y",
+     "Arnau Martínez"
+    ],
+    [
+     "90+1",
+     "a",
+     "y",
+     "Marcos Fernández"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564792": {
+   "h": "Osasuna",
+   "a": "Villarreal",
+   "s": [
+    1,
+    3
+   ],
+   "c": [
+    "hsl(107 55% 38%)",
+    "hsl(25 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "5",
+     "h",
+     "g",
+     "Aimar Oroz",
+     ""
+    ],
+    [
+     "8",
+     "a",
+     "g",
+     "Carlos Romero",
+     ""
+    ],
+    [
+     "18",
+     "h",
+     "y",
+     "Ante Budimir"
+    ],
+    [
+     "20",
+     "a",
+     "y",
+     "Santi Comesaña"
+    ],
+    [
+     "30",
+     "a",
+     "y",
+     "Logan Costa"
+    ],
+    [
+     "31",
+     "a",
+     "g",
+     "Georges Mikautadze",
+     ""
+    ],
+    [
+     "35",
+     "a",
+     "g",
+     "Georges Mikautadze",
+     ""
+    ],
+    [
+     "45",
+     "h",
+     "y",
+     "Aimar Oroz"
+    ],
+    [
+     "45+5",
+     "h",
+     "y",
+     ""
+    ],
+    [
+     "45+8",
+     "a",
+     "y",
+     "Nicolas Pépé"
+    ],
+    [
+     "45+8",
+     "h",
+     "y",
+     "Jon Moncayola"
+    ],
+    [
+     "69",
+     "a",
+     "y",
+     "Alex Freeman"
+    ],
+    [
+     "69",
+     "h",
+     "y",
+     "Diego Rico"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564795": {
+   "h": "Rayo Vallecano",
+   "a": "Málaga",
+   "s": [
+    3,
+    2
+   ],
+   "c": [
+    "hsl(317 55% 38%)",
+    "hsl(114 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "3",
+     "a",
+     "g",
+     "Adrián Niño",
+     ""
+    ],
+    [
+     "23",
+     "h",
+     "g",
+     "Alfonso Herrero",
+     "o.g."
+    ],
+    [
+     "25",
+     "a",
+     "y",
+     "Óscar González"
+    ],
+    [
+     "29",
+     "h",
+     "y",
+     "Andrei Ratiu"
+    ],
+    [
+     "32",
+     "h",
+     "y",
+     "Mujaid Sadick"
+    ],
+    [
+     "38",
+     "a",
+     "y",
+     "Rafa Rodríguez"
+    ],
+    [
+     "50",
+     "h",
+     "g",
+     "Adrià Pedrosa",
+     ""
+    ],
+    [
+     "52",
+     "h",
+     "g",
+     "Jorge de Frutos",
+     ""
+    ],
+    [
+     "82",
+     "a",
+     "g",
+     "Adrián Niño",
+     ""
+    ],
+    [
+     "90+3",
+     "h",
+     "y",
+     "Pathé Ciss"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564794": {
+   "h": "Celta",
+   "a": "Atleti",
+   "s": [
+    0,
+    2
+   ],
+   "c": [
+    "hsl(16 55% 38%)",
+    "hsl(168 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "33",
+     "h",
+     "y",
+     "Hugo Burcio"
+    ],
+    [
+     "42",
+     "h",
+     "y",
+     "Ilaix Moriba"
+    ],
+    [
+     "45+2",
+     "a",
+     "g",
+     "Marcos Llorente",
+     ""
+    ],
+    [
+     "71",
+     "a",
+     "y",
+     "Cristian Romero"
+    ],
+    [
+     "73",
+     "a",
+     "y",
+     "Dávid Hancko"
+    ],
+    [
+     "84",
+     "a",
+     "g",
+     "Dávid Hancko",
+     ""
+    ],
+    [
+     "90+1",
+     "a",
+     "y",
+     "Johnny Cardoso"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564789": {
+   "h": "Getafe",
+   "a": "Levante",
+   "s": [
+    1,
+    0
+   ],
+   "c": [
+    "hsl(25 55% 38%)",
+    "hsl(276 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "2",
+     "h",
+     "y",
+     "Johan Mojica"
+    ],
+    [
+     "26",
+     "h",
+     "y",
+     "Dani Carvajal"
+    ],
+    [
+     "43",
+     "a",
+     "y",
+     "Nacho Pérez"
+    ],
+    [
+     "58",
+     "h",
+     "y",
+     "Andrés García"
+    ],
+    [
+     "59",
+     "a",
+     "y",
+     "Iván Romero"
+    ],
+    [
+     "90+1",
+     "h",
+     "g",
+     "Enes Ünal",
+     "pen."
+    ],
+    [
+     "90+6",
+     "a",
+     "y",
+     "Yanis Kasonga Musuayi"
+    ],
+    [
+     "90+7",
+     "h",
+     "y",
+     "Ramón Terrats"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564790": {
+   "h": "Alavés",
+   "a": "Elche",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(353 55% 38%)",
+    "hsl(338 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "44",
+     "h",
+     "y",
+     "Ángel Pérez"
+    ],
+    [
+     "59",
+     "h",
+     "g",
+     "Toni Martínez",
+     ""
+    ],
+    [
+     "66",
+     "h",
+     "y",
+     "Nahuel Tenaglia"
+    ],
+    [
+     "66",
+     "h",
+     "y",
+     "Toni Martínez"
+    ],
+    [
+     "69",
+     "h",
+     "y",
+     "Abde Rebbach"
+    ],
+    [
+     "71",
+     "h",
+     "g",
+     "Lucas Boyé",
+     ""
+    ],
+    [
+     "90+2",
+     "a",
+     "y",
+     "Ezequiel Ponce"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564796": {
+   "h": "Deportivo",
+   "a": "Real Madrid",
+   "s": [
+    0,
+    3
+   ],
+   "c": [
+    "hsl(273 55% 38%)",
+    "hsl(240 55% 38%)"
+   ],
+   "d": "LaLiga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "13",
+     "a",
+     "y",
+     "Eduardo Camavinga"
+    ],
+    [
+     "20",
+     "a",
+     "g",
+     "Kylian Mbappé",
+     "pen."
+    ],
+    [
+     "65",
+     "a",
+     "g",
+     "Kylian Mbappé",
+     ""
+    ],
+    [
+     "78",
+     "a",
+     "g",
+     "Jude Bellingham",
+     ""
+    ],
+    [
+     "84",
+     "h",
+     "y",
+     "Miguel Loureiro"
+    ],
+    [
+     "87",
+     "a",
+     "y",
+     "Kylian Mbappé"
+    ],
+    [
+     "87",
+     "h",
+     "y",
+     "Marc Casadó"
+    ],
+    [
+     "89",
+     "h",
+     "y",
+     "Adrià Altimira"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565889": {
+   "h": "Mainz",
+   "a": "Freiburg",
+   "s": [
+    1,
+    4
+   ],
+   "c": [
+    "hsl(338 55% 38%)",
+    "hsl(319 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "1",
+     "h",
+     "g",
+     "Ransford-Yeboah Königsdörffer",
+     ""
+    ],
+    [
+     "8",
+     "a",
+     "g",
+     "Igor Matanovic",
+     ""
+    ],
+    [
+     "35",
+     "a",
+     "g",
+     "Igor Matanovic",
+     ""
+    ],
+    [
+     "37",
+     "a",
+     "y",
+     "Philipp Lienhart"
+    ],
+    [
+     "39",
+     "h",
+     "y",
+     "Nadiem Amiri"
+    ],
+    [
+     "42",
+     "h",
+     "y",
+     "Silvan Widmer"
+    ],
+    [
+     "48",
+     "h",
+     "y",
+     "Fabio Gruber"
+    ],
+    [
+     "77",
+     "h",
+     "y",
+     "Anthony Caci"
+    ],
+    [
+     "79",
+     "a",
+     "g",
+     "Niklas Beste",
+     ""
+    ],
+    [
+     "86",
+     "a",
+     "g",
+     "Yuito Suzuki",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565891": {
+   "h": "Hoffenheim",
+   "a": "Bayern",
+   "s": [
+    3,
+    1
+   ],
+   "c": [
+    "hsl(184 55% 38%)",
+    "hsl(46 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "19",
+     "h",
+     "g",
+     "Adam Hlozek",
+     "pen."
+    ],
+    [
+     "29",
+     "a",
+     "g",
+     "Nathaniel Brown",
+     ""
+    ],
+    [
+     "55",
+     "h",
+     "y",
+     "Leon Avdullahu"
+    ],
+    [
+     "65",
+     "h",
+     "g",
+     "Adam Hlozek",
+     ""
+    ],
+    [
+     "81",
+     "h",
+     "y",
+     "Tim Lemperle"
+    ],
+    [
+     "85",
+     "h",
+     "g",
+     "Fisnik Asllani",
+     ""
+    ],
+    [
+     "90+3",
+     "h",
+     "y",
+     "Wouter Burger"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565885": {
+   "h": "Bremen",
+   "a": "Leverkusen",
+   "s": [
+    0,
+    3
+   ],
+   "c": [
+    "hsl(8 55% 38%)",
+    "hsl(167 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "24",
+     "a",
+     "y",
+     "Aleix García"
+    ],
+    [
+     "26",
+     "a",
+     "g",
+     "Christian Kofane",
+     ""
+    ],
+    [
+     "44",
+     "h",
+     "y",
+     "Marco Friedl"
+    ],
+    [
+     "51",
+     "a",
+     "g",
+     "Afonso Moreira",
+     ""
+    ],
+    [
+     "78",
+     "h",
+     "y",
+     "Senne Lynen"
+    ],
+    [
+     "78",
+     "a",
+     "y",
+     "Jarell Quansah"
+    ],
+    [
+     "88",
+     "a",
+     "g",
+     "Malik Tillman",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565894": {
+   "h": "Bayern",
+   "a": "Bremen",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(46 55% 38%)",
+    "hsl(8 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-18",
+   "st": null,
+   "ev": [
+    [
+     "13",
+     "h",
+     "g",
+     "Luis Díaz",
+     ""
+    ],
+    [
+     "66",
+     "h",
+     "g",
+     "Dayot Upamecano",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565896": {
+   "h": "Leverkusen",
+   "a": "Frankfurt",
+   "s": [
+    4,
+    1
+   ],
+   "c": [
+    "hsl(167 55% 38%)",
+    "hsl(204 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "11",
+     "h",
+     "g",
+     "Afonso Moreira",
+     ""
+    ],
+    [
+     "45+2",
+     "h",
+     "y",
+     "Ezequiel Fernández"
+    ],
+    [
+     "56",
+     "a",
+     "y",
+     "Ritsu Doan"
+    ],
+    [
+     "81",
+     "a",
+     "y",
+     "Raphael Onyedika"
+    ],
+    [
+     "83",
+     "h",
+     "g",
+     "Patrik Schick",
+     "pen."
+    ],
+    [
+     "88",
+     "h",
+     "g",
+     "Afonso Moreira",
+     ""
+    ],
+    [
+     "90",
+     "a",
+     "g",
+     "Malik Pimpong",
+     ""
+    ],
+    [
+     "90+2",
+     "h",
+     "g",
+     "Nathan Tella",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565901": {
+   "h": "Augsburg",
+   "a": "SC Paderborn",
+   "s": [
+    3,
+    2
+   ],
+   "c": [
+    "hsl(239 55% 38%)",
+    "hsl(184 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "20",
+     "a",
+     "g",
+     "Steffen Tigges",
+     ""
+    ],
+    [
+     "51",
+     "a",
+     "y",
+     "Stefano Marino"
+    ],
+    [
+     "52",
+     "h",
+     "y",
+     "Han-Noah Massengo"
+    ],
+    [
+     "62",
+     "h",
+     "g",
+     "Michael Gregoritsch",
+     ""
+    ],
+    [
+     "71",
+     "h",
+     "g",
+     "Jano Ter Horst",
+     "o.g."
+    ],
+    [
+     "75",
+     "h",
+     "g",
+     "Alexis Claude-Maurice",
+     ""
+    ],
+    [
+     "82",
+     "a",
+     "g",
+     "Marvin Pieringer",
+     ""
+    ],
+    [
+     "85",
+     "h",
+     "y",
+     "Hennes Behrens"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565898": {
+   "h": "RB Leipzig",
+   "a": "Dortmund",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(71 55% 38%)",
+    "hsl(282 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-19",
+   "st": null,
+   "ev": [
+    [
+     "10",
+     "h",
+     "g",
+     "Christopher Nkunku",
+     ""
+    ],
+    [
+     "43",
+     "h",
+     "y",
+     "Ezechiel Banzuzi"
+    ],
+    [
+     "65",
+     "a",
+     "y",
+     "Julian Ryerson"
+    ],
+    [
+     "67",
+     "h",
+     "y",
+     "David Raum"
+    ],
+    [
+     "81",
+     "h",
+     "g",
+     "Christopher Nkunku",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565897": {
+   "h": "Freiburg",
+   "a": "Stuttgart",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(319 55% 38%)",
+    "hsl(145 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "16",
+     "h",
+     "g",
+     "Yuito Suzuki",
+     ""
+    ],
+    [
+     "36",
+     "a",
+     "y",
+     "Angelo Stiller"
+    ],
+    [
+     "48",
+     "a",
+     "g",
+     "Maximilian Mittelstädt",
+     ""
+    ],
+    [
+     "90+4",
+     "h",
+     "g",
+     "Keisuke Goto",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-565900": {
+   "h": "Union Berlin",
+   "a": "Hoffenheim",
+   "s": [
+    1,
+    5
+   ],
+   "c": [
+    "hsl(234 55% 38%)",
+    "hsl(184 55% 38%)"
+   ],
+   "d": "Bundesliga · 2026-12-20",
+   "st": null,
+   "ev": [
+    [
+     "6",
+     "a",
+     "g",
+     "Adam Daghim",
+     ""
+    ],
+    [
+     "14",
+     "a",
+     "g",
+     "Adam Hlozek",
+     ""
+    ],
+    [
+     "43",
+     "a",
+     "g",
+     "Adam Daghim",
+     ""
+    ],
+    [
+     "47",
+     "a",
+     "y",
+     "Bambasé Conté"
+    ],
+    [
+     "52",
+     "h",
+     "y",
+     "Zeno Van Den Bosch"
+    ],
+    [
+     "63",
+     "h",
+     "y",
+     "András Schäfer"
+    ],
+    [
+     "64",
+     "a",
+     "g",
+     "Vladimír Coufal",
+     ""
+    ],
+    [
+     "69",
+     "h",
+     "y",
+     "Christopher Trimmel"
+    ],
+    [
+     "74",
+     "a",
+     "y",
+     "Koki Machida"
+    ],
+    [
+     "79",
+     "h",
+     "g",
+     "Leopold Querfeld",
+     ""
+    ],
+    [
+     "90",
+     "a",
+     "g",
+     "Valentin Lässig",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-559601": {
+   "h": "Lorient",
+   "a": "Lille",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(50 55% 38%)",
+    "hsl(145 55% 38%)"
+   ],
+   "d": "Ligue 1 · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "73",
+     "a",
+     "y",
+     "Alexsandro"
+    ],
+    [
+     "84",
+     "h",
+     "g",
+     "Noah Mbamba",
+     ""
+    ],
+    [
+     "87",
+     "a",
+     "y",
+     "Isaac Cossier"
+    ],
+    [
+     "90",
+     "h",
+     "g",
+     "Gabin Bernardeau",
+     "pen."
+    ],
+    [
+     "90+2",
+     "h",
+     "y",
+     "Gabin Bernardeau"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-559600": {
+   "h": "Stade Rennais",
+   "a": "Monaco",
+   "s": [
+    4,
+    2
+   ],
+   "c": [
+    "hsl(146 55% 38%)",
+    "hsl(72 55% 38%)"
+   ],
+   "d": "Ligue 1 · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "25",
+     "h",
+     "g",
+     "Eliezer Mayenda",
+     ""
+    ],
+    [
+     "29",
+     "a",
+     "g",
+     "Folarin Balogun",
+     ""
+    ],
+    [
+     "45+3",
+     "h",
+     "g",
+     "Esteban Lepaul",
+     ""
+    ],
+    [
+     "58",
+     "h",
+     "y",
+     "Eliezer Mayenda"
+    ],
+    [
+     "66",
+     "h",
+     "y",
+     "Adrien Thomasson"
+    ],
+    [
+     "67",
+     "a",
+     "g",
+     "Folarin Balogun",
+     ""
+    ],
+    [
+     "73",
+     "h",
+     "g",
+     "Arnaud Nordin",
+     ""
+    ],
+    [
+     "78",
+     "h",
+     "g",
+     "Boulaye Dia",
+     ""
+    ],
+    [
+     "80",
+     "a",
+     "y",
+     "Sadibou Sané"
+    ],
+    [
+     "90+1",
+     "a",
+     "y",
+     "Edan Diop"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-559594": {
+   "h": "Olympique Lyon",
+   "a": "Marseille",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "hsl(12 55% 38%)",
+    "hsl(213 55% 38%)"
+   ],
+   "d": "Ligue 1 · 2026-12-13",
+   "st": null,
+   "ev": [
+    [
+     "18",
+     "a",
+     "g",
+     "Amine Gouiri",
+     ""
+    ],
+    [
+     "27",
+     "h",
+     "g",
+     "Zachary Athekame",
+     ""
+    ],
+    [
+     "33",
+     "h",
+     "y",
+     "Nicolás Tagliafico"
+    ],
+    [
+     "35",
+     "a",
+     "g",
+     "Amine Gouiri",
+     "pen."
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
