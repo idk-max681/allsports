@@ -3651,5 +3651,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-laliga-2026-12-21",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-21",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-22T19:21:07.062Z",
+  "sig": 6,
+  "tr": {
+   "en": {
+    "t": "LaLiga roundup with recent match results and standings",
+    "p": "Six matches concluded in LaLiga while Barça lead the standings with 51 points.",
+    "b": [
+     "In LaLiga, six matches finished on 2026-12-20 and 2026-12-21. On 2026-12-21, Athletic beat Real Betis 2-1. On 2026-12-20, Real Madrid defeated Deportivo 3-0, and Atleti beat Celta 2-0. Furthermore, Alavés won 2-0 against Elche, Getafe defeated Levante 1-0, and Rayo Vallecano won 3-2 against Málaga in the final fixture.",
+     "Following these results, the standings show Barça in first position with 51 points. Real Madrid hold second place with 43 points, followed by Atleti in third place with 38 points. Real Betis occupy fourth position with 31 points. Sevilla FC complete the top five teams in the table, standing in fifth place with 29 points.",
+     "Regarding what comes next in LaLiga, the provided roundup data from 2026-12-21 does not list any upcoming fixtures or future matches. The official report contains information for six completed games and the top standings only. Therefore, details about the next scheduled rounds, opponents, or subsequent match dates remain unannounced in the available facts."
+    ]
+   },
+   "it": {
+    "t": "Riepilogo di LaLiga con i risultati recenti e la classifica",
+    "p": "Sei partite si sono concluse in LaLiga mentre Barça guida la classifica con 51 punti.",
+    "b": [
+     "In LaLiga si sono disputate sei partite tra il 2026-12-20 e il 2026-12-21. Il 2026-12-21 Athletic ha superato Real Betis per 2-1. Il 2026-12-20 Real Madrid ha vinto 3-0 contro Deportivo e Atleti ha sconfitto Celta per 2-0. Inoltre Alavés ha battuto Elche 2-0, Getafe ha superato Levante 1-0 e Rayo Vallecano ha vinto 3-2 contro Málaga.",
+     "Dopo questi risultati, la classifica vede Barça al primo posto con 51 punti. Real Madrid si trova in seconda posizione con 43 punti, seguito da Atleti al terzo posto con 38 punti. Real Betis occupa la quarta posizione con 31 punti. Infine, Sevilla FC chiude le prime cinque squadre della graduatoria al quinto posto con 29 punti.",
+     "Riguardo a quanto avverrà in seguito in LaLiga, i dati del riepilogo del 2026-12-21 non indicano prossimi incontri o partite future. Le informazioni fornite includono unicamente sei sfide concluse e le prime posizioni della classifica. Dettagli relativi ai turni successivi, alle date delle gare o agli avversari non sono quindi presenti nelle informazioni disponibili."
+    ]
+   }
+  }
  }
 ]
