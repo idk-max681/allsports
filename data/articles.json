@@ -3616,5 +3616,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-564788",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-21",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-22T13:33:26.898Z",
+  "tr": {
+   "en": {
+    "t": "Athletic Defeat Real Betis in LaLiga",
+    "p": "Athletic secured a two to one home victory against Real Betis in LaLiga.",
+    "b": [
+     "A LaLiga match took place on 2026-12-21 between Athletic and Real Betis. The away team held the lead at the break after scoring one goal. Athletic had zero goals at half time, leaving Real Betis ahead by one goal to zero when the opening period ended.",
+     "Athletic scored two goals to change the outcome of the contest. Real Betis did not add any further goals before the end of the match. The final score finished two to one in favor of the home side, giving Athletic the win over Real Betis."
+    ]
+   },
+   "it": {
+    "t": "Athletic vince contro Real Betis in LaLiga",
+    "p": "Athletic ha ottenuto una vittoria casalinga per due a uno contro Real Betis in LaLiga.",
+    "b": [
+     "La partita di LaLiga tra Athletic e Real Betis si è svolta il 2026-12-21. Alla fine della prima metà di gara, la squadra ospite era in vantaggio con una rete segnata. Athletic aveva zero reti all'intervallo, quindi Real Betis conduceva per una rete a zero.",
+     "Athletic ha segnato due reti per ribaltare il punteggio della sfida. Real Betis non ha realizzato altri gol nel resto dell'incontro. La gara si è conclusa con il risultato finale di due a uno a favore della squadra di casa, confermando il successo di Athletic."
+    ]
+   }
+  }
  }
 ]
