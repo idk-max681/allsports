@@ -3689,5 +3689,40 @@
     ]
    }
   }
+ },
+ {
+  "id": "pv-premier-2026-12-26",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-23",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-23T01:34:41.507Z",
+  "tr": {
+   "en": {
+    "t": "Premier League Fixtures Scheduled for 2026-12-26",
+    "p": "Seven Premier League matches are set to take place on 2026-12-26.",
+    "b": [
+     "On 2026-12-26, several Premier League matches will take place. Newcastle will face Man City, who have 31 points in second place. Fulham will host Brighton Hove, currently third with 30 points. In another fixture, Hull City will play against Liverpool on the same date.",
+     "More Premier League action on 2026-12-26 includes Aston Villa hosting Leeds United. Everton will also compete against Sunderland, while Tottenham meet Bournemouth. Additionally, Ipswich Town will face Brentford on 2026-12-26. Arsenal currently lead the standings with 37 points ahead of these upcoming matches."
+    ]
+   },
+   "it": {
+    "t": "Partite di Premier League in programma per il 2026-12-26",
+    "p": "Sette partite di Premier League si disputeranno nella data del 2026-12-26.",
+    "b": [
+     "Il 2026-12-26 si disputeranno diverse partite di Premier League. Newcastle affronterà Man City, squadra al secondo posto con 31 punti. Inoltre, Fulham giocherà contro Brighton Hove, che occupa la terza posizione con 30 punti. Nella stessa data del 2026-12-26, Hull City scenderà in campo contro Liverpool.",
+     "Gli altri incontri di Premier League previsti per il 2026-12-26 includono Aston Villa contro Leeds United ed Everton contro Sunderland. Tottenham affronterà Bournemouth, mentre Ipswich Town giocherà con Brentford. Arsenal occupa attualmente il primo posto della classifica con 37 punti prima di queste partite del 2026-12-26."
+    ]
+   }
+  }
  }
 ]

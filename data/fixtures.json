@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T23:51",
+ "asOf": "2026-12-23T01:28",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -84,25 +84,35 @@
      6,
      "Lazio",
      "fd-558482"
-    ],
-    [
-     "2026-12-14T19:45",
-     "Juventus",
-     1,
-     2,
-     "Monza",
-     "fd-558496"
-    ],
-    [
-     "2026-12-14T17:30",
-     "Atalanta",
-     3,
-     0,
-     "Genoa",
-     "fd-558497"
     ]
    ],
-   "fixtures": []
+   "fixtures": [
+    [
+     "2027-01-02T11:30",
+     "Cagliari",
+     "Genoa"
+    ],
+    [
+     "2027-01-02T14:00",
+     "Torino",
+     "Venezia FC"
+    ],
+    [
+     "2027-01-02T14:00",
+     "Fiorentina",
+     "Lazio"
+    ],
+    [
+     "2027-01-02T17:00",
+     "Roma",
+     "Frosinone"
+    ],
+    [
+     "2027-01-02T19:45",
+     "Monza",
+     "Milan"
+    ]
+   ]
   },
   "premier": {
    "results": [
@@ -185,14 +195,6 @@
      4,
      "Newcastle",
      "fd-560695"
-    ],
-    [
-     "2026-12-14T20:00",
-     "Hull City",
-     2,
-     0,
-     "Tottenham",
-     "fd-560684"
     ]
    ],
    "fixtures": [
@@ -300,6 +302,41 @@
      "2027-01-01T20:00",
      "Leeds United",
      "Everton"
+    ],
+    [
+     "2027-01-02T12:30",
+     "Brighton Hove",
+     "Man United"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Brentford",
+     "Crystal Palace"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Arsenal",
+     "Ipswich Town"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Sunderland",
+     "Hull City"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Liverpool",
+     "Coventry City"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Nottingham",
+     "Fulham"
+    ],
+    [
+     "2027-01-02T17:30",
+     "Bournemouth",
+     "Aston Villa"
     ]
    ]
   },
@@ -383,17 +420,30 @@
      0,
      "Santander",
      "fd-564797"
-    ],
-    [
-     "2026-12-14T20:00",
-     "Espanyol",
-     1,
-     1,
-     "Celta",
-     "fd-564778"
     ]
    ],
-   "fixtures": []
+   "fixtures": [
+    [
+     "2027-01-02T13:00",
+     "Rayo Vallecano",
+     "Atleti"
+    ],
+    [
+     "2027-01-02T15:15",
+     "Levante",
+     "Valencia"
+    ],
+    [
+     "2027-01-02T17:30",
+     "Real Sociedad",
+     "Osasuna"
+    ],
+    [
+     "2027-01-02T20:00",
+     "Espanyol",
+     "Barça"
+    ]
+   ]
   },
   "bundesliga": {
    "results": [
@@ -470,33 +520,34 @@
    "fixtures": []
   },
   "ligue1": {
-   "results": [
+   "results": [],
+   "fixtures": [
     [
-     "2026-12-13T19:45",
-     "Olympique Lyon",
-     1,
-     2,
-     "Marseille",
-     "fd-559594"
+     "2027-01-02T16:00",
+     "Brest",
+     "Marseille"
     ],
     [
-     "2026-12-13T16:15",
-     "Stade Rennais",
-     4,
-     2,
+     "2027-01-02T20:00",
+     "Troyes",
+     "Stade Rennais"
+    ],
+    [
+     "2027-01-02T20:00",
+     "Toulouse",
+     "Angers SCO"
+    ],
+    [
+     "2027-01-02T20:00",
      "Monaco",
-     "fd-559600"
+     "Nice"
     ],
     [
-     "2026-12-13T14:00",
+     "2027-01-02T20:00",
      "Lorient",
-     2,
-     0,
-     "Lille",
-     "fd-559601"
+     "Auxerre"
     ]
-   ],
-   "fixtures": []
+   ]
   },
   "ucl": {
    "results": [
