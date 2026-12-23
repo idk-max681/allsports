@@ -3724,5 +3724,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-basketball-2026-12-23",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2026-12-23",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2026-12-23T15:16:25.719Z",
+  "sig": 3,
+  "tr": {
+   "en": {
+    "t": "NBA Basketball Roundup With Three Game Results On 2026-12-23",
+    "p": "Dallas Mavericks, Detroit Pistons, and Washington Wizards earned victories in NBA basketball games on 2026-12-23.",
+    "b": [
+     "On 2026-12-23, three NBA basketball games took place. Dallas Mavericks defeated Golden State Warriors with a score of 128 to 118. Detroit Pistons won against Oklahoma City Thunder with a final score of 127 to 117. Washington Wizards also secured a home victory, finishing 109 to 102 against Toronto Raptors.",
+     "The provided facts do not contain the league table standings for this NBA competition. No rankings, points, or positions are recorded for Dallas Mavericks, Golden State Warriors, Detroit Pistons, Oklahoma City Thunder, Washington Wizards, or Toronto Raptors following the games on 2026-12-23. Consequently, the updated table cannot be presented from the available details.",
+     "Information regarding what comes next in the NBA basketball schedule is not included in the provided facts. The facts list no upcoming fixtures, opponents, or dates for Dallas Mavericks, Golden State Warriors, Detroit Pistons, Oklahoma City Thunder, Washington Wizards, or Toronto Raptors. Therefore, subsequent match details cannot be reported based on the supplied data."
+    ]
+   },
+   "it": {
+    "t": "Risultati di tre partite di basket NBA del 2026-12-23",
+    "p": "Dallas Mavericks, Detroit Pistons e Washington Wizards hanno ottenuto vittorie nelle partite di NBA del 2026-12-23.",
+    "b": [
+     "Il 2026-12-23 si sono disputate tre partite di basket della NBA. Dallas Mavericks ha superato Golden State Warriors con il punteggio di 128 a 118. Detroit Pistons ha vinto contro Oklahoma City Thunder per 127 a 117. Washington Wizards ha ottenuto un successo interno chiudendo sul 109 a 102 contro Toronto Raptors.",
+     "I dati forniti non contengono la classifica della competizione NBA. Nessuna posizione, punteggio o graduatoria viene indicata per Dallas Mavericks, Golden State Warriors, Detroit Pistons, Oklahoma City Thunder, Washington Wizards o Toronto Raptors dopo gli incontri del 2026-12-23. Di conseguenza, la tabella del campionato non può essere descritta attraverso le informazioni disponibili.",
+     "Le informazioni relative ai prossimi turni della NBA non sono presenti nei dati forniti. I fatti non indicano incontri futuri, avversari o date per Dallas Mavericks, Golden State Warriors, Detroit Pistons, Oklahoma City Thunder, Washington Wizards o Toronto Raptors. Pertanto, il programma successivo della competizione di basket non può essere riportato sulla base di quanto reso noto."
+    ]
+   }
+  }
  }
 ]
