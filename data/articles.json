@@ -3762,5 +3762,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-basketball-2026-12-24",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2026-12-24",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T10:14:34.874Z",
+  "sig": 15,
+  "tr": {
+   "en": {
+    "t": "NBA Results From December 24 2026 With Ten Games Completed",
+    "p": "Ten basketball matchups were played in the NBA on 2026-12-24.",
+    "b": [
+     "On 2026-12-24, several NBA basketball games took place. LA Clippers defeated Golden State Warriors with a score of 114 to 109. In another game, Denver Nuggets beat Los Angeles Lakers 132 to 110. Meanwhile, Dallas Mavericks earned a victory against Sacramento Kings, finishing the matchup with 117 points to 111.",
+     "Indiana Pacers secured a win against Phoenix Suns with a final score of 111 to 82. Memphis Grizzlies scored 141 points to defeat Toronto Raptors, who finished with 104 points. In addition, Minnesota Timberwolves defeated Milwaukee Bucks 104 to 96 in their contest on the same date.",
+     "Oklahoma City Thunder defeated New Orleans Pelicans 108 to 98. Boston Celtics won against Portland Trail Blazers with 107 points to 104. San Antonio Spurs beat Brooklyn Nets 94 to 90. Finally, Chicago Bulls scored 143 points to defeat Miami Heat, who scored 110 points in the matchup."
+    ]
+   },
+   "it": {
+    "t": "Risultati NBA del 24 dicembre 2026 con dieci partite disputate",
+    "p": "Il 2026-12-24 si sono giocate dieci partite di basketball della competizione NBA.",
+    "b": [
+     "Il 2026-12-24 si sono disputate varie partite di basketball della NBA. LA Clippers hanno sconfitto Golden State Warriors con il punteggio di 114 a 109. Denver Nuggets hanno superato Los Angeles Lakers per 132 a 110. Inoltre Dallas Mavericks hanno ottenuto la vittoria contro Sacramento Kings con il risultato finale di 117 a 111.",
+     "Indiana Pacers hanno vinto contro Phoenix Suns con il punteggio di 111 a 82. Memphis Grizzlies hanno segnato 141 punti superando Toronto Raptors, rimasti a quota 104 punti. Nella stessa data, Minnesota Timberwolves hanno battuto Milwaukee Bucks con il risultato di 104 a 96 in un altro incontro della competizione.",
+     "Oklahoma City Thunder hanno superato New Orleans Pelicans per 108 a 98. Boston Celtics hanno battuto Portland Trail Blazers con il punteggio di 107 a 104. San Antonio Spurs hanno sconfitto Brooklyn Nets per 94 a 90. Infine Chicago Bulls hanno battuto Miami Heat con il risultato di 143 a 110."
+    ]
+   }
+  }
  }
 ]
