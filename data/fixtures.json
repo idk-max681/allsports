@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T23:52",
+ "asOf": "2026-12-24T01:28",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -111,6 +111,31 @@
      "2027-01-02T19:45",
      "Monza",
      "Milan"
+    ],
+    [
+     "2027-01-03T11:30",
+     "Inter",
+     "Sassuolo"
+    ],
+    [
+     "2027-01-03T14:00",
+     "Udinese",
+     "Atalanta"
+    ],
+    [
+     "2027-01-03T14:00",
+     "Como 1907",
+     "Lecce"
+    ],
+    [
+     "2027-01-03T17:00",
+     "Parma",
+     "Napoli"
+    ],
+    [
+     "2027-01-03T19:45",
+     "Bologna",
+     "Juventus"
     ]
    ]
   },
@@ -337,6 +362,16 @@
      "2027-01-02T17:30",
      "Bournemouth",
      "Aston Villa"
+    ],
+    [
+     "2027-01-03T14:00",
+     "Chelsea",
+     "Newcastle"
+    ],
+    [
+     "2027-01-03T16:30",
+     "Man City",
+     "Tottenham"
     ]
    ]
   },
@@ -442,6 +477,31 @@
      "2027-01-02T20:00",
      "Espanyol",
      "Barça"
+    ],
+    [
+     "2027-01-03T13:00",
+     "Villarreal",
+     "Sevilla FC"
+    ],
+    [
+     "2027-01-03T15:15",
+     "Real Madrid",
+     "Getafe"
+    ],
+    [
+     "2027-01-03T17:30",
+     "Santander",
+     "Athletic"
+    ],
+    [
+     "2027-01-03T17:30",
+     "Málaga",
+     "Elche"
+    ],
+    [
+     "2027-01-03T20:00",
+     "Celta",
+     "Deportivo"
     ]
    ]
   },
@@ -546,6 +606,26 @@
      "2027-01-02T20:00",
      "Lorient",
      "Auxerre"
+    ],
+    [
+     "2027-01-03T14:00",
+     "Le Mans",
+     "Olympique Lyon"
+    ],
+    [
+     "2027-01-03T16:15",
+     "Paris FC",
+     "Le Havre"
+    ],
+    [
+     "2027-01-03T16:15",
+     "Lille",
+     "Strasbourg"
+    ],
+    [
+     "2027-01-03T19:45",
+     "RC Lens",
+     "PSG"
     ]
    ]
   },
