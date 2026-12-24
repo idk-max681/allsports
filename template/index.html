@@ -138,6 +138,8 @@ dialog::backdrop{background:rgba(2,6,16,.72)}
 .latest{margin:26px 0 6px}.latest .rh{margin:0 0 10px}
 .chips button{padding:8px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}.chips button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue)}
 .more{display:block;margin:16px auto 0;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;cursor:pointer}.more:hover{background:var(--panel2)}
+.hn{position:absolute!important;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(5,12,28,.55);color:#fff;font-size:26px;line-height:1;cursor:pointer;z-index:3}.hn:hover{background:var(--blue)}.hl{left:12px}.hr{right:12px}
+.hpause{top:auto!important;bottom:12px;right:14px;transform:none!important;width:34px;height:34px;font-size:12px}
 .note{margin:16px 4px 4px;color:var(--mute);font-size:13px}
 @media(max-width:1100px){.hero,.side,.cards{grid-column:1/-1}.side{grid-template-columns:1fr 1fr}.trend{grid-column:1/7;grid-row:auto}.ana{grid-column:7/13}.oth{grid-column:1/7}.ban{grid-column:7/13}.logo{font-size:30px}}
 @media(max-width:760px){.hero,.side,.cards,.trend,.ana,.oth,.ban{grid-column:1/-1;grid-row:auto}.cards{grid-template-columns:repeat(2,1fr)}.hero{min-height:340px}.page{padding:12px}.grid{gap:12px}}
@@ -157,7 +159,7 @@ dialog::backdrop{background:rgba(2,6,16,.72)}
 </header>
 <div class="xs" id="xs" role="status"></div>
 <main class="grid">
-<section class="panel hero" id="hero" aria-live="polite"></section>
+<section class="panel hero" id="hero" aria-live="off"></section>
 <div class="side">
 <section class="panel" id="live"><div class="ph"><span>Live scores</span><a href="#r-all" id="seeall">See all</a></div>
 <div class="tabs" id="stabs" role="tablist"></div><select class="lsel" id="lgsel" aria-label="Competition"></select><div id="srows"></div></section>
@@ -195,9 +197,9 @@ var ARTS=__D.ARTS;
 var SL=__D.SL;
 var si=0;
 function slide(){var s=SL[si];var h=$("hero");h.style.setProperty("--h1",s.bg);h.style.setProperty("--g",s.g);
-h.innerHTML=''+art(HA[si],'',false,SID[si]).replace('class="pic"','class="pic hp"')+'<span class="chip" style="--cc:'+s.c+'">'+s.k+"</span><h1>"+T(SID[si],'t',s.t)+"</h1><p>"+T(SID[si],'p',s.p)+'</p><a class="btn" href="#a-'+SID[si]+'">Read the full story</a><span class="src" style="margin-top:10px">'+s.s+'</span><div class="dots">'+SL.map(function(_,i){return '<button type="button" aria-label="Story '+(i+1)+'" aria-current="'+(i===si)+'" data-i="'+i+'"></button>'}).join("")+"</div>"}
-$("hero").onclick=function(e){var b=e.target.closest("[data-i]");if(b){si=+b.dataset.i;slide()}};
-$("hero").addEventListener("click",function(e){if(!e.target.closest("a,[data-i]"))location.hash="a-"+SID[si]});
+h.innerHTML=''+art(HA[si],'',false,SID[si]).replace('class="pic"','class="pic hp"')+'<span class="chip" style="--cc:'+s.c+'">'+s.k+"</span><h1>"+T(SID[si],'t',s.t)+"</h1><p>"+T(SID[si],'p',s.p)+'</p><a class="btn" href="#a-'+SID[si]+'">Read the full story</a><span class="src" style="margin-top:10px">'+s.s+'</span><div class="dots">'+SL.map(function(_,i){return '<button type="button" aria-label="Story '+(i+1)+'" aria-current="'+(i===si)+'" data-i="'+i+'"></button>'}).join("")+"</div>"+(SL.length>1?'<button class="hn hl" type="button" data-d="-1" aria-label="Previous story">‹</button><button class="hn hr" type="button" data-d="1" aria-label="Next story">›</button><button class="hn hpause" type="button" data-d="p" aria-label="'+(HPAUSE?'Play slideshow':'Pause slideshow')+'">'+(HPAUSE?'▶':'❚❚')+'</button>':'')}
+$("hero").onclick=function(e){var b=e.target.closest("[data-i]"),d=e.target.closest("[data-d]");if(b){si=+b.dataset.i;slide();hstart()}else if(d){if(d.dataset.d==='p'){HPAUSE=!HPAUSE;slide()}else hgo(+d.dataset.d);hstart()}};
+$("hero").addEventListener("click",function(e){if(!e.target.closest("a,[data-i],[data-d]"))location.hash="a-"+SID[si]});
 slide();
 var SC=__D.SC;
 var cs="Football";
@@ -224,12 +226,17 @@ function sbox(k){var h=HL[lg]||HL.en,r=LG[k].split('|').map(function(x,i){var q=
 function lgPage(k){var f=MODE==='f',a=f?mfx(k):mres(k),b=LG[k]?sbox(k):'';return '<div class="lgrid'+(b?'':' one')+'"><div class="lmain"><div class="mtabs"><button class="tabm" type="button" data-m="r" aria-selected="'+(!f)+'">Results</button><button class="tabm" type="button" data-m="f" aria-selected="'+f+'">Upcoming</button></div>'+mlist(a,f,false)+'<p class="meta2">'+snap()+'</p></div>'+b+'</div>'}
 function mpage(m,k){var f=m==='f';if(k!=='all'&&!FX.comps[k])k='all';return '<a class="back" href="#">← <span>Back to home</span></a>'+chips(f?'fixtures':'results')+'<h1 class="at">'+(f?'Fixtures':'Results')+'</h1><p class="al">'+(f?'Upcoming matches by competition.':'Latest results from the past days.')+'</p><div class="chips">'+['all'].concat(LK).map(function(c){return '<a href="#'+m+'-'+c+'"'+(c===k?' aria-current="page"':'')+'>'+(c==='all'?'All competitions':CLN[c])+'</a>'}).join('')+'</div>'+mlist(f?mfx(k):mres(k),f,k==='all')+'<p class="meta2">'+snap()+'</p>'}
 function curM(){var m=/^#([rf])-([a-z0-9]+)$/.exec(location.hash);return m||null}
+var HINT=7000,HT=null,HPAUSE=false,HOV=false;
+function hgo(d){si=(si+d+SL.length)%SL.length;slide()}
+function hstart(){clearInterval(HT);if(SL.length<2||HPAUSE||matchMedia('(prefers-reduced-motion:reduce)').matches)return;HT=setInterval(function(){if(!document.hidden&&!HOV&&!HPAUSE&&!document.querySelector('main').hidden)hgo(1)},HINT)}
+['mouseenter','focusin'].forEach(function(t){$('hero').addEventListener(t,function(){HOV=true})});['mouseleave','focusout'].forEach(function(t){$('hero').addEventListener(t,function(){HOV=false})});
 var LF='all',LN=12,SPORTS=[['all','All'],['football','Football'],['f1','F1'],['motogp','MotoGP'],['tennis','Tennis'],['basketball','Basketball'],['more','More']];
 function sportOf(id){var f=['f1','motogp','tennis','basketball','more'];for(var i=0;i<f.length;i++)if((SEC[f[i]]||[]).indexOf(id)>-1)return f[i];return 'football'}
 function updStamp(){return pd(FX.asOf).toLocaleString(loc(),{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC'}
 function renderLatest(){var ids=Object.keys(ARTS).sort(function(a,b){var x=ARTS[a].iso||'',y=ARTS[b].iso||'';return x<y?1:x>y?-1:0}),list=LF==='all'?ids:ids.filter(function(i){return sportOf(i)===LF});
 $('latest').innerHTML='<h2 class="rh">Latest news</h2><div class="chips">'+SPORTS.filter(function(q){return q[0]==='all'||ids.some(function(i){return sportOf(i)===q[0]})}).map(function(q){return '<button type="button" data-f="'+q[0]+'" aria-pressed="'+(q[0]===LF)+'">'+q[1]+'</button>'}).join('')+'</div><div class="sl">'+list.slice(0,LN).map(ch).join('')+'</div>'+(list.length>LN?'<button class="more" id="lmore" type="button">Show more</button>':'')}
 $('latest').addEventListener('click',function(e){var c=e.target.closest('[data-f]');if(c){LF=c.dataset.f;LN=12;renderLatest();return}if(e.target.closest('#lmore')){LN+=12;renderLatest()}});
+hstart();
 function sc(){$("stabs").innerHTML=Object.keys(SC).map(function(k){return '<button type="button" role="tab" aria-selected="'+(k===cs)+'" data-k="'+k+'">'+k+"</button>"}).join("");
 var fb=cs==='Football',sl=$('lgsel');sl.hidden=!fb;
 if(!sl.options.length){sl.innerHTML=['all'].concat(LK).map(function(c){return '<option value="'+c+'">'+(c==='all'?'Latest results':CLN[c])+'</option>'}).join('');sl.onchange=function(){LSEL=this.value;sc()}}

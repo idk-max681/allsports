@@ -1,0 +1,4 @@
+<?xml version="1.0"?><rss version="2.0"><channel><title>BBC Sport - Tennis</title>
+<item><title><![CDATA[Test Player eases into the third round in Melbourne]]></title><description><![CDATA[The seeded player beat a qualifier in straight sets &amp; will face a rival next.]]></description><link>https://example.com/tennis/1</link><pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate></item>
+<item><title>Another tennis headline for the offline test</title><description>Short description of the second tennis story.</description><link>https://example.com/tennis/2</link><pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate></item>
+<item><title>Third tennis item that must be skipped by the per-run limit</title><description>Not used.</description><link>https://example.com/tennis/3</link><pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate></item></channel></rss>

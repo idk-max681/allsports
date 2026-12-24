@@ -29,3 +29,13 @@ console.log('PASS the new model is remembered (no second lookup)');
 globalThis.fetch = async () => ({ ok: false, status: 429, text: async () => '{"error":"quota"}' });
 await assert.rejects(() => writeArticle({}, ['en'], { geminiModel: 'x' }), (e) => e.status === 429);
 console.log('PASS quota errors carry their status code (the updater stops instead of retrying 40 times)');
+
+import { copiesSource, parseRss, validateArticleText } from '../scripts/lib.mjs';
+assert.equal(copiesSource('Quartararo topped the Valencia test on his Honda debut yesterday', 'Fabio Quartararo topped the Valencia test on his Honda debut as the new era begins'), true);
+assert.equal(copiesSource('The French rider was quickest at the first outing for his new team', 'Fabio Quartararo topped the Valencia test on his Honda debut'), false);
+console.log('PASS copy check: 6 repeated words are rejected, a real rewrite is accepted');
+const items = parseRss('<rss><channel><item><title><![CDATA[A &amp; B]]></title><description>&lt;p&gt;Hello&lt;/p&gt; world</description><link>https://x.test/1</link><pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss><feed><entry><title>Atom one</title><summary>s</summary><link href="https://x.test/2"/><updated>2026-12-12T10:00:00Z</updated></entry></feed>');
+assert.deepEqual(items.map((i) => [i.title, i.link]), [['A & B', 'https://x.test/1'], ['Atom one', 'https://x.test/2']]); assert.equal(items[0].description, 'Hello world');
+console.log('PASS RSS and Atom parsing (CDATA, entities, markup removed)');
+const bad = validateArticleText({ en: { t: 'A title long enough', p: 'x', b: ['Quartararo topped the Valencia test on his Honda debut yesterday and everyone noticed that'] } }, { type: 'brief', headline: 'Fabio Quartararo topped the Valencia test on his Honda debut', summary: '' });
+assert.ok(bad.some((e) => /copies the source/.test(e))); console.log('PASS a brief that copies the source is rejected by the validator');

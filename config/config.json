@@ -3,7 +3,7 @@
     "en",
     "it"
   ],
-  "maxArticlesPerRun": 10,
+  "maxArticlesPerRun": 12,
   "geminiModel": "gemini-3.8-flash",
   "footballDataDelayMs": 7000,
   "competitions": [
@@ -71,5 +71,60 @@
         "bg": "#7A3A0B"
       }
     ]
-  }
+  },
+  "keepArticles": 600,
+  "briefMaxAgeHours": 48,
+  "feeds": [
+    {
+      "id": "bbc-tennis",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+      "section": "tennis",
+      "category": "Tennis",
+      "art": "tennis",
+      "bg": "#2F4A0C",
+      "perRun": 2
+    },
+    {
+      "id": "bbc-f1",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+      "section": "f1",
+      "category": "Formula 1",
+      "art": "car",
+      "bg": "#7A2A0B",
+      "perRun": 2
+    },
+    {
+      "id": "bbc-motogp",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
+      "filter": "MotoGP|Moto GP",
+      "section": "motogp",
+      "category": "MotoGP",
+      "art": "bike",
+      "bg": "#43207A",
+      "perRun": 2
+    },
+    {
+      "id": "bbc-basketball",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
+      "section": "basketball",
+      "category": "Basketball",
+      "art": "court",
+      "bg": "#7A3A0B",
+      "perRun": 2
+    },
+    {
+      "id": "bbc-football",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "section": "football",
+      "category": "Football",
+      "art": "stadium",
+      "bg": "#0F5B3E",
+      "perRun": 2
+    }
+  ]
 }

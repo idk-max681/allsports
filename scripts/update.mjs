@@ -2,7 +2,8 @@
 // The workflow saves the result straight to the repository and the host rebuilds the site.
 import fs from 'node:fs';
 import path from 'node:path';
-import { getJSON, sleep, MOCK, writeArticle, validateArticleText, espnBoard, sameTeam, espnToEvents } from './lib.mjs';
+import crypto from 'node:crypto';
+import { getJSON, getText, parseRss, sleep, MOCK, writeArticle, validateArticleText, espnBoard, sameTeam, espnToEvents } from './lib.mjs';
 
 const DIR = process.env.DATA_DIR || 'data';
 const cfg = JSON.parse(fs.readFileSync(process.env.CONFIG || 'config/config.json', 'utf8'));
@@ -147,6 +148,26 @@ for (const x of cfg.espn?.enabled ? cfg.espn.extraSports || [] : []) { // other 
   } catch (e) { log.push(`WARNING ${x.name}: ${e.message}`); }
 }
 
+// ---- short briefs from public news feeds (tennis, MotoGP, F1, NBA, football): the AI rewrites them and links the source
+const toIso = (d) => { const t = Date.parse(d); return Number.isFinite(t) ? new Date(t).toISOString() : ''; };
+for (const fd of cfg.feeds || []) {
+  try {
+    const items = parseRss(await getText(fd.url, { fixture: `rss-${fd.id}` })), re = fd.filter ? new RegExp(fd.filter, 'i') : null;
+    const usable = items.filter((i) => i.title && i.link && (!re || re.test(`${i.title} ${i.description}`)));
+    let n = 0;
+    for (const it of usable) {
+      const when = toIso(it.date);
+      if (!MOCK && when && Date.now() - Date.parse(when) > (cfg.briefMaxAgeHours || 48) * 36e5) continue;
+      const id = 'rss-' + crypto.createHash('sha1').update(it.link).digest('hex').slice(0, 10);
+      if (have.has(id)) continue;
+      candidates.push({ score: 100 - n, meta: { section: fd.section, category: fd.category, art: fd.art, bg: fd.bg, source: { name: fd.name, url: it.link } },
+        facts: { type: 'brief', id, sport: fd.category, headline: it.title, summary: it.description.slice(0, 500), source: fd.name, date: (when || now.toISOString()).slice(0, 10) } });
+      if (++n >= (fd.perRun || 2)) break;
+    }
+    log.push(`feed ${fd.id}: ${items.length} items${re ? `, ${usable.length} match the filter` : ''}, ${n} new`);
+  } catch (e) { log.push(`WARNING feed ${fd.id}: ${e.message}`); }
+}
+
 // ---- write the articles (most interesting first, limited per run to stay inside the free quota)
 let added = 0, attempts = 0;
 for (const c of candidates.sort((p, q) => q.score - p.score)) {
@@ -168,6 +189,8 @@ for (const c of candidates.sort((p, q) => q.score - p.score)) {
     if ([401, 403, 404, 429].includes(e.status)) { log.push(`STOP: ${e.status === 429 ? 'free quota reached, try again later' : 'check GEMINI_API_KEY and "geminiModel" in config/config.json'}`); break; }
   }
 }
+const keepN = cfg.keepArticles || 600; // older generated articles are dropped from the data file (hand-written ones are kept)
+if (articles.length > keepN) { const old = articles.filter((a) => a.generated).sort((p, q) => q.date.localeCompare(p.date)).slice(keepN).map((a) => a.id); for (const id of old) articles.splice(articles.findIndex((a) => a.id === id), 1); log.push(`pruned ${old.length} old articles`); }
 wr('articles.json', articles); wr('tables.json', tables); wr('live.json', live); wr('fixtures.json', fx);
 console.log(log.join('\n') || 'nothing to do');
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '### Update\n' + log.map((l) => `- ${l}`).join('\n') + '\n');
