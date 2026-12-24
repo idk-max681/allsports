@@ -3800,5 +3800,203 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-02a81b7f55",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-24",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T15:09:32.245Z",
+  "tr": {
+   "en": {
+    "t": "Female Representation on Marketable Athlete Ranking Examined",
+    "p": "BBC Sport examined commercial appeal after female competitors secured only sixteen places on an annual ranking.",
+    "b": [
+     "Only sixteen women were featured on SportsPro's yearly roster of fifty most marketable competitors. In response, BBC Sport evaluated the reasons behind this outcome while discussing potential solutions to lessen the existing disparity, focusing on female athletes within the ongoing competition for brand influence."
+    ]
+   },
+   "it": {
+    "t": "Analisi sulla presenza delle atlete nella classifica annuale di commerciabilità",
+    "p": "BBC Sport analizza la disparità emersa dalla graduatoria commerciale annuale di SportsPro.",
+    "b": [
+     "Soltanto sedici donne compaiono tra i cinquanta atleti più appetibili commercialmente secondo la selezione annuale di SportsPro. BBC Sport ha quindi analizzato le cause di tale situazione, esaminando anche i modi possibili per ridurre questo divario ed esplorando la posizione delle atlete nella competizione per il valore del proprio marchio."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-f01ebcc93b",
+  "sections": [
+   "motogp"
+  ],
+  "category": "MotoGP",
+  "date": "2026-12-22",
+  "art": "bike",
+  "bg": "#43207A",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/motorsport/articles/ck5yy3g155njo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T15:10:34.578Z",
+  "tr": {
+   "en": {
+    "t": "Fatal Incident at Adelaide MotoGP Track Construction Site",
+    "p": "A young woman has passed away during renovation of the Adelaide MotoGP circuit.",
+    "b": [
+     "In Adelaide, a young woman died after being hit by an excavator. This happened while the urban MotoGP racing venue was undergoing redevelopment. The fatal incident occurred on site as modernization of the circuit was actively underway."
+    ]
+   },
+   "it": {
+    "t": "Incidente mortale durante i lavori al circuito di MotoGP ad Adelaide",
+    "p": "Una giovane donna ha perso la vita nei pressi del tracciato di Adelaide.",
+    "b": [
+     "Ad Adelaide una giovane donna è deceduta dopo essere stata colpita da un escavatore. L'episodio è avvenuto mentre erano in corso le opere di riqualificazione del circuito cittadino di MotoGP. Il tragico impatto ha avuto luogo all'interno dell'area dell'impianto sportivo interessata dai rinnovamenti."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-27945da9d0",
+  "sections": [
+   "basketball"
+  ],
+  "category": "Basketball",
+  "date": "2026-12-22",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T15:11:47.082Z",
+  "tr": {
+   "en": {
+    "t": "Las Vegas Receives Approval for Expansion Basketball Team",
+    "p": "The basketball league accepted an offer reportedly valued at $13bn.",
+    "b": [
+     "The NBA has agreed to establish an expansion team in Las Vegas. This decision follows the league accepting an offer reported at $13bn. An investment group fronted by Nancy Walton Laurie, an heiress to Walmart, together with her husband Bill Laurie, presented the successful bid."
+    ]
+   },
+   "it": {
+    "t": "La NBA approva una nuova franchigia a Las Vegas",
+    "p": "La lega ha accolto un'offerta dal valore riportato di $13bn.",
+    "b": [
+     "La NBA ha dato il via libera a una nuova franchigia situata a Las Vegas. La decisione giunge dopo l'accettazione di una proposta dal valore riportato di $13bn. L'offerta è stata avanzata da una cordata guidata da Nancy Walton Laurie, ereditiera di Walmart, assieme a suo marito Bill Laurie."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-7495a0de37",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-24",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T15:14:14.672Z",
+  "tr": {
+   "en": {
+    "t": "Anthony Barry Stays With England After Ipswich Town Discussions Conclude",
+    "p": "Talks regarding a potential move to the club have officially finished.",
+    "b": [
+     "Anthony Barry will stay in his position as assistant manager with England. Discussions about him becoming the head coach of Ipswich Town have been stopped, ensuring that he remains in his current role rather than taking the new job."
+    ]
+   },
+   "it": {
+    "t": "Anthony Barry resta con England dopo lo stop ai colloqui con Ipswich Town",
+    "p": "Le trattative per affidargli la guida della squadra si sono interrotte.",
+    "b": [
+     "Anthony Barry continuerà a svolgere le sue mansioni di assistant manager per England. Le conversazioni riguardanti la sua nomina come nuovo head coach di Ipswich Town sono state interrotte, con la conseguenza che egli manterrà il suo attuale incarico senza cambiare squadra."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-c16e4a6756",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-23",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T15:14:43.184Z",
+  "tr": {
+   "en": {
+    "t": "Akira Santillan Receives Unprecedented Seven-Year Tennis Suspension",
+    "p": "The International Tennis Integrity Agency penalized the Japanese player for doping offences.",
+    "b": [
+     "The International Tennis Integrity Agency has issued a record seven-year suspension to Akira Santillan. The tennis competitor representing Japan was penalized because of doping offences. This sanction against Santillan stands as an unprecedented ban handed out by the integrity body for rules violations in tennis."
+    ]
+   },
+   "it": {
+    "t": "Akira Santillan riceve una squalifica record di sette anni nel tennis",
+    "p": "L'International Tennis Integrity Agency ha sanzionato il giocatore di Japan Akira Santillan per violazioni di doping.",
+    "b": [
+     "L'International Tennis Integrity Agency ha inflitto una squalifica record di sette anni ad Akira Santillan. L'atleta di Japan è stato punito a causa di infrazioni per doping nel tennis. Questo provvedimento costituisce una sanzione senza precedenti emessa nei confronti di Santillan."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-0aa2be7ef1",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-24",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-24T15:17:49.675Z",
+  "tr": {
+   "en": {
+    "t": "Chris Sutton Competes Against Michael Spearman With Premier League Predictions",
+    "p": "A musician, supporters, and AI join the football pundit this weekend.",
+    "b": [
+     "BBC Sport pundit Chris Sutton has shared his forecasts for the upcoming Premier League games. Michael Spearman, drummer of Everything Everything, is competing alongside him this weekend. Selections submitted by BBC readers and AI will also be measured against Sutton during this round of football fixtures."
+    ]
+   },
+   "it": {
+    "t": "Chris Sutton sfida Michael Spearman con i pronostici di Premier League",
+    "p": "Un musicista, i lettori e l'AI affrontano l'esperto di calcio questo fine settimana.",
+    "b": [
+     "L'esperto di BBC Sport Chris Sutton ha presentato i suoi pronostici per le prossime partite di Premier League. Michael Spearman, batterista degli Everything Everything, gareggia contro di lui questo fine settimana. Al confronto partecipano anche le scelte dei lettori di BBC e dell'AI per questo turno di calcio."
+    ]
+   }
+  }
  }
 ]
