@@ -5069,6 +5069,155 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560716": {
+   "h": "Hull City",
+   "a": "Leeds United",
+   "s": [
+    0,
+    5
+   ],
+   "c": [
+    "hsl(343 55% 38%)",
+    "hsl(39 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-29",
+   "st": null,
+   "ev": [
+    [
+     "5",
+     "a",
+     "g",
+     "Dominic Calvert-Lewin",
+     "pen."
+    ],
+    [
+     "25",
+     "h",
+     "y",
+     "Sorba Thomas"
+    ],
+    [
+     "37",
+     "a",
+     "g",
+     "James Justin",
+     ""
+    ],
+    [
+     "40",
+     "a",
+     "g",
+     "Nico Elvedi",
+     ""
+    ],
+    [
+     "50",
+     "h",
+     "y",
+     "Semi Ajayi"
+    ],
+    [
+     "73",
+     "h",
+     "y",
+     "Matt Crooks"
+    ],
+    [
+     "80",
+     "a",
+     "g",
+     "Anton Stach",
+     ""
+    ],
+    [
+     "87",
+     "a",
+     "g",
+     "Anton Stach",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560719": {
+   "h": "Tottenham",
+   "a": "Brighton Hove",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(25 55% 38%)",
+    "hsl(70 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-29",
+   "st": null,
+   "ev": [
+    [
+     "4",
+     "h",
+     "g",
+     "Omar Marmoush",
+     ""
+    ],
+    [
+     "21",
+     "h",
+     "y",
+     "Conor Gallagher"
+    ],
+    [
+     "33",
+     "a",
+     "g",
+     "Charalambos Kostoulas",
+     ""
+    ],
+    [
+     "38",
+     "h",
+     "y",
+     "Omar Marmoush"
+    ],
+    [
+     "38",
+     "a",
+     "y",
+     "Ferdi Kadioglu"
+    ],
+    [
+     "40",
+     "a",
+     "y",
+     "Charalambos Kostoulas"
+    ],
+    [
+     "52",
+     "a",
+     "y",
+     "Diego Gómez"
+    ],
+    [
+     "80",
+     "h",
+     "y",
+     "James Maddison"
+    ],
+    [
+     "87",
+     "h",
+     "y",
+     "Pedro Porro"
+    ],
+    [
+     "90+2",
+     "a",
+     "y",
+     "Mats Wieffer"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
