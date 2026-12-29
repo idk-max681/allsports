@@ -4135,5 +4135,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-premier-2026-12-27",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-27",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-29T19:19:50.434Z",
+  "sig": 3,
+  "tr": {
+   "en": {
+    "t": "Premier League Roundup For 2026-12-27 With Match Results And Standings",
+    "p": "Premier League matches were played on 2026-12-27 as Arsenal lead the table.",
+    "b": [
+     "On 2026-12-27, 3 Premier League matches took place. Crystal Palace recorded 1 goal and Arsenal scored 1 goal. In another match, Man United scored 2 goals while Nottingham scored 0 goals. In addition, Coventry City scored 1 goal and Chelsea scored 3 goals, concluding the 3 results reported for this date.",
+     "In the Premier League standings, Arsenal occupy position 1 with 38 pts. Man City are in position 2 with 34 pts, followed by Brighton Hove in position 3 with 33 pts. Liverpool hold position 4 with 30 pts in the table. Aston Villa complete the top 5 standings in position 5 with 28 pts.",
+     "Regarding what comes next, the facts for 2026-12-27 provide no upcoming fixtures or schedule for the Premier League. The data includes only the 3 completed results and the top 5 standings. No subsequent matches or future dates are listed for Arsenal, Chelsea, Coventry City, Crystal Palace, Man United, or Nottingham."
+    ]
+   },
+   "it": {
+    "t": "Resoconto Di Premier League Del 2026-12-27 Con Risultati E Classifica",
+    "p": "Le partite di Premier League del 2026-12-27 vedono Arsenal nella posizione 1 della classifica.",
+    "b": [
+     "Il 2026-12-27 si sono disputate 3 partite di Premier League. Crystal Palace ha segnato 1 gol e Arsenal ha segnato 1 gol. Inoltre, Man United ha realizzato 2 gol mentre Nottingham ha segnato 0 gol. Infine, Coventry City ha segnato 1 gol e Chelsea ha realizzato 3 gol, completando i 3 risultati registrati per questa data.",
+     "Nella classifica della Premier League, Arsenal occupa la posizione 1 con 38 pts. Man City si trova nella posizione 2 con 34 pts, seguito da Brighton Hove nella posizione 3 con 33 pts. Liverpool occupa la posizione 4 con 30 pts. Infine, Aston Villa si trova nella posizione 5 della classifica con 28 pts.",
+     "Per quanto riguarda il seguito, i fatti del 2026-12-27 non forniscono incontri futuri per la Premier League. I dati comprendono soltanto i 3 risultati registrati e le prime 5 posizioni della classifica. Nessuna partita successiva o data futura è indicata per Arsenal, Chelsea, Coventry City, Crystal Palace, Man United oppure Nottingham."
+    ]
+   }
+  }
  }
 ]
