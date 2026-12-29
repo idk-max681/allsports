@@ -4173,5 +4173,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-premier-2026-12-29",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-29T23:56:10.695Z",
+  "sig": 6,
+  "tr": {
+   "en": {
+    "t": "Premier League Roundup With Six Match Results And Current Standings",
+    "p": "Recent Premier League matches ended with six completed games as Arsenal leads the standings.",
+    "b": [
+     "On 2026-12-29, Leeds United defeated Hull City 5-0, while Everton drew 0-0 against Man City and Tottenham drew 1-1 with Brighton Hove. Earlier on 2026-12-27, Crystal Palace drew 1-1 against Arsenal, Man United defeated Nottingham 2-0, and Chelsea won 3-1 away against Coventry City across the six completed Premier League matches.",
+     "In the standings, Arsenal holds first place with 38 points, followed by Man City in second place with 35 points. Brighton Hove occupies third place with 34 points. Leeds United sits in fourth position with 30 points, while Liverpool also has 30 points to hold fifth place in the Premier League table.",
+     "Information about what comes next or upcoming fixtures is not present in the facts for the Premier League. The provided roundup records six results from 2026-12-27 and 2026-12-29 under the premier section. Only the top five standings from Arsenal to Liverpool are detailed for the competition at this date."
+    ]
+   },
+   "it": {
+    "t": "Risultati della Premier League e classifica aggiornata dopo sei partite giocate",
+    "p": "Le sei partite della Premier League si sono concluse con Arsenal in vetta alla classifica.",
+    "b": [
+     "Il 2026-12-29, Leeds United ha superato Hull City 5-0, mentre Everton ha pareggiato 0-0 contro Man City e Tottenham ha pareggiato 1-1 con Brighton Hove. In precedenza, il 2026-12-27, Crystal Palace ha pareggiato 1-1 contro Arsenal, Man United ha battuto Nottingham 2-0 e Chelsea ha vinto 3-1 sul campo di Coventry City nelle sei gare disputate.",
+     "Nella classifica della Premier League, Arsenal occupa il primo posto con 38 punti, seguito da Man City in seconda posizione a quota 35 punti. Brighton Hove si trova al terzo posto con 34 punti. Leeds United è quarto a quota 30 punti, mentre Liverpool registra anch'esso 30 punti occupando la quinta posizione.",
+     "I fatti forniti per la Premier League non contengono informazioni su ciò che avverrà in seguito o sui prossimi incontri. Il riassunto include soltanto i sei risultati registrati nelle date 2026-12-27 e 2026-12-29 nella sezione premier. Inoltre vengono riportate esclusivamente le prime cinque squadre della classifica, partendo da Arsenal fino a Liverpool."
+    ]
+   }
+  }
  }
 ]
