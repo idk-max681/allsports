@@ -4505,6 +4505,570 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560702": {
+   "h": "Aston Villa",
+   "a": "Leeds United",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(40 55% 38%)",
+    "hsl(39 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "16",
+     "h",
+     "g",
+     "Nicolas Jackson",
+     ""
+    ],
+    [
+     "23",
+     "a",
+     "y",
+     "Melvin Bard"
+    ],
+    [
+     "28",
+     "h",
+     "g",
+     "Ilia Gruev",
+     "o.g."
+    ],
+    [
+     "31",
+     "h",
+     "y",
+     "Matty Cash"
+    ],
+    [
+     "59",
+     "h",
+     "y",
+     "Boubacar Kamara"
+    ],
+    [
+     "75",
+     "h",
+     "y",
+     "Ross Barkley"
+    ],
+    [
+     "78",
+     "a",
+     "y",
+     "Noah Okafor"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560705": {
+   "h": "Everton",
+   "a": "Sunderland",
+   "s": [
+    0,
+    2
+   ],
+   "c": [
+    "hsl(206 55% 38%)",
+    "hsl(207 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "31",
+     "h",
+     "y",
+     "Jack Grealish"
+    ],
+    [
+     "37",
+     "a",
+     "y",
+     "Nilson Angulo"
+    ],
+    [
+     "41",
+     "a",
+     "g",
+     "Nilson Angulo",
+     ""
+    ],
+    [
+     "58",
+     "a",
+     "y",
+     "Trai Hume"
+    ],
+    [
+     "62",
+     "h",
+     "y",
+     "Jake O'Brien"
+    ],
+    [
+     "70",
+     "a",
+     "g",
+     "Noah Sadiki",
+     ""
+    ],
+    [
+     "90+1",
+     "h",
+     "y",
+     "James Tarkowski"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560708": {
+   "h": "Fulham",
+   "a": "Brighton Hove",
+   "s": [
+    0,
+    4
+   ],
+   "c": [
+    "hsl(102 55% 38%)",
+    "hsl(70 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "6",
+     "a",
+     "g",
+     "Jack Hinshelwood",
+     ""
+    ],
+    [
+     "33",
+     "a",
+     "y",
+     "Diego Gómez"
+    ],
+    [
+     "35",
+     "h",
+     "y",
+     "Rodrigo Muniz"
+    ],
+    [
+     "50",
+     "a",
+     "g",
+     "Jack Hinshelwood",
+     ""
+    ],
+    [
+     "57",
+     "a",
+     "g",
+     "Charalambos Kostoulas",
+     ""
+    ],
+    [
+     "70",
+     "a",
+     "y",
+     "Chema Andrés"
+    ],
+    [
+     "83",
+     "a",
+     "y",
+     "Mats Wieffer"
+    ],
+    [
+     "85",
+     "h",
+     "y",
+     "Gonzalo García"
+    ],
+    [
+     "90",
+     "a",
+     "g",
+     "Yasin Ayari",
+     ""
+    ],
+    [
+     "90+3",
+     "h",
+     "y",
+     "Calvin Bassey"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560709": {
+   "h": "Tottenham",
+   "a": "Bournemouth",
+   "s": [
+    1,
+    0
+   ],
+   "c": [
+    "hsl(25 55% 38%)",
+    "hsl(103 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "12",
+     "h",
+     "g",
+     "James Maddison",
+     ""
+    ],
+    [
+     "35",
+     "h",
+     "y",
+     "Sandro Tonali"
+    ],
+    [
+     "61",
+     "a",
+     "y",
+     "Adrien Truffert"
+    ],
+    [
+     "77",
+     "a",
+     "y",
+     "Amine Adli"
+    ],
+    [
+     "83",
+     "h",
+     "y",
+     "Pedro Porro"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560711": {
+   "h": "Ipswich Town",
+   "a": "Brentford",
+   "s": [
+    0,
+    0
+   ],
+   "c": [
+    "hsl(110 55% 38%)",
+    "hsl(311 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "3",
+     "h",
+     "y",
+     "Leif Davis"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560710": {
+   "h": "Hull City",
+   "a": "Liverpool",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(343 55% 38%)",
+    "hsl(243 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "38",
+     "h",
+     "y",
+     "Brooke Norton-Cuffy"
+    ],
+    [
+     "45+1",
+     "a",
+     "g",
+     "Alexis Mac Allister",
+     ""
+    ],
+    [
+     "60",
+     "h",
+     "g",
+     "John Egan",
+     ""
+    ],
+    [
+     "77",
+     "h",
+     "y",
+     "Regan Slater"
+    ],
+    [
+     "82",
+     "a",
+     "y",
+     "Milos Kerkez"
+    ],
+    [
+     "90+2",
+     "h",
+     "y",
+     "Lucas Gourna-Douath"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560707": {
+   "h": "Newcastle",
+   "a": "Man City",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "hsl(161 55% 38%)",
+    "hsl(192 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-26",
+   "st": null,
+   "ev": [
+    [
+     "17",
+     "a",
+     "g",
+     "Erling Haaland",
+     ""
+    ],
+    [
+     "41",
+     "h",
+     "g",
+     "Jacob Murphy",
+     ""
+    ],
+    [
+     "44",
+     "a",
+     "g",
+     "Jérémy Doku",
+     ""
+    ],
+    [
+     "90+8",
+     "a",
+     "y",
+     "Rayan Cherki"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560706": {
+   "h": "Coventry City",
+   "a": "Chelsea",
+   "s": [
+    1,
+    3
+   ],
+   "c": [
+    "hsl(196 55% 38%)",
+    "hsl(220 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-27",
+   "st": null,
+   "ev": [
+    [
+     "7",
+     "a",
+     "g",
+     "João Pedro",
+     ""
+    ],
+    [
+     "50",
+     "a",
+     "y",
+     "Malo Gusto"
+    ],
+    [
+     "56",
+     "a",
+     "g",
+     "João Pedro",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "g",
+     "João Pedro",
+     ""
+    ],
+    [
+     "76",
+     "h",
+     "g",
+     "Ephron Mason-Clark",
+     ""
+    ],
+    [
+     "81",
+     "a",
+     "y",
+     "Maxence Lacroix"
+    ],
+    [
+     "82",
+     "h",
+     "y",
+     "Gustavo Hamer"
+    ],
+    [
+     "90+1",
+     "a",
+     "y",
+     "Romeo Lavia"
+    ],
+    [
+     "90+7",
+     "h",
+     "y",
+     "Caleb Yirenkyi"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560703": {
+   "h": "Man United",
+   "a": "Nottingham",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(40 55% 38%)",
+    "hsl(186 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-27",
+   "st": null,
+   "ev": [
+    [
+     "28",
+     "h",
+     "y",
+     "Bruno Fernandes"
+    ],
+    [
+     "47",
+     "h",
+     "g",
+     "Youri Tielemans",
+     ""
+    ],
+    [
+     "49",
+     "a",
+     "y",
+     "Liam Delap"
+    ],
+    [
+     "51",
+     "h",
+     "g",
+     "Marcus Rashford",
+     ""
+    ],
+    [
+     "54",
+     "h",
+     "y",
+     "Harry Maguire"
+    ],
+    [
+     "54",
+     "a",
+     "y",
+     "Ousmane Diomande"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560704": {
+   "h": "Crystal Palace",
+   "a": "Arsenal",
+   "s": [
+    1,
+    1
+   ],
+   "c": [
+    "hsl(9 55% 38%)",
+    "hsl(207 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-27",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "h",
+     "y",
+     "Chris Richards"
+    ],
+    [
+     "48",
+     "h",
+     "y",
+     "Darío Osorio"
+    ],
+    [
+     "48",
+     "a",
+     "y",
+     "Ben White"
+    ],
+    [
+     "50",
+     "a",
+     "y",
+     "Riccardo Calafiori"
+    ],
+    [
+     "54",
+     "a",
+     "y",
+     "Max Dowman"
+    ],
+    [
+     "71",
+     "a",
+     "g",
+     "Kai Havertz",
+     ""
+    ],
+    [
+     "80",
+     "h",
+     "g",
+     "Axel Disasi",
+     ""
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {

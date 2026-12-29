@@ -1,91 +1,10 @@
 {
- "asOf": "2026-12-24T15:05",
+ "asOf": "2026-12-29T10:17",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
-   "results": [
-    [
-     "2026-12-20T19:45",
-     "Atalanta",
-     2,
-     2,
-     "Napoli",
-     "fd-558483"
-    ],
-    [
-     "2026-12-20T17:00",
-     "Genoa",
-     0,
-     2,
-     "Udinese",
-     "fd-558485"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Venezia FC",
-     1,
-     2,
-     "Monza",
-     "fd-558488"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Torino",
-     1,
-     0,
-     "Cagliari",
-     "fd-558487"
-    ],
-    [
-     "2026-12-20T11:30",
-     "Fiorentina",
-     1,
-     3,
-     "Bologna",
-     "fd-558484"
-    ],
-    [
-     "2026-12-19T19:45",
-     "Roma",
-     0,
-     3,
-     "Juventus",
-     "fd-558481"
-    ],
-    [
-     "2026-12-19T17:00",
-     "Milan",
-     1,
-     1,
-     "Como 1907",
-     "fd-558479"
-    ],
-    [
-     "2026-12-19T14:00",
-     "Sassuolo",
-     4,
-     1,
-     "Parma",
-     "fd-558480"
-    ],
-    [
-     "2026-12-18T19:45",
-     "Lecce",
-     1,
-     5,
-     "Inter",
-     "fd-558486"
-    ],
-    [
-     "2026-12-18T17:30",
-     "Frosinone",
-     2,
-     6,
-     "Lazio",
-     "fd-558482"
-    ]
-   ],
+   "results": [],
    "fixtures": [
     [
      "2027-01-02T11:30",
@@ -136,11 +55,141 @@
      "2027-01-03T19:45",
      "Bologna",
      "Juventus"
+    ],
+    [
+     "2027-01-05T17:30",
+     "Genoa",
+     "Monza"
+    ],
+    [
+     "2027-01-05T17:30",
+     "Venezia FC",
+     "Roma"
+    ],
+    [
+     "2027-01-05T19:45",
+     "Milan",
+     "Fiorentina"
+    ],
+    [
+     "2027-01-06T11:30",
+     "Juventus",
+     "Torino"
+    ],
+    [
+     "2027-01-06T14:00",
+     "Frosinone",
+     "Bologna"
+    ],
+    [
+     "2027-01-06T14:00",
+     "Lecce",
+     "Parma"
+    ],
+    [
+     "2027-01-06T17:00",
+     "Atalanta",
+     "Como 1907"
+    ],
+    [
+     "2027-01-06T19:45",
+     "Lazio",
+     "Inter"
+    ],
+    [
+     "2027-01-07T17:30",
+     "Sassuolo",
+     "Udinese"
+    ],
+    [
+     "2027-01-07T19:45",
+     "Napoli",
+     "Cagliari"
     ]
    ]
   },
   "premier": {
    "results": [
+    [
+     "2026-12-27T19:00",
+     "Crystal Palace",
+     1,
+     1,
+     "Arsenal",
+     "fd-560704"
+    ],
+    [
+     "2026-12-27T16:30",
+     "Man United",
+     2,
+     0,
+     "Nottingham",
+     "fd-560703"
+    ],
+    [
+     "2026-12-27T14:00",
+     "Coventry City",
+     1,
+     3,
+     "Chelsea",
+     "fd-560706"
+    ],
+    [
+     "2026-12-26T20:00",
+     "Newcastle",
+     1,
+     2,
+     "Man City",
+     "fd-560707"
+    ],
+    [
+     "2026-12-26T17:30",
+     "Hull City",
+     1,
+     1,
+     "Liverpool",
+     "fd-560710"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Ipswich Town",
+     0,
+     0,
+     "Brentford",
+     "fd-560711"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Tottenham",
+     1,
+     0,
+     "Bournemouth",
+     "fd-560709"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Fulham",
+     0,
+     4,
+     "Brighton Hove",
+     "fd-560708"
+    ],
+    [
+     "2026-12-26T15:00",
+     "Everton",
+     0,
+     2,
+     "Sunderland",
+     "fd-560705"
+    ],
+    [
+     "2026-12-26T12:30",
+     "Aston Villa",
+     2,
+     0,
+     "Leeds United",
+     "fd-560702"
+    ],
     [
      "2026-12-21T20:00",
      "Chelsea",
@@ -148,131 +197,9 @@
      2,
      "Aston Villa",
      "fd-560701"
-    ],
-    [
-     "2026-12-20T16:30",
-     "Arsenal",
-     3,
-     2,
-     "Man United",
-     "fd-560699"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Sunderland",
-     2,
-     2,
-     "Crystal Palace",
-     "fd-560697"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Nottingham",
-     2,
-     1,
-     "Everton",
-     "fd-560694"
-    ],
-    [
-     "2026-12-20T14:00",
-     "Brighton Hove",
-     4,
-     0,
-     "Ipswich Town",
-     "fd-560693"
-    ],
-    [
-     "2026-12-19T17:30",
-     "Liverpool",
-     2,
-     1,
-     "Tottenham",
-     "fd-560700"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Bournemouth",
-     1,
-     1,
-     "Coventry City",
-     "fd-560698"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Man City",
-     2,
-     1,
-     "Hull City",
-     "fd-560696"
-    ],
-    [
-     "2026-12-19T15:00",
-     "Leeds United",
-     3,
-     0,
-     "Fulham",
-     "fd-560692"
-    ],
-    [
-     "2026-12-19T12:30",
-     "Brentford",
-     1,
-     4,
-     "Newcastle",
-     "fd-560695"
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-26T12:30",
-     "Aston Villa",
-     "Leeds United"
-    ],
-    [
-     "2026-12-26T15:00",
-     "Everton",
-     "Sunderland"
-    ],
-    [
-     "2026-12-26T15:00",
-     "Fulham",
-     "Brighton Hove"
-    ],
-    [
-     "2026-12-26T15:00",
-     "Tottenham",
-     "Bournemouth"
-    ],
-    [
-     "2026-12-26T15:00",
-     "Ipswich Town",
-     "Brentford"
-    ],
-    [
-     "2026-12-26T17:30",
-     "Hull City",
-     "Liverpool"
-    ],
-    [
-     "2026-12-26T20:00",
-     "Newcastle",
-     "Man City"
-    ],
-    [
-     "2026-12-27T14:00",
-     "Coventry City",
-     "Chelsea"
-    ],
-    [
-     "2026-12-27T16:30",
-     "Man United",
-     "Nottingham"
-    ],
-    [
-     "2026-12-27T19:00",
-     "Crystal Palace",
-     "Arsenal"
-    ],
     [
      "2026-12-29T19:30",
      "Hull City",
@@ -372,6 +299,56 @@
      "2027-01-03T16:30",
      "Man City",
      "Tottenham"
+    ],
+    [
+     "2027-01-05T19:30",
+     "Arsenal",
+     "Brentford"
+    ],
+    [
+     "2027-01-05T19:30",
+     "Brighton Hove",
+     "Bournemouth"
+    ],
+    [
+     "2027-01-05T19:30",
+     "Nottingham",
+     "Hull City"
+    ],
+    [
+     "2027-01-05T19:30",
+     "Everton",
+     "Aston Villa"
+    ],
+    [
+     "2027-01-05T20:15",
+     "Sunderland",
+     "Liverpool"
+    ],
+    [
+     "2027-01-06T19:30",
+     "Fulham",
+     "Tottenham"
+    ],
+    [
+     "2027-01-06T19:30",
+     "Crystal Palace",
+     "Chelsea"
+    ],
+    [
+     "2027-01-06T19:30",
+     "Ipswich Town",
+     "Coventry City"
+    ],
+    [
+     "2027-01-06T20:15",
+     "Leeds United",
+     "Man City"
+    ],
+    [
+     "2027-01-07T20:00",
+     "Man United",
+     "Newcastle"
     ]
    ]
   },
@@ -384,77 +361,6 @@
      1,
      "Real Betis",
      "fd-564788"
-    ],
-    [
-     "2026-12-20T20:00",
-     "Deportivo",
-     0,
-     3,
-     "Real Madrid",
-     "fd-564796"
-    ],
-    [
-     "2026-12-20T17:30",
-     "Alavés",
-     2,
-     0,
-     "Elche",
-     "fd-564790"
-    ],
-    [
-     "2026-12-20T17:30",
-     "Getafe",
-     1,
-     0,
-     "Levante",
-     "fd-564789"
-    ],
-    [
-     "2026-12-20T15:15",
-     "Celta",
-     0,
-     2,
-     "Atleti",
-     "fd-564794"
-    ],
-    [
-     "2026-12-20T13:00",
-     "Rayo Vallecano",
-     3,
-     2,
-     "Málaga",
-     "fd-564795"
-    ],
-    [
-     "2026-12-19T20:00",
-     "Barça",
-     3,
-     0,
-     "Real Sociedad"
-    ],
-    [
-     "2026-12-19T17:30",
-     "Osasuna",
-     1,
-     3,
-     "Villarreal",
-     "fd-564792"
-    ],
-    [
-     "2026-12-19T15:15",
-     "Valencia",
-     0,
-     2,
-     "Espanyol",
-     "fd-564791"
-    ],
-    [
-     "2026-12-19T13:00",
-     "Sevilla FC",
-     4,
-     0,
-     "Santander",
-     "fd-564797"
     ]
    ],
    "fixtures": [
@@ -502,82 +408,28 @@
      "2027-01-03T20:00",
      "Celta",
      "Deportivo"
+    ],
+    [
+     "2027-01-04T20:00",
+     "Real Betis",
+     "Alavés"
+    ],
+    [
+     "2027-01-08T20:00",
+     "Elche",
+     "Getafe"
     ]
    ]
   },
   "bundesliga": {
-   "results": [
+   "results": [],
+   "fixtures": [
     [
-     "2026-12-20T18:30",
-     "Schalke",
-     2,
-     1,
-     "M'gladbach"
-    ],
-    [
-     "2026-12-20T16:30",
-     "Union Berlin",
-     1,
-     5,
-     "Hoffenheim",
-     "fd-565900"
-    ],
-    [
-     "2026-12-20T14:30",
-     "Freiburg",
-     2,
-     1,
-     "Stuttgart",
-     "fd-565897"
-    ],
-    [
-     "2026-12-19T17:30",
-     "RB Leipzig",
-     2,
-     0,
+     "2027-01-08T19:30",
      "Dortmund",
-     "fd-565898"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Augsburg",
-     3,
-     2,
-     "SC Paderborn",
-     "fd-565901"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Mainz",
-     2,
-     2,
-     "1. FC Köln"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Leverkusen",
-     4,
-     1,
-     "Frankfurt",
-     "fd-565896"
-    ],
-    [
-     "2026-12-19T14:30",
-     "Elversberg",
-     1,
-     1,
-     "HSV"
-    ],
-    [
-     "2026-12-18T19:30",
-     "Bayern",
-     2,
-     0,
-     "Bremen",
-     "fd-565894"
+     "Mainz"
     ]
-   ],
-   "fixtures": []
+   ]
   },
   "ligue1": {
    "results": [],

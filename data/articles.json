@@ -3998,5 +3998,104 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-3845e2228d",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-29T10:25:19.337Z",
+  "tr": {
+   "en": {
+    "t": "Ibrahima Konate Discusses Leaving Liverpool for Real Madrid",
+    "p": "The defender stated that supporters misunderstand his move to Real Madrid.",
+    "b": [
+     "After leaving Liverpool, Ibrahima Konate addressed his move to Real Madrid. The defender clarified that supporters misunderstand the circumstances behind his departure. Looking ahead to his future with Real Madrid, he stated that his target is to establish himself as the premier centre-back playing anywhere across the entire globe."
+    ]
+   },
+   "it": {
+    "t": "Ibrahima Konate parla del suo addio a Liverpool per Real Madrid",
+    "p": "Il difensore ha spiegato che i tifosi fraintendono la sua partenza.",
+    "b": [
+     "Dopo aver lasciato Liverpool, Ibrahima Konate ha chiarito la sua situazione riguardo al trasferimento a Real Madrid. Il giocatore ha spiegato che i sostenitori hanno un'idea errata sul suo addio. Con la nuova squadra, il suo obiettivo dichiarato consiste nel diventare il difensore centrale più forte di tutto il pianeta."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-1a7e6e4f7a",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2026-12-28",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-29T10:26:24.687Z",
+  "tr": {
+   "en": {
+    "t": "Christian Horner Eyed by Ferrari for Open Leadership Position",
+    "p": "Christian Horner has been contacted by Ferrari regarding an open role within the Formula 1 squad.",
+    "b": [
+     "Ferrari has contacted Christian Horner about an unfilled leadership position within the Formula 1 organization. Horner previously worked as the team principal at Red Bull Racing. BBC Sport reported on December 28, 2026, that Horner is now among the candidates being considered to become the team boss for Ferrari."
+    ]
+   },
+   "it": {
+    "t": "Ferrari valuta Christian Horner per il ruolo di guida della squadra",
+    "p": "La scuderia di Formula 1 ha contattato l'ex dirigente della Red Bull Racing.",
+    "b": [
+     "La Ferrari ha contattato Christian Horner per una posizione vacante ai vertici della squadra di Formula 1. Horner ha precedentemente lavorato come team principal della Red Bull Racing. Secondo quanto riportato da BBC Sport il 28 dicembre 2026, la Ferrari sta prendendo in considerazione Horner per affidargli la guida della scuderia."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-95b4a7716e",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-29T10:30:27.416Z",
+  "tr": {
+   "en": {
+    "t": "Possible Forward Transfers Examined to Rescue Football Campaigns",
+    "p": "BBC Sport considers attacking options that may change teams during the winter window.",
+    "b": [
+     "On 2026-12-29, BBC Sport published a report regarding football strikers who might be obtainable this coming January. The outlet evaluated various potential forward transfers that have the opportunity to rescue a team's entire campaign, highlighting options that could become open to clubs during the month."
+    ]
+   },
+   "it": {
+    "t": "Possibili acquisti di attaccanti per salvare la stagione calcistica",
+    "p": "BBC Sport analizza quali centravanti potrebbero risultare disponibili a gennaio.",
+    "b": [
+     "Il 2026-12-29, BBC Sport ha esaminato alcuni attaccanti che potrebbero essere disponibili a gennaio. Tali potenziali acquisti nel football potrebbero salvare la stagione di un club, secondo quanto valutato dalla testata riguardo ai giocatori offensivi reperibili durante questo periodo."
+    ]
+   }
+  }
  }
 ]
