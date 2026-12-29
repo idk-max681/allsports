@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T19:16",
+ "asOf": "2026-12-29T20:08",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -200,16 +200,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-29T19:30",
-     "Hull City",
-     "Leeds United"
-    ],
-    [
-     "2026-12-29T19:30",
-     "Tottenham",
-     "Brighton Hove"
-    ],
     [
      "2026-12-29T20:15",
      "Everton",
