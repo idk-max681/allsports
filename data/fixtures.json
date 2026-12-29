@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T21:57",
+ "asOf": "2026-12-29T22:53",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -110,6 +110,14 @@
   },
   "premier": {
    "results": [
+    [
+     "2026-12-29T20:15",
+     "Everton",
+     0,
+     0,
+     "Man City",
+     "fd-560720"
+    ],
     [
      "2026-12-29T19:30",
      "Tottenham",

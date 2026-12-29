@@ -5218,6 +5218,35 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560720": {
+   "h": "Everton",
+   "a": "Man City",
+   "s": [
+    0,
+    0
+   ],
+   "c": [
+    "hsl(206 55% 38%)",
+    "hsl(192 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-29",
+   "st": null,
+   "ev": [
+    [
+     "23",
+     "a",
+     "y",
+     "Jérémy Doku"
+    ],
+    [
+     "84",
+     "a",
+     "y",
+     "Enzo Fernández"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
