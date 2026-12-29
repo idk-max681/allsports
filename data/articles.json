@@ -4097,5 +4097,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-basketball-2026-12-29",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2026-12-29",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2026-12-29T16:14:00.491Z",
+  "sig": 4,
+  "tr": {
+   "en": {
+    "t": "NBA Roundup: Four Basketball Results on 2026-12-29",
+    "p": "Four NBA basketball games took place on 2026-12-29.",
+    "b": [
+     "On 2026-12-29, four NBA basketball games were played. Denver Nuggets lost 101 to 113 against Minnesota Timberwolves. Phoenix Suns defeated Golden State Warriors 110 to 107. Boston Celtics recorded a 134 to 120 win over Cleveland Cavaliers. In the remaining game, Toronto Raptors defeated New Orleans Pelicans with a score of 108 to 95.",
+     "The facts provide no league table or standings details for these NBA teams following the games on 2026-12-29. No positions, points, or rankings are listed in the data for Boston Celtics, Cleveland Cavaliers, Denver Nuggets, Golden State Warriors, Minnesota Timberwolves, New Orleans Pelicans, Phoenix Suns, or Toronto Raptors.",
+     "Regarding what comes next, the available information does not include any upcoming matches or future schedule for the NBA competition. There are no dates or opponent details reported for what comes next after 2026-12-29. The provided basketball facts conclude entirely with the results of these four games."
+    ]
+   },
+   "it": {
+    "t": "Riepilogo NBA: quattro risultati di basketball il 2026-12-29",
+    "p": "Quattro partite di basketball NBA si sono svolte il 2026-12-29.",
+    "b": [
+     "Il 2026-12-29 si sono disputate quattro partite di basketball in NBA. Denver Nuggets ha perso 101 a 113 contro Minnesota Timberwolves. Phoenix Suns ha sconfitto Golden State Warriors 110 a 107. Boston Celtics ha superato Cleveland Cavaliers 134 a 120. Infine, Toronto Raptors ha vinto 108 a 95 contro New Orleans Pelicans.",
+     "I fatti forniti non includono informazioni sulla classifica per queste squadre della NBA dopo le partite del 2026-12-29. Nessuna posizione o punteggio è presente nei dati per Boston Celtics, Cleveland Cavaliers, Denver Nuggets, Golden State Warriors, Minnesota Timberwolves, New Orleans Pelicans, Phoenix Suns o Toronto Raptors.",
+     "Per quanto riguarda il seguito, le informazioni disponibili non contengono prossimi incontri o dettagli sul calendario futuro per la competizione NBA. Non ci sono date o avversari indicati per il periodo successivo al 2026-12-29. I dati di basketball forniti si concludono esclusivamente con i risultati di queste quattro partite."
+    ]
+   }
+  }
  }
 ]
