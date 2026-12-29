@@ -6,8 +6,9 @@ import { spawnSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 import { build } from '../scripts/build.mjs';
 
-const copy = () => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'allsports-')); for (const f of fs.readdirSync('data')) fs.copyFileSync(path.join('data', f), path.join(d, f)); return d; };
-const run = (dir, env = {}) => spawnSync('node', ['scripts/update.mjs', '--mock'], { env: { ...process.env, DATA_DIR: dir, ...env }, encoding: 'utf8' });
+// The tests start from a fixed snapshot (test/baseline), never from the live data/ folder, so they do not break when real runs add articles.
+const copy = () => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'allsports-')); for (const f of fs.readdirSync('test/baseline')) fs.copyFileSync(path.join('test/baseline', f), path.join(d, f)); return d; };
+const run = (dir, env = {}) => spawnSync('node', ['scripts/update.mjs', '--mock'], { env: { ...process.env, DATA_DIR: dir, GITHUB_STEP_SUMMARY: '', ...env }, encoding: 'utf8' });
 const rd = (d, f) => JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'));
 let n = 0; const ok = (m) => console.log(`PASS ${++n} ${m}`);
 
