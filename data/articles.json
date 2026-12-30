@@ -4211,5 +4211,317 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-basketball-2026-12-30",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2026-12-30",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:11:18.858Z",
+  "sig": 9,
+  "tr": {
+   "en": {
+    "t": "NBA Roundup: Nine Games Completed on 2026-12-30",
+    "p": "Nine basketball games took place in the NBA on 2026-12-30.",
+    "b": [
+     "On 2026-12-30, Los Angeles Lakers beat Houston Rockets 131-113, Portland Trail Blazers beat Brooklyn Nets 132-118, Philadelphia 76ers beat Sacramento Kings 128-85, Dallas Mavericks beat Miami Heat 115-99, San Antonio Spurs beat Memphis Grizzlies 123-104, Oklahoma City Thunder beat Milwaukee Bucks 116-104, Atlanta Hawks beat Chicago Bulls 112-111, Charlotte Hornets beat Orlando Magic 102-79, and Indiana Pacers beat LA Clippers 120-118.",
+     "The provided facts do not include an updated league table or standings for the NBA competition. There are no ranking positions, conference standings, or win-loss records reported following the nine completed fixtures. Information regarding table movements, team point totals, or divisional rankings is completely absent from the documented results.",
+     "Regarding future events, the supplied facts do not provide any schedule for upcoming games or future rounds in the competition. There are no details concerning subsequent dates, matchups, or future opponents for any of the participating basketball teams. As a consequence, no information about what comes next is available in the report."
+    ]
+   },
+   "it": {
+    "t": "NBA: i risultati delle nove partite del 2026-12-30",
+    "p": "Nove partite di basket si sono disputate in NBA il 2026-12-30.",
+    "b": [
+     "Nel turno NBA del 2026-12-30, Los Angeles Lakers ha battuto Houston Rockets 131-113, Portland Trail Blazers ha superato Brooklyn Nets 132-118 e Philadelphia 76ers Sacramento Kings 128-85. Dallas Mavericks ha vinto contro Miami Heat 115-99, San Antonio Spurs contro Memphis Grizzlies 123-104 e Oklahoma City Thunder contro Milwaukee Bucks 116-104. Atlanta Hawks ha sconfitto Chicago Bulls 112-111, Charlotte Hornets Orlando Magic 102-79 e Indiana Pacers LA Clippers 120-118.",
+     "Per quanto riguarda la classifica, le informazioni fornite non contengono alcuna graduatoria o posizione per la competizione NBA. Non sono presenti dati su punti complessivi, vittorie, sconfitte o posizioni delle squadre in seguito a queste nove partite disputate. Di conseguenza, nessun dettaglio sulla situazione di classifica è confermato nei fatti riportati.",
+     "In merito ai prossimi impegni, i fatti forniti non indicano alcun programma per future partite o giornate successive. Non ci sono informazioni relative a date, incontri imminenti o prossimi avversari per le squadre menzionate in questa competizione di basketball. Pertanto, nessun elemento su ciò che avverrà in seguito risulta disponibile nei dati."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pv-seriea-2027-01-02",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:11:44.960Z",
+  "tr": {
+   "en": {
+    "t": "Serie A matches scheduled for 2027-01-02",
+    "p": "Five Serie A fixtures will take place on 2027-01-02.",
+    "b": [
+     "On 2027-01-02, several Serie A games are scheduled to be played. League leaders Lazio, who currently have 42 points, will travel to play away against Fiorentina. In another fixture scheduled for the same date, third-placed Milan, holding 35 points, will visit Monza for their league meeting.",
+     "Three other matches are set for 2027-01-02 in the competition. Cagliari will host Genoa, while Torino will play at home against Venezia FC. Additionally, Roma will face Frosinone on this matchday. Meanwhile, Inter remain second in the standings with 37 points ahead of these upcoming games."
+    ]
+   },
+   "it": {
+    "t": "Le partite di Serie A in programma il 2027-01-02",
+    "p": "Cinque partite di Serie A si disputeranno nella giornata del 2027-01-02.",
+    "b": [
+     "Il 2027-01-02 si giocheranno diverse partite del campionato di Serie A. La capolista Lazio, che ha attualmente 42 punti in classifica, affronterà in trasferta la Fiorentina. Sempre nella data del 2027-01-02, il Milan, terzo a quota 35 punti, sarà impegnato sul campo del Monza per disputare il proprio incontro.",
+     "Il programma del 2027-01-02 prevede altri tre incontri del torneo. Il Cagliari giocherà in casa contro il Genoa, mentre il Torino ospiterà il Venezia FC. La Roma scenderà in campo contro il Frosinone. Nella classifica attuale, l'Inter occupa la seconda posizione con un totale di 37 punti."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pv-premier-2026-12-30",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:12:10.791Z",
+  "tr": {
+   "en": {
+    "t": "Premier League preview with upcoming fixtures on 2026-12-30 and 2027-01-01",
+    "p": "Several Premier League matches are scheduled for 2026-12-30 and 2027-01-01.",
+    "b": [
+     "On 2026-12-30, Fulham host Arsenal, who lead the Premier League with 38 points. Other fixtures on 2026-12-30 include Coventry City against Brentford, Newcastle facing Nottingham, and Man United playing Sunderland. Crystal Palace also meet Bournemouth on this date, while Aston Villa take on Liverpool.",
+     "The remaining fixture on 2026-12-30 sees Ipswich Town face Chelsea. Later, on 2027-01-01, Leeds United will play against Everton. In the standings, Man City hold second place with 35 points, followed by Brighton Hove in third place with 34 points."
+    ]
+   },
+   "it": {
+    "t": "Anteprima della Premier League con le partite del 2026-12-30 e 2027-01-01",
+    "p": "Diverse partite di Premier League sono in programma per il 2026-12-30 e il 2027-01-01.",
+    "b": [
+     "Il 2026-12-30, Fulham affronta Arsenal, prima in Premier League a quota 38 punti. Le altre partite del 2026-12-30 comprendono Coventry City contro Brentford, Newcastle contro Nottingham e Man United contro Sunderland. Nella stessa data giocano inoltre Crystal Palace contro Bournemouth, mentre Aston Villa scende in campo contro Liverpool.",
+     "Sempre in data 2026-12-30, Ipswich Town affronta Chelsea. Più avanti, il 2027-01-01, Leeds United affronterà Everton. Per quanto riguarda la classifica del torneo, Man City occupa la seconda posizione con 35 punti, mentre Brighton Hove si trova al terzo posto con un totale di 34 punti."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pv-laliga-2027-01-02",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:12:41.642Z",
+  "tr": {
+   "en": {
+    "t": "LaLiga Fixtures Scheduled for 2027-01-02",
+    "p": "Four LaLiga matches will take place on 2027-01-02.",
+    "b": [
+     "On 2027-01-02, LaLiga action features four matches across the league. Espanyol will host table leaders Barça, who currently hold 51 points in the standings. Meanwhile, Rayo Vallecano will play at home against third-placed Atleti, who enter the fixture with 38 points.",
+     "The other two fixtures on 2027-01-02 include Levante hosting Valencia and Real Sociedad playing at home against Osasuna. Ahead of these games, Real Madrid sit in second place with 43 points, while Barça remain at the top with 51 points before their upcoming match."
+    ]
+   },
+   "it": {
+    "t": "Partite di LaLiga in programma per il 2027-01-02",
+    "p": "Quattro partite di LaLiga si disputeranno nella data del 2027-01-02.",
+    "b": [
+     "Nella data del 2027-01-02 si disputeranno quattro incontri validi per LaLiga. Espanyol giocherà in casa contro Barça, squadra al primo posto con 51 punti. Inoltre, Rayo Vallecano ospiterà Atleti, club che occupa la terza posizione con 38 punti in classifica.",
+     "Sempre nella data del 2027-01-02, Levante giocherà contro Valencia e Real Sociedad ospiterà Osasuna. Prima di questi incontri, Barça guida la graduatoria con 51 punti, Real Madrid si trova in seconda posizione a quota 43 punti e Atleti segue a 38 punti."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pv-ligue1-2027-01-02",
+  "sections": [
+   "ligue1"
+  ],
+  "category": "Ligue 1",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:14:56.026Z",
+  "tr": {
+   "en": {
+    "t": "Ligue 1 fixtures and standings preview for 2027-01-02 matches",
+    "p": "Five Ligue 1 fixtures will take place on 2027-01-02.",
+    "b": [
+     "On 2027-01-02, five Ligue 1 matches will take place. Brest will play at home against Marseille. Troyes will face Stade Rennais on the same date. Additionally, Toulouse will host Angers SCO. Monaco will compete against Nice, and Lorient will meet Auxerre in the other fixtures on 2027-01-02.",
+     "Ahead of the fixtures on 2027-01-02, PSG hold first place in Ligue 1 with 35 points. Marseille, who travel to Brest on 2027-01-02, sit in second position with 27 points. Paris FC occupy third place with 24 points before the upcoming matches scheduled on 2027-01-02."
+    ]
+   },
+   "it": {
+    "t": "Partite e classifica di Ligue 1 per gli incontri del 2027-01-02",
+    "p": "Cinque partite di Ligue 1 si disputeranno nella data del 2027-01-02.",
+    "b": [
+     "Il 2027-01-02 si giocheranno cinque partite di Ligue 1. Brest affronterà in casa Marseille, mentre Troyes giocherà contro Stade Rennais nella stessa data. Inoltre, Toulouse ospiterà Angers SCO. Nelle altre partite previste per il 2027-01-02, Monaco affronterà Nice e Lorient giocherà contro Auxerre.",
+     "Prima delle partite del 2027-01-02, PSG occupa la prima posizione in Ligue 1 con 35 punti. Marseille, impegnato contro Brest il 2027-01-02, si trova al secondo posto con 27 punti. Paris FC è al terzo posto con 24 punti prima di questi incontri in programma il 2027-01-02."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-0ad6b0c99b",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2026-12-29",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:15:54.786Z",
+  "tr": {
+   "en": {
+    "t": "Arvid Lindblad Reviews Mixed Experiences Across First Formula 1 Campaign",
+    "p": "The racer looked back at the contrasting moments of his initial year.",
+    "b": [
+     "Arvid Lindblad has looked back at both the positive and negative parts of his inaugural Formula 1 championship. The driver experienced an emotional opening contest in Melbourne, followed later by a difficult error in Las Vegas, concluding a year filled with contrasting experiences."
+    ]
+   },
+   "it": {
+    "t": "Arvid Lindblad Analizza la Sua Prima Stagione in Formula 1",
+    "p": "Il pilota ha ricordato i momenti positivi e negativi del suo campionato di esordio.",
+    "b": [
+     "Arvid Lindblad ha ripensato agli alti e bassi vissuti durante la sua prima annata in Formula 1. Il percorso ha compreso un debutto ricco di emozioni a Melbourne e un doloroso sbaglio a Las Vegas, rappresentando una serie di eventi contrastanti lungo tutto l'arco della competizione."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-32cfea830e",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:17:04.781Z",
+  "tr": {
+   "en": {
+    "t": "Manchester City Held by Everton as Rulli Replaces Donnarumma",
+    "p": "Geronimo Rulli prevented any Everton goals after Enzo Maresca benched Gianluigi Donnarumma.",
+    "b": [
+     "Manchester City could not apply pressure to Arsenal following Tuesday's scoreless finish at Everton. Manager Enzo Maresca chose to omit starting goalkeeper Gianluigi Donnarumma. In his place, Geronimo Rulli proved the coach right by maintaining a clean sheet across the entire game."
+    ]
+   },
+   "it": {
+    "t": "Manchester City fermato dall'Everton mentre Rulli sostituisce Donnarumma",
+    "p": "Geronimo Rulli non subisce reti dopo la scelta di Enzo Maresca di escludere Gianluigi Donnarumma.",
+    "b": [
+     "Il Manchester City non è riuscito a mettere pressione all'Arsenal dopo il pareggio senza reti di martedì contro l'Everton. L'allenatore Enzo Maresca ha preferito non schierare il portiere titolare Gianluigi Donnarumma. Tra i pali, Geronimo Rulli ha dato ragione al proprio tecnico mantenendo la porta inviolata per tutta la gara."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-e0370cbbcb",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:20:56.524Z",
+  "tr": {
+   "en": {
+    "t": "Leeds United Climb Into Premier League Top Four Following Victory Over Hull",
+    "p": "Supporters are considering European qualification after the club secured a high league standing.",
+    "b": [
+     "Leeds United moved into fourth place within the Premier League after securing a decisive win against Hull. This result marks the club's highest standing at this point of any campaign since 2002. Following the heavy victory, followers of the team are now looking forward to potential participation in European football."
+    ]
+   },
+   "it": {
+    "t": "Leeds United Raggiunge il Quarto Posto in Premier League Superando Hull",
+    "p": "I sostenitori guardano all'Europa dopo il successo che porta la squadra nelle posizioni di vertice.",
+    "b": [
+     "Il Leeds United è salito al quarto posto nella Premier League grazie a una netta affermazione contro Hull. Per la squadra si tratta della migliore posizione raggiunta in questa fase dell'annata dal 2002. In seguito al pesante successo, i tifosi della formazione cominciano a sperare in una qualificazione europea."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560716",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T09:25:17.745Z",
+  "tr": {
+   "en": {
+    "t": "Leeds United defeat Hull City in Premier League match",
+    "p": "Leeds United scored five goals against Hull City in a Premier League match on 2026-12-29.",
+    "b": [
+     "Leeds United faced Hull City in a Premier League match on 2026-12-29. Leeds United took a lead by scoring three goals during the first half of the match. Hull City did not score any goals before the half-time break, leaving the score at zero to three.",
+     "In the second half, Leeds United added two more goals to reach a total of five goals. Hull City finished the contest with zero goals. Leeds United secured the victory away from home, while Hull City could not score throughout the Premier League game."
+    ]
+   },
+   "it": {
+    "t": "Leeds United vince contro Hull City in Premier League",
+    "p": "Leeds United ha battuto Hull City con cinque reti nella partita di Premier League.",
+    "b": [
+     "Hull City ha ospitato Leeds United in una gara di Premier League disputata il 2026-12-29. Durante la prima frazione di gioco, Leeds United ha segnato tre reti. Hull City non ha realizzato alcun gol nel primo tempo, che si è chiuso con il punteggio di zero a tre.",
+     "Nel secondo tempo Leeds United ha trovato altri due gol, portando il totale finale a cinque reti. La formazione di casa, Hull City, ha terminato la partita senza segnare alcuna rete. Il risultato finale dell'incontro di Premier League è stato quindi di zero a cinque per Leeds United."
+    ]
+   }
+  }
  }
 ]
