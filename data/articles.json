@@ -4723,5 +4723,78 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-premier-2026-12-30",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T23:01:14.837Z",
+  "sig": 10,
+  "tr": {
+   "en": {
+    "t": "Premier League round results and standings on 2026-12-30",
+    "p": "Ten Premier League matches concluded with Arsenal leading the standings on 2026-12-30.",
+    "b": [
+     "On 2026-12-29, three Premier League matches were played. Everton and Man City drew 0-0. Leeds United recorded a 5-0 win away at Hull City. Tottenham and Brighton Hove completed their game with a 1-1 draw. In total, these results accounted for three of the ten matches in the roundup.",
+     "On 2026-12-30, seven matches followed. Liverpool won 5-2 at Aston Villa, and Chelsea won 4-0 at Ipswich Town. Arsenal defeated Fulham 2-1, while Brentford beat Coventry City 3-1. Bournemouth won 2-0 at Crystal Palace, and Man United beat Sunderland 2-0. Finally, Newcastle and Nottingham drew 2-2.",
+     "In the Premier League standings, Arsenal hold first position with 41 points. Man City are second with 35 points, followed by Brighton Hove in third place with 34 points. Liverpool occupy fourth position with 33 points. Leeds United are in fifth place with 30 points across the five listed teams."
+    ]
+   },
+   "it": {
+    "t": "Risultati della Premier League e classifica aggiornata al 2026-12-30",
+    "p": "Dieci partite di Premier League si sono concluse con Arsenal al comando della classifica.",
+    "b": [
+     "Il 2026-12-29 si sono giocate tre partite di Premier League. Everton e Man City hanno pareggiato 0-0. Leeds United ha vinto per 5-0 sul campo di Hull City. Tottenham e Brighton Hove hanno concluso la loro gara sul punteggio di 1-1. Questi risultati hanno aperto il turno di dieci incontri.",
+     "Il 2026-12-30 si sono disputate le altre sette partite. Liverpool ha battuto Aston Villa 5-2, mentre Chelsea ha superato Ipswich Town 4-0. Arsenal ha vinto 2-1 contro Fulham e Brentford ha superato Coventry City 3-1. Bournemouth ha vinto 2-0 contro Crystal Palace, Man United ha battuto Sunderland 2-0 e Newcastle ha pareggiato 2-2 con Nottingham.",
+     "Nella classifica di Premier League, Arsenal occupa la prima posizione con 41 punti. Man City si trova al secondo posto con 35 punti, seguito da Brighton Hove in terza posizione con 34 punti. Liverpool è al quarto posto a quota 33 punti, mentre Leeds United è quinto con 30 punti nella graduatoria comunicata."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pv-premier-2027-01-01",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T23:04:43.593Z",
+  "tr": {
+   "en": {
+    "t": "Premier League Upcoming Fixtures and Current Standings",
+    "p": "Several Premier League matches are scheduled for early January as Arsenal lead the standings.",
+    "b": [
+     "The Premier League schedule begins on 2027-01-01 with Leeds United hosting Everton. On 2027-01-02, several fixtures follow, including Brighton Hove against Man United, Brentford facing Crystal Palace, and league leaders Arsenal meeting Ipswich Town. In the standings, Arsenal hold 41 points.",
+     "Also scheduled for 2027-01-02 are matches between Sunderland and Hull City, Liverpool against Coventry City, Nottingham facing Fulham, and Bournemouth playing Aston Villa. In the standings, Man City hold second position with 35 points, while Brighton Hove sit third with 34 points."
+    ]
+   },
+   "it": {
+    "t": "Le prossime partite di Premier League e la classifica attuale",
+    "p": "Nuove gare di Premier League sono in programma all'inizio di gennaio mentre Arsenal guida la classifica.",
+    "b": [
+     "Il programma di Premier League inizia il 2027-01-01 con la partita tra Leeds United ed Everton. Il 2027-01-02 si giocheranno poi Brighton Hove contro Man United, Brentford contro Crystal Palace e Arsenal contro Ipswich Town. In classifica, Arsenal occupa il primo posto con 41 punti.",
+     "Sempre nella data del 2027-01-02 si disputeranno gli incontri Sunderland contro Hull City, Liverpool contro Coventry City, Nottingham contro Fulham e Bournemouth contro Aston Villa. In classifica, Man City ha 35 punti al secondo posto, mentre Brighton Hove è terza con 34 punti."
+    ]
+   }
+  }
  }
 ]
