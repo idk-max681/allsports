@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T19:14",
+ "asOf": "2026-12-30T20:05",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -231,31 +231,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-30T19:30",
-     "Fulham",
-     "Arsenal"
-    ],
-    [
-     "2026-12-30T19:30",
-     "Coventry City",
-     "Brentford"
-    ],
-    [
-     "2026-12-30T19:30",
-     "Newcastle",
-     "Nottingham"
-    ],
-    [
-     "2026-12-30T19:30",
-     "Man United",
-     "Sunderland"
-    ],
-    [
-     "2026-12-30T19:30",
-     "Crystal Palace",
-     "Bournemouth"
-    ],
     [
      "2026-12-30T20:15",
      "Aston Villa",
