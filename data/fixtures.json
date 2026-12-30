@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T20:59",
+ "asOf": "2026-12-30T21:57",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -125,6 +125,46 @@
   },
   "premier": {
    "results": [
+    [
+     "2026-12-30T19:30",
+     "Crystal Palace",
+     0,
+     2,
+     "Bournemouth",
+     "fd-560721"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Man United",
+     2,
+     0,
+     "Sunderland",
+     "fd-560717"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Newcastle",
+     2,
+     2,
+     "Nottingham",
+     "fd-560715"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Coventry City",
+     1,
+     3,
+     "Brentford",
+     "fd-560713"
+    ],
+    [
+     "2026-12-30T19:30",
+     "Fulham",
+     1,
+     2,
+     "Arsenal",
+     "fd-560712"
+    ],
     [
      "2026-12-29T20:15",
      "Everton",

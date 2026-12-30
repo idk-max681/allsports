@@ -5247,6 +5247,328 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560712": {
+   "h": "Fulham",
+   "a": "Arsenal",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "hsl(102 55% 38%)",
+    "hsl(207 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-30",
+   "st": null,
+   "ev": [
+    [
+     "12",
+     "h",
+     "g",
+     "Calvin Bassey",
+     ""
+    ],
+    [
+     "20",
+     "a",
+     "g",
+     "Piero Hincapié",
+     ""
+    ],
+    [
+     "41",
+     "a",
+     "g",
+     "Christos Tzolis",
+     ""
+    ],
+    [
+     "83",
+     "h",
+     "y",
+     "Antonee Robinson"
+    ],
+    [
+     "86",
+     "a",
+     "y",
+     "Jurriën Timber"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560713": {
+   "h": "Coventry City",
+   "a": "Brentford",
+   "s": [
+    1,
+    3
+   ],
+   "c": [
+    "hsl(196 55% 38%)",
+    "hsl(311 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-30",
+   "st": null,
+   "ev": [
+    [
+     "5",
+     "a",
+     "g",
+     "Jaidon Anthony",
+     ""
+    ],
+    [
+     "10",
+     "h",
+     "y",
+     "Frank Onyeka"
+    ],
+    [
+     "27",
+     "h",
+     "g",
+     "Jack Rudoni",
+     ""
+    ],
+    [
+     "45",
+     "a",
+     "g",
+     "Igor Thiago",
+     "pen."
+    ],
+    [
+     "76",
+     "h",
+     "y",
+     "Stephen Mfuni"
+    ],
+    [
+     "83",
+     "a",
+     "y",
+     "Michael Kayode"
+    ],
+    [
+     "87",
+     "a",
+     "g",
+     "Fábio Carvalho",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560715": {
+   "h": "Newcastle",
+   "a": "Nottingham",
+   "s": [
+    2,
+    2
+   ],
+   "c": [
+    "hsl(161 55% 38%)",
+    "hsl(186 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-30",
+   "st": null,
+   "ev": [
+    [
+     "10",
+     "h",
+     "g",
+     "Harvey Barnes",
+     ""
+    ],
+    [
+     "20",
+     "h",
+     "g",
+     "Harvey Barnes",
+     ""
+    ],
+    [
+     "23",
+     "a",
+     "y",
+     "Liam Delap"
+    ],
+    [
+     "39",
+     "h",
+     "y",
+     "Malick Thiaw"
+    ],
+    [
+     "49",
+     "a",
+     "g",
+     "Liam Delap",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "g",
+     "Morgan Gibbs-White",
+     ""
+    ],
+    [
+     "72",
+     "a",
+     "y",
+     "Nikola Milenkovic"
+    ],
+    [
+     "90+3",
+     "h",
+     "y",
+     "Joelinton"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560717": {
+   "h": "Man United",
+   "a": "Sunderland",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(40 55% 38%)",
+    "hsl(207 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-30",
+   "st": null,
+   "ev": [
+    [
+     "2",
+     "h",
+     "g",
+     "Marcus Rashford",
+     ""
+    ],
+    [
+     "26",
+     "h",
+     "y",
+     "Bryan Mbeumo"
+    ],
+    [
+     "32",
+     "a",
+     "y",
+     "Jocelin Ta Bi"
+    ],
+    [
+     "34",
+     "h",
+     "y",
+     "Luke Shaw"
+    ],
+    [
+     "58",
+     "h",
+     "y",
+     "Andrey Santos"
+    ],
+    [
+     "64",
+     "a",
+     "y",
+     "Luke O'Nien"
+    ],
+    [
+     "67",
+     "h",
+     "g",
+     "Bruno Fernandes",
+     ""
+    ],
+    [
+     "67",
+     "h",
+     "y",
+     "Amad Diallo"
+    ],
+    [
+     "83",
+     "h",
+     "y",
+     "Patrick Dorgu"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560721": {
+   "h": "Crystal Palace",
+   "a": "Bournemouth",
+   "s": [
+    0,
+    2
+   ],
+   "c": [
+    "hsl(9 55% 38%)",
+    "hsl(103 55% 38%)"
+   ],
+   "d": "Premier League · 2026-12-30",
+   "st": null,
+   "ev": [
+    [
+     "5",
+     "a",
+     "y",
+     "James Hill"
+    ],
+    [
+     "13",
+     "h",
+     "y",
+     "Axel Disasi"
+    ],
+    [
+     "26",
+     "h",
+     "y",
+     "Daichi Kamada"
+    ],
+    [
+     "45+4",
+     "a",
+     "y",
+     "Ryan Christie"
+    ],
+    [
+     "72",
+     "a",
+     "g",
+     "David Brooks",
+     ""
+    ],
+    [
+     "90+2",
+     "a",
+     "g",
+     "Justin Kluivert",
+     "pen."
+    ],
+    [
+     "90+3",
+     "h",
+     "y",
+     "Dean Henderson"
+    ],
+    [
+     "90+5",
+     "h",
+     "y",
+     "Chris Richards"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
