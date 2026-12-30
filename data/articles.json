@@ -4523,5 +4523,139 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-c5cb0e1a44",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-30",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T10:10:50.605Z",
+  "tr": {
+   "en": {
+    "t": "Emma Raducanu Prepares For Tennis Comeback Following Seven Months Sidelined By Injury",
+    "p": "The player trusts her physical condition while anticipating some obstacles ahead.",
+    "b": [
+     "Emma Raducanu is getting ready to compete again after missing seven months due to injury. Although the tennis player maintains trust in her physical state during her comeback preparation, she anticipates facing several setbacks in the future as she resumes competitive play."
+    ]
+   },
+   "it": {
+    "t": "Emma Raducanu Prepara Il Rientro Nel Tennis Dopo Sette Mesi Di Infortunio",
+    "p": "La tennista ha fiducia nella propria condizione fisica ma prevede possibili difficolta future.",
+    "b": [
+     "Emma Raducanu si appresta a tornare alle competizioni dopo una pausa di sette mesi causata da un infortunio. La giocatrice ha dichiarato di fidarsi della propria tenuta fisica per questo rientro, pur mettendo in conto che potranno verificarsi alcuni ostacoli lungo il cammino agonistico futuro."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-5de69f3db1",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T10:11:30.500Z",
+  "tr": {
+   "en": {
+    "t": "Tottenham Hotspur Need Striker in January to Sustain Progress",
+    "p": "Phil McNulty states that improvement under Roberto de Zerbi could stall without attacking reinforcements.",
+    "b": [
+     "Phil McNulty, the chief football writer at BBC Sport, reports that Tottenham Hotspur are progressing well under Roberto de Zerbi. Nonetheless, this advancement could halt if the club fails to sign a competent striker during January to solve a noticeable flaw."
+    ]
+   },
+   "it": {
+    "t": "Il Tottenham Hotspur deve prendere un attaccante a gennaio per continuare a crescere",
+    "p": "Secondo Phil McNulty, i progressi con Roberto de Zerbi potrebbero bloccarsi senza rinforzi in attacco.",
+    "b": [
+     "Phil McNulty, capo redattore calcistico di BBC Sport, afferma che il Tottenham Hotspur mostra chiari miglioramenti con Roberto de Zerbi. Tuttavia, questa crescita rischia di arrestarsi se gli Spurs non acquisteranno un attaccante valido nel mese di gennaio per risolvere un evidente difetto."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-f33fbb8db9",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T10:12:44.785Z",
+  "tr": {
+   "en": {
+    "t": "Santos Keeper Diogenes Vinicius da Silva Missing Following Deadly Watercraft Crash",
+    "p": "Three people died during a watercraft incident that occurred eastward of Rio de Janeiro.",
+    "b": [
+     "Santos footballer Diogenes Vinicius da Silva is unaccounted for following a deadly boat crash. The goalkeeper remains missing after a watercraft disaster that occurred eastward of Rio de Janeiro. A total of three people lost their lives in the fatal marine incident, and the Santos player has not been found."
+    ]
+   },
+   "it": {
+    "t": "Il portiere del Santos Diogenes Vinicius da Silva disperso dopo un incidente nautico",
+    "p": "Tre persone sono morte in un sinistro marittimo avvenuto a est di Rio de Janeiro.",
+    "b": [
+     "Il calciatore del Santos Diogenes Vinicius da Silva risulta irreperibile dopo un drammatico incidente in barca. Il portiere è attualmente disperso a seguito del sinistro avvenuto a est di Rio de Janeiro. Tre persone hanno perso la vita nel tragico evento natante, mentre il giocatore del Santos non è ancora stato trovato."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560719",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T10:13:30.838Z",
+  "tr": {
+   "en": {
+    "t": "Tottenham and Brighton Hove Draw in Premier League Match",
+    "p": "Tottenham and Brighton Hove played to a draw on 2026-12-29 in the Premier League.",
+    "b": [
+     "On 2026-12-29, Tottenham faced Brighton Hove in a Premier League match. The fixture ended in a 1-1 draw. Both teams scored one goal during the contest. At half time, the score was already level at 1-1 between home side Tottenham and away side Brighton Hove.",
+     "Neither Tottenham nor Brighton Hove scored additional goals after the half time score of 1-1 was reached. As a result, the Premier League game finished with Tottenham having one goal and Brighton Hove having one goal, leaving the teams tied at full time on that date."
+    ]
+   },
+   "it": {
+    "t": "Tottenham e Brighton Hove pareggiano in Premier League",
+    "p": "Tottenham e Brighton Hove hanno pareggiato per 1-1 nella partita di Premier League.",
+    "b": [
+     "Il 2026-12-29, Tottenham ha affrontato Brighton Hove in una partita di Premier League. L'incontro si è concluso con un pareggio per 1-1. Entrambe le squadre hanno segnato una rete ciascuna durante la gara. Già all'intervallo, la squadra di casa Tottenham e la formazione ospite Brighton Hove erano ferme sul punteggio di 1-1.",
+     "Dopo il risultato di 1-1 registrato alla fine del primo tempo, nessuna delle due formazioni ha segnato ulteriori reti. Di conseguenza, questa partita valida per la Premier League è terminata con un gol per Tottenham e un gol per Brighton Hove, dividendo l'esito finale dell'incontro del 2026-12-29."
+    ]
+   }
+  }
  }
 ]
