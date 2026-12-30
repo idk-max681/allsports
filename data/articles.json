@@ -4690,5 +4690,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-3d426ce858",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T19:20:38.513Z",
+  "tr": {
+   "en": {
+    "t": "Aaron Ramsey Selected to Lead Bristol City",
+    "p": "The Oxford United manager has taken charge of Bristol City.",
+    "b": [
+     "Aaron Ramsey has become the new manager of Bristol City. The Oxford United boss was named head coach for the football team. Bristol City selected Ramsey to take charge as their manager following his work at Oxford United."
+    ]
+   },
+   "it": {
+    "t": "Aaron Ramsey scelto come nuovo allenatore di Bristol City",
+    "p": "Il tecnico di Oxford United assume la guida di Bristol City.",
+    "b": [
+     "Aaron Ramsey è diventato il nuovo manager di Bristol City. Il boss di Oxford United è stato scelto come capo allenatore per la squadra di football. Bristol City ha affidato a Ramsey di Oxford United la posizione di manager del club."
+    ]
+   }
+  }
  }
 ]
