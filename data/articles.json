@@ -4657,5 +4657,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-70a81eb77c",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-30T11:56:09.192Z",
+  "tr": {
+   "en": {
+    "t": "David Moyes Issues Caution To Everton Supporters Following Poor Run",
+    "p": "The manager advised spectators to stay cautious after they showed displeasure with recent results.",
+    "b": [
+     "David Moyes offered a caution to Everton followers, telling them to consider what they ask for. His comments arrived after spectators displayed irritation over the squad's latest disappointing stretch. The manager addressed this unhappiness directly as people voiced concern regarding the club's difficult sequence."
+    ]
+   },
+   "it": {
+    "t": "David Moyes lancia un avvertimento ai tifosi di Everton",
+    "p": "L'allenatore ha invitato alla prudenza dopo le proteste del pubblico per i recenti risultati negativi.",
+    "b": [
+     "David Moyes ha messo in guardia i sostenitori di Everton, dicendo loro di fare attenzione a ciò che desiderano. Il messaggio è arrivato in seguito al malcontento espresso dalla tifoseria per il recente periodo negativo della squadra. Il tecnico ha quindi risposto alle frustrazioni mostrate dal pubblico durante questo momento complicato per il club."
+    ]
+   }
+  }
  }
 ]
