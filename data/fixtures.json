@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29T23:52",
+ "asOf": "2026-12-30T01:26",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -105,6 +105,21 @@
      "2027-01-07T19:45",
      "Napoli",
      "Cagliari"
+    ],
+    [
+     "2027-01-09T14:00",
+     "Monza",
+     "Frosinone"
+    ],
+    [
+     "2027-01-09T17:00",
+     "Roma",
+     "Milan"
+    ],
+    [
+     "2027-01-09T19:45",
+     "Bologna",
+     "Genoa"
     ]
    ]
   },
@@ -213,14 +228,6 @@
      0,
      "Leeds United",
      "fd-560702"
-    ],
-    [
-     "2026-12-21T20:00",
-     "Chelsea",
-     0,
-     2,
-     "Aston Villa",
-     "fd-560701"
     ]
    ],
    "fixtures": [
@@ -362,16 +369,7 @@
    ]
   },
   "laliga": {
-   "results": [
-    [
-     "2026-12-21T20:00",
-     "Athletic",
-     2,
-     1,
-     "Real Betis",
-     "fd-564788"
-    ]
-   ],
+   "results": [],
    "fixtures": [
     [
      "2027-01-02T13:00",
@@ -427,6 +425,21 @@
      "2027-01-08T20:00",
      "Elche",
      "Getafe"
+    ],
+    [
+     "2027-01-09T13:00",
+     "Atleti",
+     "Santander"
+    ],
+    [
+     "2027-01-09T15:15",
+     "Deportivo",
+     "Rayo Vallecano"
+    ],
+    [
+     "2027-01-09T20:00",
+     "Real Madrid",
+     "Levante"
     ]
    ]
   },
@@ -437,6 +450,36 @@
      "2027-01-08T19:30",
      "Dortmund",
      "Mainz"
+    ],
+    [
+     "2027-01-09T14:30",
+     "Stuttgart",
+     "Augsburg"
+    ],
+    [
+     "2027-01-09T14:30",
+     "1. FC Köln",
+     "Freiburg"
+    ],
+    [
+     "2027-01-09T14:30",
+     "Frankfurt",
+     "Schalke"
+    ],
+    [
+     "2027-01-09T14:30",
+     "Hoffenheim",
+     "Elversberg"
+    ],
+    [
+     "2027-01-09T14:30",
+     "SC Paderborn",
+     "RB Leipzig"
+    ],
+    [
+     "2027-01-09T17:30",
+     "M'gladbach",
+     "Bayern"
     ]
    ]
   },
