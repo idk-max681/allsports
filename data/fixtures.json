@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T20:05",
+ "asOf": "2026-12-30T20:59",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -231,16 +231,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2026-12-30T20:15",
-     "Aston Villa",
-     "Liverpool"
-    ],
-    [
-     "2026-12-30T20:15",
-     "Ipswich Town",
-     "Chelsea"
-    ],
     [
      "2027-01-01T20:00",
      "Leeds United",
