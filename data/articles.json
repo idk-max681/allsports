@@ -5279,5 +5279,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-99e7e420c3",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-30",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T18:04:16.817Z",
+  "tr": {
+   "en": {
+    "t": "Professor Hannah Fry Unpacks the Psychology Behind The Traitors",
+    "p": "A backstage investigation explores the scientific reasons behind dramatic deceptions.",
+    "b": [
+     "Working behind the scenes on The Traitors, Professor Hannah Fry uncovers the science shaping each unexpected development. Her examination highlights the underlying psychology that propels dramatic curveballs, explaining the forces at work whenever contestants face startling twists or sudden acts of betrayal."
+    ]
+   },
+   "it": {
+    "t": "La professoressa Hannah Fry analizza la psicologia di The Traitors",
+    "p": "Un percorso dietro le quinte evidenzia i principi scientifici legati ai tradimenti.",
+    "b": [
+     "Lavorando dietro le quinte di The Traitors, la professoressa Hannah Fry illustra i meccanismi scientifici che guidano ogni sviluppo inatteso. L'analisi approfondisce i processi psicologici nascosti responsabili dei continui colpi di scena, spiegando che cosa muove le svolte drammatiche e gli inganni osservati lungo il percorso."
+    ]
+   }
+  }
  }
 ]
