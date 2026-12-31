@@ -5246,5 +5246,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-eb105e7394",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T13:23:01.935Z",
+  "tr": {
+   "en": {
+    "t": "Mauricio Pochettino's Methods Are Working at Manchester United, Says Kobbie Mainoo",
+    "p": "The process required ten matches before the team found its rhythm under the head coach.",
+    "b": [
+     "Kobbie Mainoo believes Manchester United have successfully adapted to Mauricio Pochettino. While the adjustment took ten matches, Mainoo feels the squad has now connected with the head coach's ideas. The team has found its rhythm under Pochettino's guidance after that opening run of games."
+    ]
+   },
+   "it": {
+    "t": "Il Manchester United Ha Recepito i Metodi di Mauricio Pochettino, Afferma Kobbie Mainoo",
+    "p": "Ci sono volute dieci partite affinché il lavoro dell'allenatore desse i risultati attesi.",
+    "b": [
+     "Secondo Kobbie Mainoo, il Manchester United ha finalmente trovato la giusta intesa con Mauricio Pochettino. Sono servite dieci partite prima che la squadra assimilasse i metodi del capo allenatore. Mainoo ritiene tuttavia che il gruppo sia ora perfettamente sintonizzato con le indicazioni del tecnico dopo questa prima fase."
+    ]
+   }
+  }
  }
 ]
