@@ -1,0 +1,4 @@
+{"scorers":[
+ {"player":{"name":"Test Striker One"},"team":{"shortName":"Lazio","name":"SS Lazio"},"playedMatches":15,"goals":12,"assists":3,"penalties":2},
+ {"player":{"name":"Test Striker Two"},"team":{"shortName":"Roma","name":"AS Roma"},"playedMatches":15,"goals":9,"assists":null,"penalties":0},
+ {"player":{"name":"Test Striker Three"},"team":{"shortName":"Inter","name":"Inter"},"playedMatches":14,"goals":8,"assists":4,"penalties":1}]}

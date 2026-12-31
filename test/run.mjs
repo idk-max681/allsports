@@ -8,7 +8,9 @@ import { build } from '../scripts/build.mjs';
 
 // The tests start from a fixed snapshot (test/baseline), never from the live data/ folder, so they do not break when real runs add articles.
 const copy = () => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'allsports-')); for (const f of fs.readdirSync('test/baseline')) fs.copyFileSync(path.join('test/baseline', f), path.join(d, f)); return d; };
-const run = (dir, env = {}) => spawnSync('node', ['scripts/update.mjs', '--mock'], { env: { ...process.env, DATA_DIR: dir, GITHUB_STEP_SUMMARY: '', ...env }, encoding: 'utf8' });
+const cfgFile = (over) => { const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'cfg-')), 'config.json'); fs.writeFileSync(f, JSON.stringify({ ...JSON.parse(fs.readFileSync('config/config.json', 'utf8')), ...over })); return f; };
+const NOANA = cfgFile({ analysis: false });  // the main sequence below is about match reports, round-ups, previews and briefs
+const run = (dir, env = {}, args = [], config = NOANA) => spawnSync('node', ['scripts/update.mjs', '--mock', ...args], { env: { ...process.env, DATA_DIR: dir, CONFIG: config, GITHUB_STEP_SUMMARY: '', ...env }, encoding: 'utf8' });
 const rd = (d, f) => JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'));
 let n = 0; const ok = (m) => console.log(`PASS ${++n} ${m}`);
 
@@ -17,7 +19,7 @@ const d1 = copy(), before = rd(d1, 'articles.json').length;
 const r1 = run(d1); console.log(r1.stdout.trim().split('\n').map((l) => '   ' + l).join('\n'));
 assert.equal(r1.status, 0, r1.stderr);
 const a1 = rd(d1, 'articles.json');
-assert.equal(a1.length, before + 10); ok('10 new articles (3 match reports, 2 round-ups, 1 preview, 1 Grand Prix, 3 feed briefs)');
+assert.equal(a1.length, before + 11); ok('11 new articles (3 match reports, 2 round-ups, 1 preview, 1 Grand Prix, 4 feed briefs)');
 const fresh = a1.slice(before);
 assert.ok(fresh.every((a) => a.ai && a.tr.en.t && a.tr.it.t && a.tr.it.b.length >= 1 && a.sections.length === 1)); ok('each draft has English + Italian text, AI flag and a section');
 assert.ok(rd(d1, 'tables.json').tables.seriea.startsWith('Lazio 12 3 0|Roma 10 3 2')); ok('Serie A table refreshed from the data feed');
@@ -36,28 +38,35 @@ ok('goals and cards also come from the ESPN scoreboard (team names "AC Milan"/"G
 const nba = a1.find((a) => a.id.startsWith('ru-basketball')); assert.deepEqual([nba.category, nba.sections[0], nba.art, nba.source.name], ['NBA', 'basketball', 'court', 'ESPN']);
 assert.ok(!/Jazz/.test(JSON.stringify(nba.tr)), 'games still in progress are not reported'); ok('NBA round-up created from completed games only');
 const briefs = a1.filter((a) => a.id.startsWith('rss-'));
-assert.equal(briefs.filter((a) => a.sections[0] === 'tennis').length, 2); assert.equal(briefs.filter((a) => a.sections[0] === 'motogp').length, 1);
+assert.equal(briefs.filter((a) => a.sections[0] === 'tennis').length, 3); assert.equal(briefs.filter((a) => a.sections[0] === 'motogp').length, 1);
 assert.ok(briefs.every((a) => /^https:\/\/example\.com\//.test(a.source.url) && a.source.name === 'BBC Sport' && a.tr.en.b.length === 1 && a.tr.it.b.length === 1));
 assert.deepEqual(briefs.find((a) => a.sections[0] === 'motogp').tr.en.t.slice(0, 7), 'MotoGP:'); assert.ok(!briefs.some((a) => /Rally/.test(JSON.stringify(a.tr))));
-ok('feed briefs: 2 tennis (per-run limit of 2), 1 MotoGP (the rally story is filtered out), each linking its source');
+ok('feed briefs: 3 tennis (per-feed limit of 3 per run), 1 MotoGP (the rally story is filtered out), each linking its source');
 const ru = a1.find((a) => a.id === 'ru-seriea-2026-12-12'); assert.equal(ru.tr.en.b.length, 3); assert.ok(a1.some((a) => a.id.startsWith('pv-seriea')));
 ok('league round-up (3 paragraphs) and preview of the coming matches are written');
-const r1a = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 11); assert.equal((r1a.stdout.match(/DRAFT/g) || []).length, 1); assert.match(r1a.stdout, /DRAFT rss-/);
-ok('the next run picks up only the tennis story that exceeded the per-run limit');
-const r1b = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 11); assert.doesNotMatch(r1b.stdout, /DRAFT|UPDATED/); ok('the run after that adds nothing (no duplicates, round-ups not rewritten)');
+const r1a = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 12); assert.equal((r1a.stdout.match(/DRAFT/g) || []).length, 1); assert.match(r1a.stdout, /DRAFT rss-/);
+ok('the next run picks up only the tennis story that exceeded the per-feed limit');
+const r1b = run(d1); assert.equal(rd(d1, 'articles.json').length, before + 12); assert.doesNotMatch(r1b.stdout, /DRAFT|UPDATED/); ok('the run after that adds nothing (no duplicates, round-ups not rewritten)');
 { const arts = rd(d1, 'articles.json'); arts.find((a) => a.id === 'ru-seriea-2026-12-12').sig = 1; fs.writeFileSync(path.join(d1, 'articles.json'), JSON.stringify(arts));
-  const r1c = run(d1); assert.match(r1c.stdout, /UPDATED ru-seriea-2026-12-12/); assert.equal(rd(d1, 'articles.json').length, before + 11); }
+  const r1c = run(d1); assert.match(r1c.stdout, /UPDATED ru-seriea-2026-12-12/); assert.equal(rd(d1, 'articles.json').length, before + 12); }
 ok('a round-up is rewritten in place (not duplicated) when more results arrive');
 
 // 2) a writer that invents a number must be rejected
 const d2 = copy(), r2 = run(d2, { MOCK_BAD: '1' });
 assert.equal(rd(d2, 'articles.json').length, before); assert.match(r2.stdout, /REJECTED .*numbers not in the facts: 99999/); ok('invented number is rejected, nothing is added');
 
+// 2b) weekly analysis from our own numbers (title race, relegation fight, top scorers), only one league here
+const d4 = copy(), r4 = run(d4, {}, ['--only=SA'], cfgFile({ analysis: true })); const a4 = rd(d4, 'articles.json').filter((a) => /^(race|drop|top)-seriea-/.test(a.id));
+assert.equal(a4.length, 3, r4.stdout); const top = a4.find((a) => a.id.startsWith('top-')), race = a4.find((a) => a.id.startsWith('race-'));
+assert.match(top.tr.en.b[0], /Test Striker One \(Lazio\) 12 goals, 3 assists in 15 games/); assert.match(race.tr.en.b[0], /1\. Lazio 39 points from 15 games \(12 wins, 3 draws, 0 defeats\), 0 behind the leader/); assert.match(race.tr.en.b[0], /2\. Roma 33 points.*6 behind the leader/);
+assert.ok(a4.every((a) => a.sections[0] === 'seriea' && a.tr.it.b.length === 3)); ok('weekly analysis: title race, relegation fight and top scorers, built from the table and scorers data');
+const r4b = run(d4, {}, ['--only=SA'], cfgFile({ analysis: true })); assert.equal(rd(d4, 'articles.json').filter((a) => /^(race|drop|top)-seriea-/.test(a.id)).length, 3); ok('the analysis is written once per week, not every hour');
+
 // 3) build the site from the updated data
 const out = fs.mkdtempSync(path.join(os.tmpdir(), 'site-'));
 const res = build({ articles: a1, tables: rd(d1, 'tables.json'), live, fixtures: fx, home: { mode: 'auto' }, out });
 const html = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
-assert.equal(res.articles, before + 10);
+assert.equal(res.articles, before + 11);
 assert.ok(html.includes('Lazio 3-1 Napoli in Serie A') && html.includes('Australian Grand Prix: Test Driver One wins')); ok('site contains the new English articles');
 assert.ok(html.includes('vince Test Driver One')); ok('site contains the Italian versions');
 console.log(`\nAll ${n} checks passed. Site written to ${out}`);

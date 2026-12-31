@@ -3,8 +3,7 @@
     "en",
     "it"
   ],
-  "maxArticlesPerRun": 12,
-  "geminiModel": "gemini-3.8-flash",
+  "maxArticlesPerRun": 20,
   "footballDataDelayMs": 7000,
   "competitions": [
     {
@@ -83,7 +82,7 @@
       "category": "Tennis",
       "art": "tennis",
       "bg": "#2F4A0C",
-      "perRun": 2
+      "perRun": 3
     },
     {
       "id": "bbc-f1",
@@ -93,7 +92,7 @@
       "category": "Formula 1",
       "art": "car",
       "bg": "#7A2A0B",
-      "perRun": 2
+      "perRun": 3
     },
     {
       "id": "bbc-motogp",
@@ -104,7 +103,7 @@
       "category": "MotoGP",
       "art": "bike",
       "bg": "#43207A",
-      "perRun": 2
+      "perRun": 3
     },
     {
       "id": "bbc-basketball",
@@ -114,7 +113,7 @@
       "category": "Basketball",
       "art": "court",
       "bg": "#7A3A0B",
-      "perRun": 2
+      "perRun": 3
     },
     {
       "id": "bbc-football",
@@ -124,7 +123,82 @@
       "category": "Football",
       "art": "stadium",
       "bg": "#0F5B3E",
-      "perRun": 2
+      "perRun": 3
+    },
+    {
+      "id": "gdn-transfers",
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/rss",
+      "filter": "transfer|signs?\\b|signing|loan|bid\\b|deal|contract|move to|joins|agree",
+      "section": "transfers",
+      "category": "Transfers",
+      "art": "stadium",
+      "bg": "#0F3A5B",
+      "perRun": 4
+    },
+    {
+      "id": "bbc-transfers",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "filter": "transfer|signs?\\b|signing|loan|bid\\b|gossip|joins|agree",
+      "section": "transfers",
+      "category": "Transfers",
+      "art": "stadium",
+      "bg": "#0F3A5B",
+      "perRun": 4
+    },
+    {
+      "id": "gdn-tennis",
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/sport/tennis/rss",
+      "section": "tennis",
+      "category": "Tennis",
+      "art": "tennis",
+      "bg": "#2F4A0C",
+      "perRun": 3
+    },
+    {
+      "id": "gdn-f1",
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/sport/formulaone/rss",
+      "section": "f1",
+      "category": "Formula 1",
+      "art": "car",
+      "bg": "#7A2A0B",
+      "perRun": 3
+    },
+    {
+      "id": "gdn-nba",
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/sport/nba/rss",
+      "section": "basketball",
+      "category": "NBA",
+      "art": "court",
+      "bg": "#7A3A0B",
+      "perRun": 3
+    },
+    {
+      "id": "gdn-football",
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/rss",
+      "section": "football",
+      "category": "Football",
+      "art": "stadium",
+      "bg": "#0F5B3E",
+      "perRun": 3
     }
-  ]
+  ],
+  "analysis": true,
+  "llm": {
+    "provider": "auto"
+  },
+  "perRunByType": {
+    "roundup": 7,
+    "preview": 3,
+    "match": 3,
+    "brief": 8,
+    "analysis": 3,
+    "f1": 1
+  },
+  "geminiModel": "gemini-3.8-flash"
 }

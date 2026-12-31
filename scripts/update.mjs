@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { getJSON, getText, parseRss, sleep, MOCK, writeArticle, validateArticleText, espnBoard, sameTeam, espnToEvents } from './lib.mjs';
+import { getJSON, getText, parseRss, sleep, MOCK, writeArticle, validateArticleText, llmDelay, espnBoard, sameTeam, espnToEvents } from './lib.mjs';
 
 const DIR = process.env.DATA_DIR || 'data';
 const cfg = JSON.parse(fs.readFileSync(process.env.CONFIG || 'config/config.json', 'utf8'));
@@ -23,6 +23,10 @@ const fdHeaders = { 'X-Auth-Token': process.env.FOOTBALL_DATA_KEY || '' };
 const log = [];
 const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
 const color = (s) => `hsl(${hue(s)} 55% 38%)`;
+const tabRows = (sec) => (tables.tables[sec] || '').split('|').filter(Boolean).map((x, i) => { const q = x.split(' '), l = +q.pop(), d = +q.pop(), w = +q.pop(); return { pos: i + 1, team: q.join(' '), played: w + d + l, won: w, drawn: d, lost: l, pts: 3 * w + d }; });
+const ctx = (sec, name) => tabRows(sec).find((r) => r.team === name || sameTeam(r.team, name)) || undefined; // table line of a team (position, points...)
+const weekKey = (d) => { const t = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())); const n = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - n); const y0 = Date.UTC(t.getUTCFullYear(), 0, 1); return `${t.getUTCFullYear()}-W${String(Math.ceil(((t - y0) / 864e5 + 1) / 7)).padStart(2, '0')}`; };
+const wk = weekKey(now);
 
 const candidates = [], finished = [];
 for (const c of comps) {
@@ -41,8 +45,8 @@ for (const c of comps) {
       if (hg == null || ag == null) continue;
       box.results.push([utc(x.utcDate), nm(x.homeTeam), hg, ag, nm(x.awayTeam)]); (box.src ||= []).push(x);
       if (!MOCK && x.utcDate.slice(0, 10) < from) continue; // only the last 2 days become article candidates (the test data has fixed dates)
-      const f = { type: 'match', id: `fd-${x.id}`, competition: c.name, section: c.section, date: x.utcDate.slice(0, 10), home: nm(x.homeTeam), away: nm(x.awayTeam), homeGoals: hg, awayGoals: ag, halfTime: x.score?.halfTime };
-      finished.push(f); if (!have.has(f.id)) candidates.push({ facts: f, score: hg + ag });
+      const f = { type: 'match', id: `fd-${x.id}`, competition: c.name, section: c.section, date: x.utcDate.slice(0, 10), home: nm(x.homeTeam), away: nm(x.awayTeam), homeGoals: hg, awayGoals: ag, halfTime: x.score?.halfTime, homeTable: ctx(c.section, nm(x.homeTeam)), awayTable: ctx(c.section, nm(x.awayTeam)) };
+      finished.push(f); if (!have.has(f.id)) candidates.push({ facts: f, score: 300 + hg + ag });
     }
     if (!MOCK) await sleep(cfg.footballDataDelayMs);
     const u = await getJSON(`${FD}/competitions/${c.code}/matches?status=SCHEDULED,TIMED&dateFrom=${to}&dateTo=${to10}`, { headers: fdHeaders, fixture: `fd-fixtures-${c.code}` });
@@ -54,7 +58,7 @@ if (cfg.f1 && !only.length) {
   try {
     const j = await getJSON('https://api.jolpi.ca/ergast/f1/current/last/results.json', { fixture: 'f1-last' });
     const r = j.MRData?.RaceTable?.Races?.[0];
-    if (r && !have.has(`f1-${r.season}-${r.round}`)) candidates.push({ score: 100, facts: { type: 'f1', id: `f1-${r.season}-${r.round}`, season: r.season, round: r.round, raceName: r.raceName, circuit: r.Circuit?.circuitName, date: r.date,
+    if (r && !have.has(`f1-${r.season}-${r.round}`)) candidates.push({ score: 250, facts: { type: 'f1', id: `f1-${r.season}-${r.round}`, season: r.season, round: r.round, raceName: r.raceName, circuit: r.Circuit?.circuitName, date: r.date,
       results: r.Results.slice(0, 10).map((x) => ({ position: x.position, driver: `${x.Driver.givenName} ${x.Driver.familyName}`, team: x.Constructor.name, time: x.Time?.time || x.status })) } });
   } catch (e) { log.push(`WARNING F1: ${e.message}`); }
 }
@@ -132,7 +136,26 @@ for (const [sec, box] of Object.entries(fxNew)) {
   const soon = [...box.fixtures].sort((p, q) => (p[0] < q[0] ? -1 : 1)).filter((f) => MOCK || f[0].slice(0, 10) <= to3).slice(0, 8);
   if (cfg.previews !== false && soon.length >= 2) {
     candidates.push({ score: 200, meta: { section: sec, category: compName(sec) }, facts: { type: 'preview', id: `pv-${sec}-${soon[0][0].slice(0, 10)}`, competition: compName(sec), section: sec, date: to,
-      fixtures: soon.map((f) => ({ date: f[0].slice(0, 10), home: f[1], away: f[2] })), standings: topTable(sec, 3) } });
+      fixtures: soon.map((f) => ({ date: f[0].slice(0, 10), home: f[1], away: f[2], homePos: ctx(sec, f[1])?.pos, awayPos: ctx(sec, f[2])?.pos })), standings: topTable(sec, 3) } });
+  }
+}
+// ---- weekly analysis written from our own numbers: title race, relegation fight, top scorers (once per league and week)
+if (cfg.analysis !== false) {
+  for (const c of comps.filter((x) => x.table)) {
+    const rows = tabRows(c.section); if (rows.length < 6) continue;
+    const lines = (list) => list.map((r) => `${r.pos}. ${r.team} ${r.pts} points from ${r.played} games (${r.won} wins, ${r.drawn} draws, ${r.lost} defeats)`);
+    const top = rows.slice(0, 6).map((r) => ({ ...r, gapToLeader: rows[0].pts - r.pts })), bottom = rows.slice(-5);
+    const recentOf = (team) => (fxNew[c.section]?.results || []).filter((r) => r[1] === team || r[4] === team).slice(0, 3).map((r) => `${r[1]} ${r[2]}-${r[3]} ${r[4]}`);
+    candidates.push({ score: 80, meta: { section: c.section, category: c.name }, facts: { type: 'analysis', kind: 'title race', id: `race-${c.section}-${wk}`, competition: c.name, section: c.section, date: to, lines: lines(top.slice(0, 5)).map((l, i) => `${l}, ${top[i].gapToLeader} behind the leader`), standings: top, recentResultsOfTheTopTwo: [...recentOf(top[0].team), ...recentOf(top[1].team)] } });
+    candidates.push({ score: 70, meta: { section: c.section, category: c.name }, facts: { type: 'analysis', kind: 'relegation fight', id: `drop-${c.section}-${wk}`, competition: c.name, section: c.section, date: to, lines: lines(bottom), standings: bottom, pointsBetweenLastAndFifthFromBottom: bottom[4].pts - bottom[0].pts } });
+    if (!have.has(`top-${c.section}-${wk}`)) {
+      try {
+        const sc = await getJSON(`${FD}/competitions/${c.code}/scorers?limit=10`, { headers: fdHeaders, fixture: `fd-scorers-${c.code}` });
+        if (!MOCK) await sleep(cfg.footballDataDelayMs);
+        const list = (sc.scorers || []).slice(0, 8).map((s, i) => ({ pos: i + 1, player: s.player?.name, team: s.team?.shortName || s.team?.name, goals: s.goals, assists: s.assists ?? undefined, penalties: s.penalties ?? undefined, games: s.playedMatches }));
+        if (list.length >= 3) candidates.push({ score: 90, meta: { section: c.section, category: c.name }, facts: { type: 'analysis', kind: 'top scorers', id: `top-${c.section}-${wk}`, competition: c.name, section: c.section, date: to, lines: list.map((s) => `${s.pos}. ${s.player} (${s.team}) ${s.goals} goals${s.assists != null ? `, ${s.assists} assists` : ''} in ${s.games} games`), scorers: list } });
+      } catch (e) { log.push(`WARNING scorers ${c.name}: ${e.message}`); }
+    }
   }
 }
 for (const x of cfg.espn?.enabled ? cfg.espn.extraSports || [] : []) { // other sports from ESPN's public scoreboard (unofficial)
@@ -170,9 +193,11 @@ for (const fd of cfg.feeds || []) {
 
 // ---- write the articles (most interesting first, limited per run to stay inside the free quota)
 let added = 0, attempts = 0;
+const quota = { roundup: 7, preview: 3, match: 3, brief: 8, analysis: 3, f1: 1, ...cfg.perRunByType }, usedBy = {}; // so that one kind of article cannot take all the places of a run
 for (const c of candidates.sort((p, q) => q.score - p.score)) {
   const f = c.facts, ex = articles.find((a) => a.id === f.id), m = c.meta || {}, f1 = f.type === 'f1';
   if (ex && (!c.upsert || ex.sig === c.sig)) continue;          // already written (round-ups are rewritten only when more results arrive)
+  if ((usedBy[f.type] || 0) >= (quota[f.type] ?? 99)) continue;
   if (added >= cfg.maxArticlesPerRun || attempts >= cfg.maxArticlesPerRun * 2) break; // never hammer the API
   attempts++;
   try {
@@ -182,8 +207,8 @@ for (const c of candidates.sort((p, q) => q.score - p.score)) {
     const rec = { id: f.id, sections: [m.section || (f1 ? 'f1' : f.section)], category: m.category || (f1 ? 'Formula 1' : f.competition), date: f.date, art: m.art || (f1 ? 'car' : 'stadium'), bg: m.bg || (f1 ? '#7A2A0B' : '#0F5B3E'), ai: true,
       source: m.source || (f1 ? { name: 'Jolpica F1 API', url: 'https://api.jolpi.ca' } : { name: 'football-data.org', url: 'https://www.football-data.org' }), extraSources: [], generated: new Date().toISOString(), sig: c.sig, tr };
     if (ex) Object.assign(ex, rec); else articles.push(rec);
-    log.push(`${ex ? 'UPDATED' : 'DRAFT'} ${f.id}`); added++;
-    if (!MOCK) await sleep(6000); // stay under free-tier requests per minute
+    log.push(`${ex ? 'UPDATED' : 'DRAFT'} ${f.id}`); added++; usedBy[f.type] = (usedBy[f.type] || 0) + 1;
+    if (!MOCK) await sleep(llmDelay(cfg)); // stay under the requests-per-minute limit of the plan in use
   } catch (e) {
     log.push(`WARNING ${f.id}: ${e.message}`);
     if ([401, 403, 404, 429].includes(e.status)) { log.push(`STOP: ${e.status === 429 ? 'free quota reached, try again later' : 'check GEMINI_API_KEY and "geminiModel" in config/config.json'}`); break; }

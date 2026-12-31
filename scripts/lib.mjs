@@ -63,24 +63,27 @@ export function validateArticleText(a, facts) {
   return errs;
 }
 
-const SHAPE = { brief: 'exactly 1 paragraph of 30-60 words (a short news brief). Rewrite the headline and summary completely in your own words; never repeat 6 words in a row from them and add nothing that is not in them',
-  match: 'exactly 2 paragraphs of 35-60 words', f1: 'exactly 2 paragraphs of 35-60 words',
-  roundup: 'exactly 3 paragraphs of 40-70 words: first the results, then the league table, then what comes next (only if it is in the facts)',
-  preview: 'exactly 2 paragraphs of 35-60 words about the coming matches (mention dates, never times)' };
-const PROMPT = (facts, langs) => `You are a careful sports news writer for the site AllSports.
-Write ONE short news article using ONLY the facts in the JSON below.
-Rules:
-- Do not add any name, number, date, cause, opinion or quote that is not in the facts.
-- Neutral tone, plain words. Title up to 14 words. "subtitle" is one sentence. "body" has ${SHAPE[facts.type] || SHAPE.match}.
-- Do not copy sentences from any source; write in your own words.
-- Write the article in these languages: ${langs.map((l) => `${l} (${LANGNAME[l]})`).join(', ')}. Keep names of people, teams and places unchanged.
+const SHAPE = {
+  brief: 'exactly 1 paragraph of 30-60 words (a short news brief). Rewrite the headline and summary completely in your own words; never repeat 6 words in a row from them and add nothing that is not in them',
+  match: 'between 2 and 3 paragraphs of 40-80 words: what happened in the match, then where the result leaves both teams (use the table context only if it is in the facts), then a neutral closing sentence without new facts',
+  f1: 'between 2 and 3 paragraphs of 40-80 words: the winner and the podium, the rest of the top ten, and a neutral closing sentence',
+  roundup: 'exactly 3 paragraphs of 50-90 words: the results (group them: biggest wins, draws, surprises if the facts allow), then the league table, then what comes next only if it is in the facts',
+  preview: 'between 2 and 3 paragraphs of 40-80 words about the coming matches (mention dates, never times; use the table positions if they are in the facts)',
+  analysis: 'exactly 3 paragraphs of 50-90 words: the picture, the numbers that explain it, and a neutral closing sentence; every number must come from the facts' };
+const PROMPT = (facts, langs) => `You are a sports journalist writing for the site AllSports. Write ONE news article using ONLY the facts in the JSON below.
+Style: clear, lively and neutral. Lead with the most important fact. Vary sentence length. No clichés, no filler, no exclamation marks, never address the reader.
+Hard rules:
+- Never add a name, number, date, cause, opinion or quote that is not in the facts. If the facts are thin, write less instead of inventing.
+- Do not copy sentences from any source: write in your own words.
+- The title has up to 14 words and tells the news. "subtitle" is one sentence that adds something the title does not say. "body" has ${SHAPE[facts.type] || SHAPE.match}.
+- Write the article in these languages: ${langs.map((l) => `${l} (${LANGNAME[l]})`).join(', ')}. Keep names of people, teams and places unchanged. Each language must read as if it was written natively, not translated word by word.
 - Answer with JSON only, in this exact shape: {${langs.map((l) => `"${l}":{"title":"","subtitle":"","body":["",""]}`).join(',')}}
 FACTS:
 ${JSON.stringify(facts)}`;
 
-let MODEL = null; // model found automatically when the configured one is no longer available
 const apiErr = (msg, status) => Object.assign(new Error(msg), { status });
 const GEM = 'https://generativelanguage.googleapis.com/v1beta';
+let MODEL = null; // Gemini model found automatically when the configured one is no longer available
 
 /** Pick the newest "flash" model that can generate text (stable ones first). */
 export function pickFlash(names) {
@@ -96,24 +99,71 @@ async function listModels(key) {
   const j = await r.json();
   return (j.models || []).filter((m) => (m.supportedGenerationMethods || []).includes('generateContent')).map((m) => m.name.replace(/^models\//, ''));
 }
-const callGemini = (model, key, prompt) => fetch(`${GEM}/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.3, responseMimeType: 'application/json' } }) });
 
-/** Ask Gemini to write the article (or, in mock mode, write it from the facts without any network). */
+/** Which AI writes the articles: "auto" uses whichever key is present (Meta Muse, then Claude, then Gemini). */
+export function resolveLLM(cfg) {
+  const l = cfg.llm || {};
+  let p = l.provider || 'auto';
+  if (p === 'auto') p = process.env.MODEL_API_KEY ? 'meta' : process.env.ANTHROPIC_API_KEY ? 'anthropic' : 'gemini';
+  const base = {
+    meta: { kind: 'openai', baseUrl: 'https://api.meta.ai/v1', model: 'muse-spark-1.3', keyEnv: 'MODEL_API_KEY', delayMs: 1500 },
+    anthropic: { kind: 'anthropic', baseUrl: 'https://api.anthropic.com/v1', model: 'claude-sonnet-5-6', keyEnv: 'ANTHROPIC_API_KEY', delayMs: 1500 },
+    openai: { kind: 'openai', baseUrl: 'https://api.openai.com/v1', model: '', keyEnv: 'OPENAI_API_KEY', delayMs: 1500 },
+    gemini: { kind: 'gemini', model: cfg.geminiModel || 'gemini-3.8-flash', keyEnv: 'GEMINI_API_KEY', delayMs: 6000 }
+  }[p];
+  if (!base) throw new Error(`Unknown AI provider "${p}" in config/config.json (use auto, meta, anthropic, openai or gemini)`);
+  return { provider: p, ...base, ...(l[p] || {}) };
+}
+/** Pause between two requests (the free Gemini plan allows few requests per minute). */
+export const llmDelay = (cfg) => { try { return resolveLLM(cfg).delayMs; } catch { return 1500; } };
+
+/** Reads the JSON object out of a model answer, also when it is wrapped in ``` fences or has text around it. */
+export function parseJsonLoose(t) {
+  const x = String(t ?? '').replace(/```(?:json)?/gi, '');
+  const i = x.indexOf('{'), j = x.lastIndexOf('}');
+  if (i < 0 || j < i) throw new Error('the AI answer has no JSON');
+  return JSON.parse(x.slice(i, j + 1));
+}
+
+async function askLLM(llm, prompt) {
+  const key = process.env[llm.keyEnv];
+  if (!key) throw apiErr(`${llm.keyEnv} is missing (add it in Settings > Secrets > Actions)`, 401);
+  let r;
+  if (llm.kind === 'openai') {
+    r = await fetch(`${llm.baseUrl}/chat/completions`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
+      body: JSON.stringify({ model: llm.model, max_tokens: llm.maxTokens || 8000, messages: [{ role: 'user', content: prompt }] }) });
+    if (!r.ok) throw apiErr(`${llm.provider} ${r.status}: ${(await r.text()).slice(0, 160).replace(/\s+/g, ' ')}`, r.status);
+    const j = await r.json(); return j.choices?.[0]?.message?.content;
+  }
+  if (llm.kind === 'anthropic') {
+    r = await fetch(`${llm.baseUrl}/messages`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+      body: JSON.stringify({ model: llm.model, max_tokens: llm.maxTokens || 4096, messages: [{ role: 'user', content: prompt }] }) });
+    if (!r.ok) throw apiErr(`${llm.provider} ${r.status}: ${(await r.text()).slice(0, 160).replace(/\s+/g, ' ')}`, r.status);
+    const j = await r.json(); return (j.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
+  }
+  // Gemini
+  const call = (model) => fetch(`${GEM}/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
+    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.3, responseMimeType: 'application/json' } }) });
+  r = await call(process.env.GEMINI_MODEL || MODEL || llm.model);
+  if (r.status === 404 && !MODEL) { // the configured model was retired: find the current one once and retry
+    const m = pickFlash(await listModels(key));
+    if (m) { console.log(`Model ${llm.model} is not available. Using ${m} instead (set the model in config/config.json to keep it).`); MODEL = m; r = await call(m); }
+  }
+  if (!r.ok) throw apiErr(`Gemini ${r.status}: ${(await r.text()).slice(0, 160).replace(/\s+/g, ' ')}`, r.status);
+  const j = await r.json(); return j.candidates?.[0]?.content?.parts?.[0]?.text;
+}
+
+let announced = false;
+/** Ask the AI to write the article (or, in mock mode, write it from the facts without any network). */
 export async function writeArticle(facts, langs, cfg) {
   let raw;
   if (MOCK) raw = mockWrite(facts, langs);
   else {
-    const key = process.env.GEMINI_API_KEY;
-    if (!key) throw apiErr('GEMINI_API_KEY is missing', 401);
+    const llm = resolveLLM(cfg);
+    if (!announced) { console.log(`AI: ${llm.provider} / ${llm.model}`); announced = true; }
     const prompt = PROMPT(facts, langs);
-    let r = await callGemini(process.env.GEMINI_MODEL || MODEL || cfg.geminiModel, key, prompt);
-    if (r.status === 404 && !MODEL) { // the configured model was retired: find the current one once and retry
-      const m = pickFlash(await listModels(key));
-      if (m) { console.log(`Model ${cfg.geminiModel} is not available. Using ${m} instead (set "geminiModel" in config/config.json to keep it).`); MODEL = m; r = await callGemini(m, key, prompt); }
-    }
-    if (!r.ok) throw apiErr(`Gemini ${r.status}: ${(await r.text()).slice(0, 160).replace(/\s+/g, ' ')}`, r.status);
-    const j = await r.json();
-    raw = JSON.parse(j.candidates?.[0]?.content?.parts?.[0]?.text ?? 'null');
+    try { raw = parseJsonLoose(await askLLM(llm, prompt)); }
+    catch (e) { if (e.status || !/JSON|Unexpected|position/.test(e.message)) throw e; raw = parseJsonLoose(await askLLM(llm, prompt)); } // one retry when the answer was not valid JSON
   }
   const out = {};
   for (const l of langs) { const v = raw?.[l]; out[l] = v && { t: v.title, p: v.subtitle, b: v.body }; }
@@ -129,6 +179,12 @@ function mockWrite(f, langs) {
       body: [`${f.home} played ${f.away} in ${f.competition} on ${f.date}. The final score was ${f.homeGoals}-${f.awayGoals}, according to the match data used for this report.${bad}`, `This is an automatic summary based only on the final score. More details will be added when the data provider publishes them.`] };
     it = { title: `${res} in ${f.competition}`, subtitle: `${f.home} e ${f.away} si sono affrontate in ${f.competition} il ${f.date}.`,
       body: [`${f.home} ha giocato contro ${f.away} in ${f.competition} il ${f.date}. Il risultato finale è stato ${f.homeGoals}-${f.awayGoals}, secondo i dati della partita usati per questo resoconto.${bad}`, `Questo è un riassunto automatico basato solo sul risultato finale. Altri dettagli saranno aggiunti quando il fornitore dei dati li pubblicherà.`] };
+  } else if (f.type === 'analysis') {
+    const list = f.lines.join('; ');
+    en = { title: `${f.competition}: ${f.kind}`, subtitle: `A look at the numbers behind the ${f.kind} in ${f.competition}.`,
+      body: [`This is the picture in ${f.competition}: ${list}.${bad}`, `The figures come from the latest data published by the provider and are updated every week.`, `This is an automatic analysis based only on those figures.`] };
+    it = { title: `${f.competition}: ${f.kind}`, subtitle: `Uno sguardo ai numeri di ${f.competition}.`,
+      body: [`Questo è il quadro in ${f.competition}: ${list}.${bad}`, `I numeri arrivano dagli ultimi dati pubblicati dal fornitore e vengono aggiornati ogni settimana.`, `Questa è un’analisi automatica basata solo su quei numeri.`] };
   } else if (f.type === 'brief') {
     const w = f.headline.split(/\s+/).slice(0, 4).join(' ');
     en = { title: `${f.sport}: ${w}`, subtitle: `A short ${f.sport} brief based on a report by ${f.source}.`, body: [`${f.source} reported on ${f.date} about this ${f.sport} story.${bad} The original report has the full details, so please read it on the source site.`] };
