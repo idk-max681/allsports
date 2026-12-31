@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T23:52",
+ "asOf": "2026-12-31T01:23",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -120,6 +120,31 @@
      "2027-01-09T19:45",
      "Bologna",
      "Genoa"
+    ],
+    [
+     "2027-01-10T11:30",
+     "Como 1907",
+     "Lazio"
+    ],
+    [
+     "2027-01-10T14:00",
+     "Fiorentina",
+     "Lecce"
+    ],
+    [
+     "2027-01-10T14:00",
+     "Parma",
+     "Venezia FC"
+    ],
+    [
+     "2027-01-10T17:00",
+     "Torino",
+     "Atalanta"
+    ],
+    [
+     "2027-01-10T19:45",
+     "Inter",
+     "Juventus"
     ]
    ]
   },
@@ -461,6 +486,31 @@
      "2027-01-09T20:00",
      "Real Madrid",
      "Levante"
+    ],
+    [
+     "2027-01-10T13:00",
+     "Alavés",
+     "Real Sociedad"
+    ],
+    [
+     "2027-01-10T15:15",
+     "Espanyol",
+     "Real Betis"
+    ],
+    [
+     "2027-01-10T15:15",
+     "Valencia",
+     "Málaga"
+    ],
+    [
+     "2027-01-10T17:30",
+     "Athletic",
+     "Villarreal"
+    ],
+    [
+     "2027-01-10T20:00",
+     "Osasuna",
+     "Barça"
     ]
    ]
   },
@@ -501,6 +551,16 @@
      "2027-01-09T17:30",
      "M'gladbach",
      "Bayern"
+    ],
+    [
+     "2027-01-10T14:30",
+     "Bremen",
+     "Union Berlin"
+    ],
+    [
+     "2027-01-10T16:30",
+     "HSV",
+     "Leverkusen"
     ]
    ]
   },
