@@ -5213,5 +5213,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-3714759340",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T11:09:08.018Z",
+  "tr": {
+   "en": {
+    "t": "Young Football Talents to Follow in 2027",
+    "p": "BBC Sport highlights emerging prospects and potential transfer stories for the upcoming year.",
+    "b": [
+     "On 31 December 2026, BBC Sport examined promising young football players anticipated to feature prominently during 2027. The coverage focuses on emerging talents across the sport alongside potential transfer stories involving these competitors heading into the new year."
+    ]
+   },
+   "it": {
+    "t": "Giovani talenti del calcio da seguire con attenzione nel 2027",
+    "p": "BBC Sport presenta le vicende di mercato e i giovani emergenti per l'anno a venire.",
+    "b": [
+     "Il 31 dicembre 2026, BBC Sport ha esaminato i giovani calciatori da seguire con attenzione nel corso del 2027. L'approfondimento si concentra sia sui talenti emergenti della disciplina sia sulle possibili vicende di calciomercato che riguarderanno questi atleti nel nuovo anno."
+    ]
+   }
+  }
  }
 ]
