@@ -5312,5 +5312,71 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-14656dd399",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T19:11:30.823Z",
+  "tr": {
+   "en": {
+    "t": "Real Madrid Reach Agreement to Secure Teenage Forward JJ Gabriel",
+    "p": "The 16-year-old talent joins from Manchester United on a three-year contract.",
+    "b": [
+     "Real Madrid have concluded an agreement to sign JJ Gabriel from Manchester United. The highly rated forward, currently 16 years of age, will join the football team after committing to a three-year contract."
+    ]
+   },
+   "it": {
+    "t": "Il Real Madrid trova l'accordo per l'attaccante JJ Gabriel",
+    "p": "Il sedicenne arriva dal Manchester United con un contratto triennale.",
+    "b": [
+     "Il Real Madrid ha completato un accordo per assicurarsi JJ Gabriel dal Manchester United. Il calciatore, un attaccante di 16 anni molto quotato, si legherà al club con un contratto della durata di tre anni."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-905fb9097c",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T19:12:02.617Z",
+  "tr": {
+   "en": {
+    "t": "JJ Gabriel Moves to Real Madrid Academy as Manchester United Secure Compensation",
+    "p": "The Spanish club agreed on terms exceeding standard Fifa figures alongside a sell-on clause.",
+    "b": [
+     "Real Madrid have completed the signing of 16-year-old forward JJ Gabriel for their academy. The teenager separated from Manchester United in September after initially arriving in 2022. Although reluctant to see him exit, United accepted the player's choice and secured a compensation package exceeding the £300,000 Fifa guideline, which also incorporates a sell-on arrangement."
+    ]
+   },
+   "it": {
+    "t": "JJ Gabriel passa al Real Madrid mentre il Manchester United ottiene un indennizzo",
+    "p": "L'accordo per l'attaccante sedicenne include una clausola sulla futura rivendita.",
+    "b": [
+     "Il Real Madrid ha confermato l'ingresso del sedicenne JJ Gabriel nella propria accademia. L'attaccante, tesserato dal Manchester United nel 2022, aveva interrotto i legami a settembre. Pur non volendo perderlo, la società inglese ha agevolato l'uscita pattuendo una cifra oltre la soglia Fifa di 300.000 sterline e una clausola di rivendita."
+    ]
+   }
+  }
  }
 ]
