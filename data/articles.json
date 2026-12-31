@@ -4796,5 +4796,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-basketball-2026-12-31",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2026-12-31",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T05:19:58.885Z",
+  "sig": 5,
+  "tr": {
+   "en": {
+    "t": "NBA Basketball Roundup for 2026-12-31",
+    "p": "Five NBA games took place on 2026-12-31 across the competition.",
+    "b": [
+     "Five NBA basketball games took place on 2026-12-31. Phoenix Suns defeated Philadelphia 76ers 123 to 117. New York Knicks won against Utah Jazz with a final score of 115 to 111. In another matchup on the same date, Boston Celtics beat Chicago Bulls 115 to 100.",
+     "Regarding the league table, no standings or rankings are provided in the facts. In the other games, Toronto Raptors defeated Washington Wizards with a score of 113 to 100. Additionally, Detroit Pistons secured a victory over New Orleans Pelicans, ending their contest with a final score of 115 to 97.",
+     "As for what comes next, the facts do not contain any information about future games or upcoming schedules for these teams. No further fixtures, dates, or next opponents are listed in the provided competition data following the five completed basketball matches on 2026-12-31."
+    ]
+   },
+   "it": {
+    "t": "Resoconto di basket NBA del 2026-12-31",
+    "p": "Cinque partite di NBA si sono svolte nella data del 2026-12-31.",
+    "b": [
+     "Cinque partite di basket NBA si sono giocate il 2026-12-31. Phoenix Suns ha battuto Philadelphia 76ers per 123 a 117. New York Knicks ha superato Utah Jazz con il punteggio di 115 a 111. Inoltre, Boston Celtics ha vinto fuori casa contro Chicago Bulls con il risultato di 115 a 100.",
+     "Per quanto riguarda la classifica, nessun dato o posizione è presente nelle informazioni fornite. Negli altri incontri disputati, Toronto Raptors ha sconfitto Washington Wizards per 113 a 100. Infine, Detroit Pistons ha ottenuto una vittoria contro New Orleans Pelicans, chiudendo la partita con il punteggio finale di 115 a 97.",
+     "Riguardo al programma futuro, i fatti non contengono alcuna indicazione sui prossimi turni o sul calendario delle squadre coinvolte. Non sono presenti ulteriori date, avversari o dettagli sulle gare successive a questo gruppo di cinque partite di basket completate nella giornata del 2026-12-31."
+    ]
+   }
+  }
  }
 ]
