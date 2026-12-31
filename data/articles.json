@@ -4834,5 +4834,248 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-86adbce675",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2026-12-30",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:10:21.612Z",
+  "tr": {
+   "en": {
+    "t": "Musetti Defeats Djokovic in Riyadh Six Kings Slam Exhibition",
+    "p": "The Italian tennis player secured £5.65m by overcoming Novak Djokovic.",
+    "b": [
+     "In tennis, Lorenzo Musetti defeated veteran player Novak Djokovic in Riyadh. Following this match at the Six Kings Slam, the Italian won £5.65m. Musetti secured his win against Djokovic during the exhibition tournament, taking the £5.65m reward offered at the event in Riyadh."
+    ]
+   },
+   "it": {
+    "t": "Lorenzo Musetti batte Novak Djokovic nel Six Kings Slam a Riyadh",
+    "p": "Il tennista italiano ha ottenuto £5.65m superando Novak Djokovic.",
+    "b": [
+     "Nel tennis, Lorenzo Musetti ha sconfitto il veterano Novak Djokovic a Riyadh. Con questo successo nel torneo di esibizione Six Kings Slam, il tennista italiano ha vinto il premio di £5.65m. Musetti ha superato Djokovic durante la manifestazione a Riyadh, ottenendo la cifra di £5.65m prevista per la vittoria."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560715",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:12:15.893Z",
+  "tr": {
+   "en": {
+    "t": "Newcastle and Nottingham draw in Premier League match",
+    "p": "Newcastle and Nottingham played to a two-two draw on 2026-12-30.",
+    "b": [
+     "Newcastle played against Nottingham in a Premier League match on 2026-12-30. By half time, the home team had built an advantage. Newcastle scored two goals in the first half of the fixture, while Nottingham did not score any goals before the break.",
+     "In the second half, Nottingham scored two goals to level the contest. Newcastle did not add any more goals after half time. The game ended with a final score of two goals for Newcastle and two goals for Nottingham, concluding the league meeting in a draw."
+    ]
+   },
+   "it": {
+    "t": "Newcastle e Nottingham pareggiano nella partita di Premier League",
+    "p": "La partita tra Newcastle e Nottingham del 2026-12-30 si è conclusa due a due.",
+    "b": [
+     "Newcastle ha affrontato Nottingham in una partita di Premier League disputata il 2026-12-30. Alla fine del primo tempo, la squadra di casa conduceva il confronto. Newcastle ha segnato due reti prima dell'intervallo, mentre Nottingham non ha realizzato alcun gol durante la prima frazione di gioco.",
+     "Nel secondo tempo Nottingham ha segnato due gol, pareggiando il risultato dell'incontro. Newcastle non ha segnato altre reti dopo la pausa. La partita si è così conclusa con il punteggio finale di due a due, portando a un pareggio tra le due squadre."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560718",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:13:21.142Z",
+  "tr": {
+   "en": {
+    "t": "Chelsea Defeat Ipswich Town in Premier League Match",
+    "p": "Chelsea scored four goals to beat Ipswich Town in their Premier League meeting.",
+    "b": [
+     "In a Premier League match played on 2026-12-30, Ipswich Town hosted Chelsea. The visiting team established a lead before the break, entering half time with a 1-0 advantage over the home side. Ipswich Town remained without a goal during the opening half of the contest.",
+     "Chelsea added more goals in the second half to secure a 4-0 victory away from home. Ipswich Town did not score throughout the entire match. The game ended with four goals for Chelsea and zero goals for Ipswich Town in the final scoreline."
+    ]
+   },
+   "it": {
+    "t": "Chelsea batte Ipswich Town in Premier League",
+    "p": "Chelsea ottiene una vittoria per quattro a zero contro Ipswich Town in Premier League.",
+    "b": [
+     "Nella partita di Premier League giocata il 2026-12-30, Ipswich Town ha affrontato Chelsea in casa. La squadra ospite ha chiuso la prima frazione di gioco in vantaggio per 1-0. Durante il primo tempo, Ipswich Town non ha segnato alcuna rete contro la formazione avversaria.",
+     "Nel corso dell'incontro Chelsea ha segnato altre reti, terminando la sfida con quattro gol complessivi. Ipswich Town ha concluso la gara con zero gol all'attivo. La partita è terminata con il risultato finale di 4-0 a favore della squadra ospite."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560712",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:15:11.725Z",
+  "tr": {
+   "en": {
+    "t": "Arsenal Defeat Fulham in Premier League Match",
+    "p": "Arsenal secured a two to one victory against Fulham in the Premier League.",
+    "b": [
+     "Fulham faced Arsenal in a Premier League match on 2026-12-30. The visiting team earned a victory with two goals, while the home team managed to score one goal during the contest. The event was part of the premier section of the league.",
+     "At half time, Fulham had scored one goal and Arsenal had scored two goals. That remained the final result of the fixture, leaving Fulham with one goal and Arsenal with two goals at the end of the match."
+    ]
+   },
+   "it": {
+    "t": "Arsenal vince contro Fulham in Premier League",
+    "p": "Arsenal ha ottenuto una vittoria per due a uno contro Fulham in Premier League.",
+    "b": [
+     "Fulham e Arsenal si sono affrontate in Premier League nella data del 2026-12-30. La formazione ospite ha vinto la partita segnando due reti, mentre la squadra di casa ne ha segnata una sola. La gara appartiene alla sezione premier della competizione.",
+     "All'intervallo il punteggio registrato era di una rete per Fulham e due reti per Arsenal. Questo è rimasto anche il risultato finale della partita, che si è conclusa con un gol per Fulham e due gol per Arsenal in Premier League."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560717",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:15:38.042Z",
+  "tr": {
+   "en": {
+    "t": "Man United Defeat Sunderland Two Nil in Premier League Match",
+    "p": "Man United scored two goals to defeat Sunderland in a Premier League match on 2026-12-30.",
+    "b": [
+     "In a Premier League match played on 2026-12-30, Man United faced Sunderland. The home team secured a victory with two goals, while Sunderland finished the match without scoring any goals. The final score between the two teams was 2-0.",
+     "At half time, Man United held a 1-0 lead over Sunderland. The home side added one more goal in the second part of the fixture to bring their total to two. Sunderland could not score, resulting in zero goals for the away side."
+    ]
+   },
+   "it": {
+    "t": "Man United batte Sunderland due a zero nella Premier League",
+    "p": "Man United ha battuto Sunderland per due a zero nella partita di Premier League del 2026-12-30.",
+    "b": [
+     "In una partita di Premier League giocata il 2026-12-30, Man United ha affrontato Sunderland. La squadra di casa ha ottenuto la vittoria segnando due reti, mentre Sunderland ha concluso l'incontro senza segnare alcun gol. Il risultato finale della sfida è stato di due a zero.",
+     "Alla fine del primo tempo, Man United conduceva per una rete a zero contro Sunderland. La formazione di casa ha poi realizzato un altro gol, fissando il proprio punteggio a due reti totali. La compagine ospite ha invece chiuso la gara a quota zero."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560721",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:16:00.345Z",
+  "tr": {
+   "en": {
+    "t": "Bournemouth Defeats Crystal Palace Two to Zero in Premier League",
+    "p": "Bournemouth earned a two-goal victory against Crystal Palace in their Premier League match.",
+    "b": [
+     "Crystal Palace faced Bournemouth in a Premier League match on 2026-12-30. The two teams reached half-time without any goals scored by either side. The score remained level at 0-0 as the players went into the break after forty-five minutes of play.",
+     "Bournemouth scored twice during the match, while Crystal Palace did not record a goal. The contest ended with a final score of 0-2 in favor of the visiting team. Bournemouth secured the victory with two goals to zero at full-time."
+    ]
+   },
+   "it": {
+    "t": "Bournemouth vince due a zero contro Crystal Palace in Premier League",
+    "p": "Bournemouth ha superato Crystal Palace con due reti nella partita di Premier League.",
+    "b": [
+     "Crystal Palace ha affrontato Bournemouth in una partita di Premier League disputata il 2026-12-30. La prima frazione di gioco si è conclusa senza alcuna marcatura da parte delle due formazioni. Le squadre sono quindi andate all'intervallo con il risultato fermo sullo 0-0.",
+     "Nel corso della partita Bournemouth ha segnato due gol, mentre Crystal Palace ha chiuso la sfida a quota zero reti. Il confronto si è concluso con il punteggio finale di 0-2 a favore della squadra ospite al termine della gara."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560720",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-29",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T09:16:34.692Z",
+  "tr": {
+   "en": {
+    "t": "Everton and Man City Draw in Premier League Match",
+    "p": "The Premier League match between Everton and Man City ended without any goals.",
+    "b": [
+     "Everton played against Man City in a Premier League match on 2026-12-29. The fixture saw Everton host the game with Man City as the away team. Neither side managed to score during the first half, leaving the score at 0-0 when the teams reached half time.",
+     "The second period continued in the same way, with neither team recording a goal before the final whistle. The match ended with home team Everton on 0 goals and away team Man City on 0 goals, confirming a 0-0 final result in the Premier League competition."
+    ]
+   },
+   "it": {
+    "t": "Everton e Man City pareggiano nella partita di Premier League",
+    "p": "La partita di Premier League tra Everton e Man City si è conclusa senza gol.",
+    "b": [
+     "Everton ha affrontato Man City in una partita di Premier League il 2026-12-29. Everton ha disputato l'incontro in casa, mentre Man City era la squadra ospite. Nessuna delle due squadre ha segnato durante la prima frazione di gioco, e il punteggio è rimasto sullo 0-0 al termine del primo tempo.",
+     "L'andamento della gara è proseguito senza reti anche nel corso della ripresa. L'incontro valido per la Premier League è terminato con 0 gol per la squadra di casa Everton e 0 gol per la squadra ospite Man City, fissando il risultato finale definitivo su un pareggio per 0-0."
+    ]
+   }
+  }
  }
 ]
