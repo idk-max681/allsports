@@ -4812,25 +4812,25 @@
    "url": "https://www.espn.com"
   },
   "extraSources": [],
-  "generated": "2026-12-31T05:19:58.885Z",
-  "sig": 5,
+  "generated": "2026-12-31T10:09:53.777Z",
+  "sig": 6,
   "tr": {
    "en": {
-    "t": "NBA Basketball Roundup for 2026-12-31",
-    "p": "Five NBA games took place on 2026-12-31 across the competition.",
+    "t": "NBA Basketball Results for Six Games on 2026-12-31",
+    "p": "Six NBA games were played on 2026-12-31.",
     "b": [
-     "Five NBA basketball games took place on 2026-12-31. Phoenix Suns defeated Philadelphia 76ers 123 to 117. New York Knicks won against Utah Jazz with a final score of 115 to 111. In another matchup on the same date, Boston Celtics beat Chicago Bulls 115 to 100.",
-     "Regarding the league table, no standings or rankings are provided in the facts. In the other games, Toronto Raptors defeated Washington Wizards with a score of 113 to 100. Additionally, Detroit Pistons secured a victory over New Orleans Pelicans, ending their contest with a final score of 115 to 97.",
-     "As for what comes next, the facts do not contain any information about future games or upcoming schedules for these teams. No further fixtures, dates, or next opponents are listed in the provided competition data following the five completed basketball matches on 2026-12-31."
+     "On 2026-12-31, six NBA basketball games took place. Golden State Warriors defeated Houston Rockets 106 to 105, while Phoenix Suns beat Philadelphia 76ers 123 to 117. New York Knicks won 115 to 111 against Utah Jazz. Boston Celtics defeated Chicago Bulls 115 to 100. Toronto Raptors beat Washington Wizards 113 to 100, and Detroit Pistons defeated New Orleans Pelicans 115 to 97.",
+     "Concerning the league table, no standings or rankings are provided in the facts for the NBA competition on 2026-12-31. The report contains no table positions, points, or records for Golden State Warriors, Houston Rockets, Phoenix Suns, Philadelphia 76ers, Utah Jazz, New York Knicks, Chicago Bulls, Boston Celtics, Toronto Raptors, Washington Wizards, Detroit Pistons, or New Orleans Pelicans.",
+     "Regarding what comes next, no upcoming schedule or future fixtures are included in the facts. The competition details for 2026-12-31 do not provide next games, following dates, or future opponents for any team. Information about what follows these six basketball games in the NBA is not present in the supplied report."
     ]
    },
    "it": {
-    "t": "Resoconto di basket NBA del 2026-12-31",
-    "p": "Cinque partite di NBA si sono svolte nella data del 2026-12-31.",
+    "t": "Risultati di sei partite di pallacanestro NBA del 2026-12-31",
+    "p": "Sei partite di NBA si sono giocate il 2026-12-31.",
     "b": [
-     "Cinque partite di basket NBA si sono giocate il 2026-12-31. Phoenix Suns ha battuto Philadelphia 76ers per 123 a 117. New York Knicks ha superato Utah Jazz con il punteggio di 115 a 111. Inoltre, Boston Celtics ha vinto fuori casa contro Chicago Bulls con il risultato di 115 a 100.",
-     "Per quanto riguarda la classifica, nessun dato o posizione è presente nelle informazioni fornite. Negli altri incontri disputati, Toronto Raptors ha sconfitto Washington Wizards per 113 a 100. Infine, Detroit Pistons ha ottenuto una vittoria contro New Orleans Pelicans, chiudendo la partita con il punteggio finale di 115 a 97.",
-     "Riguardo al programma futuro, i fatti non contengono alcuna indicazione sui prossimi turni o sul calendario delle squadre coinvolte. Non sono presenti ulteriori date, avversari o dettagli sulle gare successive a questo gruppo di cinque partite di basket completate nella giornata del 2026-12-31."
+     "Il 2026-12-31, sei partite NBA sono state disputate. Golden State Warriors ha superato Houston Rockets 106 a 105 e Phoenix Suns ha sconfitto Philadelphia 76ers 123 a 117. New York Knicks ha battuto Utah Jazz 115 a 111. Boston Celtics ha vinto 115 a 100 contro Chicago Bulls, Toronto Raptors 113 a 100 su Washington Wizards e Detroit Pistons 115 a 97 su New Orleans Pelicans.",
+     "Riguardo alla classifica, i fatti forniti non contengono alcuna graduatoria per la competizione NBA del 2026-12-31. Nel resoconto non sono presenti posizioni, punti o dati di classifica per Golden State Warriors, Houston Rockets, Phoenix Suns, Philadelphia 76ers, Utah Jazz, New York Knicks, Chicago Bulls, Boston Celtics, Toronto Raptors, Washington Wizards, Detroit Pistons o New Orleans Pelicans.",
+     "Per quanto riguarda il seguito, i fatti non riportano informazioni sui prossimi turni o sul calendario futuro. I dati della competizione per il 2026-12-31 non indicano incontri successivi, date future o prossimi avversari per le squadre coinvolte. Non sono presenti ulteriori dettagli sul programma successivo a queste sei partite di basketball della NBA."
     ]
    }
   }
@@ -5074,6 +5074,142 @@
     "b": [
      "Everton ha affrontato Man City in una partita di Premier League il 2026-12-29. Everton ha disputato l'incontro in casa, mentre Man City era la squadra ospite. Nessuna delle due squadre ha segnato durante la prima frazione di gioco, e il punteggio è rimasto sullo 0-0 al termine del primo tempo.",
      "L'andamento della gara è proseguito senza reti anche nel corso della ripresa. L'incontro valido per la Premier League è terminato con 0 gol per la squadra di casa Everton e 0 gol per la squadra ospite Man City, fissando il risultato finale definitivo su un pareggio per 0-0."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-6556777fa2",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T10:11:14.848Z",
+  "tr": {
+   "en": {
+    "t": "Liverpool Mount Improbable Comeback Against Aston Villa After Tyrone Mings Red Card",
+    "p": "The red card helped Liverpool achieve their five to two victory.",
+    "b": [
+     "Liverpool mounted an improbable turnaround to defeat Aston Villa 5-2, assisted by Tyrone Mings receiving a red card. Even with this triumph, worries still linger about the ongoing weaknesses that trouble the club."
+    ]
+   },
+   "it": {
+    "t": "Rimonta del Liverpool contro l'Aston Villa dopo il cartellino rosso a Tyrone Mings",
+    "p": "L'espulsione ha aiutato il club a ottenere la vittoria per cinque a due.",
+    "b": [
+     "Il Liverpool ha ottenuto una vittoria in rimonta per 5-2 contro l'Aston Villa, favorito dal cartellino rosso mostrato a Tyrone Mings. Nonostante questo successo inatteso, restano comunque forti preoccupazioni per le continue debolezze e i difetti persistenti della squadra."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-02c4ed0292",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T10:12:37.119Z",
+  "tr": {
+   "en": {
+    "t": "Manchester United January Strategy Centers on Future of Marcus Rashford",
+    "p": "How the player has performed lately has shifted the mood surrounding him.",
+    "b": [
+     "Manchester United will shape their January strategy around whether Marcus Rashford stays. How he has performed lately has altered the mood concerning him. Consequently, the question of his future with the club will guide what Manchester United decides to do during January."
+    ]
+   },
+   "it": {
+    "t": "La strategia di gennaio del Manchester United dipende dal futuro di Marcus Rashford",
+    "p": "Il recente rendimento del giocatore ha modificato l'atmosfera che lo circonda.",
+    "b": [
+     "Il Manchester United imposterà la propria strategia di gennaio sulla permanenza o meno di Marcus Rashford. Le sue recenti prestazioni hanno trasformato l'umore attorno a lui. Di conseguenza, il futuro con il club determinerà le decisioni che il Manchester United prenderà durante il mese di gennaio."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560714",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T10:12:56.663Z",
+  "tr": {
+   "en": {
+    "t": "Liverpool Defeat Aston Villa in Premier League Match",
+    "p": "Liverpool scored five goals to defeat Aston Villa in their Premier League fixture.",
+    "b": [
+     "Aston Villa hosted Liverpool in a Premier League match on 2026-12-30. During the first period of the fixture, Aston Villa scored two goals, while Liverpool scored one goal. This meant that Aston Villa held a two to one advantage over the away team when the game reached half time.",
+     "Liverpool added more goals in the remainder of the match to finish with five goals in total. Aston Villa did not add to their tally, leaving the home team with two goals. The Premier League contest ended with a final score of five to two in favor of Liverpool."
+    ]
+   },
+   "it": {
+    "t": "Liverpool vince contro Aston Villa in Premier League",
+    "p": "Liverpool ha segnato cinque reti vincendo contro Aston Villa in Premier League.",
+    "b": [
+     "Aston Villa ha affrontato Liverpool in una partita di Premier League il 2026-12-30. Nella prima frazione dell'incontro, la squadra di casa ha realizzato due reti, mentre gli ospiti hanno segnato un gol. Aston Villa si trovava quindi in vantaggio per due a uno al momento dell'intervallo della partita.",
+     "Nella parte successiva del confronto, Liverpool ha aumentato il proprio punteggio fino a raggiungere cinque reti complessive. Aston Villa è rimasta ferma a due gol segnati. La partita valida per la Premier League si è così conclusa con il risultato finale di cinque a due a favore della squadra ospite."
+    ]
+   }
+  }
+ },
+ {
+  "id": "fd-560713",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2026-12-30",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2026-12-31T10:13:25.318Z",
+  "tr": {
+   "en": {
+    "t": "Brentford Defeat Coventry City in Premier League Match",
+    "p": "Brentford secured a 3-1 victory against Coventry City on 2026-12-30.",
+    "b": [
+     "Coventry City hosted Brentford in a Premier League match on 2026-12-30. By half-time, the score stood at 2-1 in favor of the visiting team. Coventry City had scored one goal, while Brentford had managed to score two goals before the break.",
+     "The fixture ended with a final score of 3-1. Brentford added another goal to reach three goals, whereas home team Coventry City finished with one goal. This result concluded the match between the two Premier League sides."
+    ]
+   },
+   "it": {
+    "t": "Brentford batte Coventry City in Premier League",
+    "p": "Brentford ha vinto per 3-1 contro Coventry City il 2026-12-30.",
+    "b": [
+     "Coventry City ha affrontato Brentford in una partita di Premier League il 2026-12-30. Al termine del primo tempo il punteggio era di 1-2 per gli ospiti. Coventry City aveva segnato una rete, mentre Brentford ne aveva realizzate due prima dell'intervallo.",
+     "La sfida si è conclusa con il risultato finale di 1-3. Brentford ha completato l'incontro con tre reti segnate in totale, mentre Coventry City ha terminato con un solo gol all'attivo. La partita era valida per la competizione di Premier League."
     ]
    }
   }
