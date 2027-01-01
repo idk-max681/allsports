@@ -5824,5 +5824,71 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-42c3dcb723",
+  "sections": [
+   "basketball"
+  ],
+  "category": "Basketball",
+  "date": "2027-01-01",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T13:23:59.396Z",
+  "tr": {
+   "en": {
+    "t": "Anthony Davis Joins Golden State Warriors in Deal Involving Draymond Green",
+    "p": "Washington Wizards acquire four-time NBA champion Green as the ten-time All-Star departs.",
+    "b": [
+     "The Washington Wizards have traded Anthony Davis to Golden State Warriors. The ten-time NBA All-Star departs as Draymond Green, a four-time NBA champion, heads to Washington alongside other players involved in the deal."
+    ]
+   },
+   "it": {
+    "t": "Anthony Davis passa ai Golden State Warriors nello scambio con Draymond Green",
+    "p": "I Washington Wizards ottengono il quattro volte campione NBA mentre il dieci volte All-Star parte.",
+    "b": [
+     "I Washington Wizards hanno ceduto Anthony Davis ai Golden State Warriors. Il dieci volte All-Star NBA cambia squadra mentre Draymond Green, quattro volte campione NBA, approda a Washington con altri giocatori inseriti nello scambio."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-1a12139351",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T13:27:16.045Z",
+  "tr": {
+   "en": {
+    "t": "Enzo Maresca and David Moyes Discussed Replacing Legendary Managers",
+    "p": "The Manchester City manager acknowledged the massive challenge of improving upon predecessor Pep Guardiola.",
+    "b": [
+     "Enzo Maresca has revealed details of a conversation with Everton manager David Moyes regarding the difficulties of taking over from legendary figures. The Manchester City boss conceded that outperforming predecessor Pep Guardiola is an extremely tough task."
+    ]
+   },
+   "it": {
+    "t": "Enzo Maresca e David Moyes a confronto sull'eredità dei grandi allenatori",
+    "p": "Il tecnico del Manchester City riconosce la complessità di superare i risultati di Pep Guardiola.",
+    "b": [
+     "Il tecnico del Manchester City Enzo Maresca ha spiegato di essersi confrontato con la guida dell'Everton David Moyes sul tema del rimpiazzare una leggenda del club. L'allenatore ha inoltre riconosciuto quanto sia complicato fare meglio rispetto al lavoro del suo predecessore Pep Guardiola."
+    ]
+   }
+  }
  }
 ]
