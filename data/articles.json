@@ -6022,5 +6022,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-299a155ac3",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2027-01-01",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T22:57:19.534Z",
+  "tr": {
+   "en": {
+    "t": "Aryia Pringle-Quinn Secures Historic Tennis Breakthrough at Age 14",
+    "p": "BBC Sport NI caught up with the teenager following her New Year's Eve milestone.",
+    "b": [
+     "On New Year's Eve, fourteen-year-old Aryia Pringle-Quinn entered the record books during the Irish Indoor Tennis Championships. Following this landmark achievement on the court, BBC Sport NI met with the pioneering young competitor to highlight her historic moment."
+    ]
+   },
+   "it": {
+    "t": "Tennis: Aryia Pringle-Quinn scrive la storia a soli 14 anni",
+    "p": "BBC Sport NI ha incontrato la giovane atleta dopo il traguardo raggiunto a San Silvestro.",
+    "b": [
+     "La sera di San Silvestro, la quattordicenne Aryia Pringle-Quinn ha stabilito un traguardo senza precedenti agli Irish Indoor Tennis Championships. In seguito a questa storica impresa, la redazione di BBC Sport NI ha incontrato la pionieristica giovane atleta."
+    ]
+   }
+  }
  }
 ]
