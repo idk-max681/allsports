@@ -5890,5 +5890,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-89c80a1625",
+  "sections": [
+   "basketball"
+  ],
+  "category": "Basketball",
+  "date": "2027-01-01",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T15:10:51.321Z",
+  "tr": {
+   "en": {
+    "t": "Australian Basketball Coach Could Receive One-Year Ban Over Threatening Referee",
+    "p": "The potential sanction follows a profanity-laced outburst that left an official fearing imminent violence.",
+    "b": [
+     "A basketball coach in Australia risks a year-long suspension following a profanity-filled outburst aimed at a referee. The incident involved threatening the official and leaving them in fear of impending violence. Consequently, the tactician now faces the prospect of an extended period away from the sport."
+    ]
+   },
+   "it": {
+    "t": "Coach di basket australiano rischia un anno di squalifica per minacce all'arbitro",
+    "p": "Il provvedimento arriva dopo un duro sfogo pieno di insulti contro il direttore di gara.",
+    "b": [
+     "Un allenatore di basket australiano rischia un anno di squalifica a seguito di un duro sfogo pieno di insulti rivolto a un arbitro. Durante l'episodio, il tecnico ha minacciato il direttore di gara inducendolo a temere violenze imminenti. Per questo motivo, il coach potrebbe ora affrontare una lunga sospensione."
+    ]
+   }
+  }
  }
 ]
