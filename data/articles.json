@@ -5923,5 +5923,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-4d609409d5",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2027-01-01",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T17:10:17.516Z",
+  "tr": {
+   "en": {
+    "t": "Emma Raducanu and Arthur Fery Lead Great Britain at United Cup in Sydney",
+    "p": "The pair competed together as juniors and will contest singles and doubles starting Saturday.",
+    "b": [
+     "Emma Raducanu and Arthur Fery are teaming up to represent Great Britain at the season-opening mixed-gender United Cup. Born just four months apart during 2002, the duo previously shared trainers as junior competitors. Sydney's top British male and female entrants now rely on over a decade of mutual history as play starts Saturday."
+    ]
+   },
+   "it": {
+    "t": "Emma Raducanu e Arthur Fery guidano la Gran Bretagna alla United Cup",
+    "p": "I due tennisti hanno gareggiato insieme a livello giovanile prima del debutto di sabato.",
+    "b": [
+     "Emma Raducanu e Arthur Fery scendono in campo a Sydney per la Gran Bretagna nel torneo misto inaugurale della stagione. Nati entrambi nel 2002 a quattro mesi di distanza, i numeri uno britannici hanno condiviso gli allenatori durante l'attività giovanile. La loro esperienza comune lunga oltre dieci anni accompagnerà le sfide di sabato."
+    ]
+   }
+  }
  }
 ]
