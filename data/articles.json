@@ -5416,5 +5416,380 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-4c7644d5e9",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:14:22.401Z",
+  "tr": {
+   "en": {
+    "t": "Potential January Transfers Highlighted for Prominent Men's Footballers",
+    "p": "A review from BBC Sport focuses on leading players facing possible winter switches.",
+    "b": [
+     "With the winter transfer window approaching, BBC Sport examined several prominent male footballers who might switch clubs. The outlet focused on high-profile players potentially heading toward changes during January, detailing possible roster shifts across the sport as teams prepare for mid-season business."
+    ]
+   },
+   "it": {
+    "t": "Calciatori di spicco al centro delle possibili trattative di gennaio",
+    "p": "Un approfondimento di BBC Sport fa il punto sui protagonisti del mercato invernale.",
+    "b": [
+     "In vista della sessione invernale di calciomercato, BBC Sport ha analizzato la situazione di diversi importanti calciatori che potrebbero cambiare squadra a gennaio. L'emittente si è soffermata sui profili di primo piano del calcio maschile, evidenziando i possibili movimenti previsti nel corso delle prossime settimane di trattative."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-caf5048793",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:16:47.740Z",
+  "tr": {
+   "en": {
+    "t": "Manchester United Linked With Potential Bids for Quansah and Stones",
+    "p": "Rumours emerge as the January transfer window opens across Europe's top five leagues.",
+    "b": [
+     "Speculation suggests Manchester United could target Quansah or Stones at the start of 2027. Following recent home victories against Nottingham Forest, the club enters the newly reopened winter market across Europe's leading divisions amid a fresh wave of player movement reports."
+    ]
+   },
+   "it": {
+    "t": "Il Manchester United valuta possibili mosse di mercato per Quansah o Stones",
+    "p": "Le indiscrezioni coincidono con la riapertura della sessione invernale nei cinque principali campionati europei.",
+    "b": [
+     "All'inizio del 2027 emergono voci su un possibile interesse del Manchester United per Quansah o Stones. Dopo recenti vittorie casalinghe contro il Nottingham Forest, il club affronta la riapertura del mercato di gennaio, mentre ripartono le trattative nei cinque maggiori campionati d'Europa."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-d00c7b826c",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:22:20.239Z",
+  "tr": {
+   "en": {
+    "t": "Fleetwood Town Terminate Midfielder Harrison Neal’s Contract for Gross Misconduct",
+    "p": "The player had been suspended by the club since the beginning of December.",
+    "b": [
+     "Fleetwood Town have dismissed Harrison Neal following an off-pitch incident, citing gross misconduct. The midfielder was kept out of action after appearing in a 1-0 League Two win against Northampton on 1 December. Consequently, he also sat out the squad's Carabao Cup quarter-final loss against Everton two weeks ago."
+    ]
+   },
+   "it": {
+    "t": "Il Fleetwood Town rescinde il contratto del centrocampista Harrison Neal",
+    "p": "Il provvedimento della società fa seguito a un episodio estraneo all'attività agonistica.",
+    "b": [
+     "Il Fleetwood Town ha interrotto il rapporto con Harrison Neal per gravi motivi disciplinari dopo una vicenda non calcistica. Sospeso da inizio dicembre, il centrocampista aveva giocato l'ultima volta nel successo per 1-0 in League Two contro il Northampton il 1 dicembre, saltando due settimane fa i quarti di Carabao Cup persi con l'Everton."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-5cf2bdcf5a",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:22:54.402Z",
+  "tr": {
+   "en": {
+    "t": "Everton Cleared to Hold Discussions with Roberto Fernandez",
+    "p": "Espanyol have authorized talks regarding a potential transfer in January.",
+    "b": [
+     "Everton have secured authorization from Espanyol to enter discussions with Roberto Fernandez. The talks will center on a proposed transfer for the striker during January. With formal clearance now granted to proceed, dialogue can begin directly regarding the move."
+    ]
+   },
+   "it": {
+    "t": "L'Everton ottiene il via libera per trattare Roberto Fernandez",
+    "p": "L'Espanyol ha concesso l'autorizzazione per un trasferimento a gennaio.",
+    "b": [
+     "L'Everton ha ricevuto il permesso formale dall'Espanyol per dialogare direttamente con Roberto Fernandez. Le trattative con l'attaccante si concentreranno su un ipotetico trasferimento durante il mese di gennaio. Avendo ottenuto il consenso necessario, i contatti possono iniziare per definire il passaggio."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-1f0a31a2cb",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:27:22.405Z",
+  "tr": {
+   "en": {
+    "t": "Everton Trigger Roberto Fernández Buyout Clause After Bidding £29m",
+    "p": "The Merseyside club acted before the Espanyol forward's exit fee rises in mid-January.",
+    "b": [
+     "Everton have received permission to hold talks with 24-year-old Spain forward Roberto Fernández after activating his €35m (£29m) buyout clause at Espanyol. Valid solely for English sides and Barcelona, the fee rises by €10m on 15 January. The attacker has scored 10 goals across 18 matches this season, while the club eye new owners for 2027-28."
+    ]
+   },
+   "it": {
+    "t": "L'Everton attiva la clausola rescissoria di Roberto Fernández dell'Espanyol",
+    "p": "La società inglese si è mossa prima del rincaro previsto a metà gennaio.",
+    "b": [
+     "L'Everton ha ottenuto il permesso di negoziare con Roberto Fernández dopo aver attivato la clausola da 35 milioni di euro (£29m) all'Espanyol. Riservata a club inglesi e Barcelona, la spesa aumenterà di 10 milioni il 15 gennaio. Il ventiquattrenne ha segnato 10 reti in 18 gare, mentre l'Everton spera in nuovi proprietari per il 2027-28."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-345b6c15cd",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:30:09.271Z",
+  "tr": {
+   "en": {
+    "t": "Daniel Farke commits to fresh contract with Leeds United",
+    "p": "The agreement keeps the tactician at the club until 2029.",
+    "b": [
+     "Daniel Farke has prolonged his tenure in charge of Leeds United. The manager finalized an updated agreement that secures his position with the club through to 2029, formally extending his ongoing stay."
+    ]
+   },
+   "it": {
+    "t": "Daniel Farke rinnova il contratto con il Leeds United",
+    "p": "L'allenatore ha raggiunto un accordo che estende la sua permanenza fino al 2029.",
+    "b": [
+     "Daniel Farke proseguirà il proprio percorso alla guida del Leeds United. Il tecnico ha infatti sottoscritto un nuovo legame contrattuale con la società, estendendo la propria avventura sulla panchina del club fino al 2029."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-472e40a63c",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:32:13.054Z",
+  "tr": {
+   "en": {
+    "t": "Dominic Calvert-Lewin thrives at Leeds following free transfer from Everton",
+    "p": "The forward was dismissed by supporters eighteen months prior because of recurring injury issues.",
+    "b": [
+     "Dominic Calvert-Lewin has revitalised his career in Yorkshire after joining Leeds on a free transfer. Previously discounted by Everton supporters following struggles with injuries, the striker has rediscovered his finest form. His recent performances now place him among the Premier League's most successful free signings after many had written him off."
+    ]
+   },
+   "it": {
+    "t": "Dominic Calvert-Lewin rinasce al Leeds dopo l'arrivo a parametro zero dall'Everton",
+    "p": "L'attaccante era stato accantonato da molti sostenitori a causa dei frequenti problemi fisici.",
+    "b": [
+     "Dominic Calvert-Lewin sta vivendo una rinascita con il Leeds dopo essere arrivato a parametro zero. Diciotto mesi fa l'ex centravanti dell'Everton era stato dato per finito da molti tifosi a causa dei problemi fisici, ma il suo rendimento nello Yorkshire lo candida ora tra i migliori affari gratuiti nella storia della Premier League."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-368d3a0778",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:34:53.226Z",
+  "tr": {
+   "en": {
+    "t": "Max Dowman Secures First Professional Agreement With Arsenal",
+    "p": "The newly completed deal ties the player to the club until 2029.",
+    "b": [
+     "Max Dowman has agreed to his initial professional terms with Arsenal. Under the completed deal, the player is committed to the squad through 2029. This formal signature establishes his status as a fully contracted professional with the club."
+    ]
+   },
+   "it": {
+    "t": "Max Dowman firma il suo primo contratto da professionista con Arsenal",
+    "p": "L'accordo raggiunto legherà il calciatore al club fino al 2029.",
+    "b": [
+     "Max Dowman ha sottoscritto il suo primo accordo professionistico con Arsenal. L'intesa raggiunta fissa la permanenza del calciatore nella squadra fino al 2029. Con questa firma formale, il giocatore si lega ufficialmente alla società da professionista."
+    ]
+   }
+  }
+ },
+ {
+  "id": "top-seriea-2026-W53",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:35:49.217Z",
+  "tr": {
+   "en": {
+    "t": "Donyell Malen leads Serie A goalscoring charts ahead of Gustavo Varela",
+    "p": "The Roma forward has registered 14 goals and 3 assists in 15 appearances.",
+    "b": [
+     "Roma forward Donyell Malen sits at the top of the Serie A goalscoring standings on 2027-01-01. Malen leads the division after 15 games, holding an advantage over Gustavo Varela of Monza. Atalanta attacker Nikola Krstović occupies third place in the rankings, followed by Inter players Marcus Thuram-Ulien and Francesco Esposito in fourth and fifth positions, while Antonio Raimondo represents Frosinone.",
+     "Malen has recorded 14 goals and 3 assists in 15 games for Roma. Monza forward Varela follows with 13 goals, including 3 penalties, and 1 assist across 15 matches. Krstović has produced 11 goals and 2 assists in 16 appearances for Atalanta. At Inter, Thuram-Ulien has registered 10 goals and 3 assists in 16 matches, while Esposito has 9 goals and 2 assists in 16 games.",
+     "Raimondo has scored 9 goals with 1 penalty in 14 games for Frosinone. Anastasios Douvikas of Como 1907 sits seventh with 7 goals and 1 assist in 16 matches, while Mateo Pellegrino of Fiorentina holds eighth position with 7 goals in 16 games. This concludes the Serie A top scorers list recorded on the date 2027-01-01."
+    ]
+   },
+   "it": {
+    "t": "Donyell Malen guida la classifica marcatori di Serie A davanti a Gustavo Varela",
+    "p": "L'attaccante di Roma ha totalizzato 14 gol e 3 assist in 15 partite.",
+    "b": [
+     "L'attaccante di Roma Donyell Malen occupa la vetta della classifica marcatori di Serie A alla data 2027-01-01. Malen guida la graduatoria dopo 15 gare, seguito da vicino da Gustavo Varela di Monza. Nikola Krstović di Atalanta si trova al terzo posto, mentre Inter presenta due calciatori tra i primi cinque grazie a Marcus Thuram-Ulien e Francesco Esposito.",
+     "Malen ha segnato 14 gol con 3 assist in 15 partite giocate per Roma. Varela insegue con 13 gol, inclusi 3 rigori, e 1 assist in 15 presenze per Monza. Krstović ha realizzato 11 gol e 2 assist in 16 gare per Atalanta. Per Inter, Thuram-Ulien ha registrato 10 gol e 3 assist in 16 partite, mentre Esposito conta 9 gol e 2 assist in 16 apparizioni.",
+     "Antonio Raimondo di Frosinone ha collezionato 9 gol, di cui 1 su rigore, in 14 partite. Anastasios Douvikas di Como 1907 occupa la settima posizione con 7 gol e 1 assist in 16 gare, davanti a Mateo Pellegrino di Fiorentina con 7 gol in 16 presenze. Questo quadro riassume la situazione dei marcatori di Serie A aggiornata alla data 2027-01-01."
+    ]
+   }
+  }
+ },
+ {
+  "id": "top-premier-2026-W53",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:36:17.306Z",
+  "tr": {
+   "en": {
+    "t": "Erling Haaland Leads Premier League Scoring Chart at the Start of 2027",
+    "p": "Dominic Calvert-Lewin, Harvey Barnes, and Nicolas Jackson trail the Manchester City striker.",
+    "b": [
+     "On 2027-01-01, Erling Haaland occupies first place in the Premier League top scorers table. The Man City forward has established a substantial margin over his nearest rivals across 18 league appearances. Behind him, Dominic Calvert-Lewin, Harvey Barnes, and Nicolas Jackson each count 10 goals in the competition. These four players head the current rankings, which reflect individual scoring statistics across the division after the opening 18 rounds of fixtures.",
+     "Haaland has 16 goals, including 1 penalty, alongside 1 assist. Leeds United striker Calvert-Lewin has converted 2 penalties in his 10 goals, adding 2 assists in 18 matches. Barnes has produced 10 goals with 1 penalty plus 3 assists for Newcastle in 18 games. For Aston Villa, Jackson collected 10 goals and 1 assist in 17 matches. Chelsea player João Pedro scored 9 goals and registered 3 assists in 9 games.",
+     "The rest of the eight leading positions feature Bruno Fernandes, Alysson, and Kai Havertz. Man United midfielder Fernandes has recorded 8 goals, with 3 penalties, and 5 assists in 18 appearances. Aston Villa forward Alysson has scored 8 goals across 16 games without an assist. Arsenal forward Havertz holds eighth place with 7 goals, including 1 penalty, and 2 assists in 18 matches. The statistics document the league output up to 2027-01-01."
+    ]
+   },
+   "it": {
+    "t": "Erling Haaland guida la classifica marcatori della Premier League nel gennaio 2027",
+    "p": "Dominic Calvert-Lewin, Harvey Barnes e Nicolas Jackson inseguono l'attaccante del Man City.",
+    "b": [
+     "Al 2027-01-01, Erling Haaland si trova in vetta alla classifica marcatori della Premier League. L'attaccante del Man City precede un gruppo di tre inseguitori diretti dopo aver disputato 18 partite di campionato. Dominic Calvert-Lewin, Harvey Barnes e Nicolas Jackson hanno infatti realizzato 10 reti a testa nel torneo. Questo quadro riassume la situazione delle prime posizioni offensive del campionato inglese alla fine del primo blocco di partite stagionali.",
+     "I numeri confermano Haaland a quota 16 reti con 1 rigore e 1 assist in 18 presenze. Calvert-Lewin del Leeds United registra 10 gol, con 2 rigori, e 2 assist in 18 gare. Per il Newcastle, Barnes vanta 10 marcature con 1 rigore e 3 assist in 18 incontri. Jackson dell'Aston Villa ha firmato 10 gol e 1 assist in 17 presenze, mentre João Pedro del Chelsea conta 9 reti e 3 assist in 9 gare.",
+     "Nelle restanti posizioni della graduatoria figurano Bruno Fernandes, Alysson e Kai Havertz. Il centrocampista del Man United Fernandes ha totalizzato 8 reti, comprese 3 realizzazioni su rigore, e 5 assist in 18 partite. Alysson dell'Aston Villa ha accumulato 8 gol in 16 gare complessive. Havertz dell'Arsenal chiude l'elenco dei primi otto con 7 reti, tra cui 1 rigore, e 2 assist in 18 gare. Questi dati rappresentano il bilancio registrato al 2027-01-01."
+    ]
+   }
+  }
+ },
+ {
+  "id": "top-laliga-2026-W53",
+  "sections": [
+   "laliga"
+  ],
+  "category": "LaLiga",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T09:37:19.948Z",
+  "tr": {
+   "en": {
+    "t": "Raphinha leads the LaLiga top scorers chart with 24 goals for Barça",
+    "p": "Kylian Mbappé follows in second place with 17 goals for Real Madrid.",
+    "b": [
+     "Raphinha sits at the top of the LaLiga scoring table on 2027-01-01 after completing 17 games for Barça. The leader has recorded 24 goals and 4 assists. Behind him, Real Madrid competitor Kylian Mbappé holds second place in the rankings. Mbappé has registered 17 goals and 4 assists across 18 appearances. Together, both players set the pace at the summit.",
+     "Penalties factored into both totals, with Raphinha and Kylian Mbappé each converting 5 penalties. Yassir Zabiri from Santander ranks third with 13 goals in 17 games. Barça contributes two more names near the top: Lamine Yamal has 12 goals, 11 assists, and 1 penalty in 15 games, while Fermín López produced 10 goals and 6 assists in 16 games. Ante Budimir of Osasuna also reached 10 goals, including 5 penalties, over 17 games.",
+     "The lower section of the top eight features two players level on goals. Roberto Fernández from Espanyol holds seventh place after scoring 9 goals and providing 1 assist in 17 games. Behind him, Adrián from Málaga occupies eighth place, having collected 9 goals and 1 assist in 13 games. These performances establish the official hierarchy among the top scorers in LaLiga as of 2027-01-01."
+    ]
+   },
+   "it": {
+    "t": "Raphinha guida la classifica marcatori di LaLiga con 24 gol per il Barça",
+    "p": "Kylian Mbappé insegue al secondo posto con 17 reti segnate per il Real Madrid.",
+    "b": [
+     "Al 2027-01-01 Raphinha occupa la prima posizione nella classifica dei marcatori di LaLiga con la maglia del Barça. Il calciatore ha totalizzato 24 gol e 4 assist disputando 17 partite. Alle sue spalle, Kylian Mbappé del Real Madrid si trova al secondo posto della graduatoria. L'attaccante ha finora realizzato 17 gol e fornito 4 assist nelle 18 presenze collezionate in campionato.",
+     "Le statistiche mostrano 5 rigori segnati ciascuno sia per Raphinha sia per Kylian Mbappé. In terza posizione figura Yassir Zabiri del Santander, autore di 13 gol in 17 gare. Il Barça vanta altri due giocatori nelle zone alte: Lamine Yamal ha messo insieme 12 gol, 11 assist e 1 rigore in 15 partite, mentre Fermín López conta 10 gol e 6 assist in 16 gare. Ante Budimir dell'Osasuna ha segnato 10 gol con 5 rigori in 17 presenze.",
+     "La parte conclusiva delle prime otto posizioni vede due giocatori a pari reti. Roberto Fernández dell'Espanyol occupa il settimo posto con 9 gol e 1 assist accumulati in 17 partite. All'ottavo posto c'è Adrián del Málaga, autore di 9 gol e 1 assist in 13 gare disputate. Questo quadro numerico definisce la graduatoria dei marcatori in LaLiga alla data del 2027-01-01."
+    ]
+   }
+  }
  }
 ]
