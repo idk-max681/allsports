@@ -4739,25 +4739,25 @@
    "url": "https://www.football-data.org"
   },
   "extraSources": [],
-  "generated": "2026-12-30T23:01:14.837Z",
-  "sig": 10,
+  "generated": "2027-01-01T04:20:12.616Z",
+  "sig": 7,
   "tr": {
    "en": {
-    "t": "Premier League round results and standings on 2026-12-30",
-    "p": "Ten Premier League matches concluded with Arsenal leading the standings on 2026-12-30.",
+    "t": "Arsenal Lead Premier League as Liverpool and Chelsea Claim Away Wins",
+    "p": "Newcastle and Nottingham drew while Man United secured a home victory.",
     "b": [
-     "On 2026-12-29, three Premier League matches were played. Everton and Man City drew 0-0. Leeds United recorded a 5-0 win away at Hull City. Tottenham and Brighton Hove completed their game with a 1-1 draw. In total, these results accounted for three of the ten matches in the roundup.",
-     "On 2026-12-30, seven matches followed. Liverpool won 5-2 at Aston Villa, and Chelsea won 4-0 at Ipswich Town. Arsenal defeated Fulham 2-1, while Brentford beat Coventry City 3-1. Bournemouth won 2-0 at Crystal Palace, and Man United beat Sunderland 2-0. Finally, Newcastle and Nottingham drew 2-2.",
-     "In the Premier League standings, Arsenal hold first position with 41 points. Man City are second with 35 points, followed by Brighton Hove in third place with 34 points. Liverpool occupy fourth position with 33 points. Leeds United are in fifth place with 30 points across the five listed teams."
+     "Liverpool and Chelsea registered the biggest wins among the 7 Premier League results on 2026-12-30. Liverpool defeated Aston Villa 5-2 away from home. Chelsea also won on the road, defeating Ipswich Town 4-0 without conceding. Both visiting clubs produced decisive victories on that date, earning clear scorelines away from their own grounds in this round of matches.",
+     "Other visiting teams also secured victories. Arsenal won 2-1 against Fulham, Brentford defeated Coventry City 3-1, and Bournemouth overcame Crystal Palace 2-0. Man United recorded a home win by defeating Sunderland 2-0. The match between Newcastle and Nottingham ended in a 2-2 draw. Across the slate, away sides claimed multiple positive results, while only Newcastle and Nottingham shared points.",
+     "In the standings, Arsenal lead the Premier League in position 1 with 41 points. Man City hold position 2 with 35 points, followed by Brighton Hove in position 3 with 34 points. Liverpool are in position 4 with 33 points after their victory. Leeds United complete the top group in position 5 with 30 points."
     ]
    },
    "it": {
-    "t": "Risultati della Premier League e classifica aggiornata al 2026-12-30",
-    "p": "Dieci partite di Premier League si sono concluse con Arsenal al comando della classifica.",
+    "t": "L'Arsenal guida la Premier League mentre Liverpool e Chelsea vincono in trasferta",
+    "p": "Newcastle e Nottingham pareggiano mentre il Man United ottiene un successo casalingo.",
     "b": [
-     "Il 2026-12-29 si sono giocate tre partite di Premier League. Everton e Man City hanno pareggiato 0-0. Leeds United ha vinto per 5-0 sul campo di Hull City. Tottenham e Brighton Hove hanno concluso la loro gara sul punteggio di 1-1. Questi risultati hanno aperto il turno di dieci incontri.",
-     "Il 2026-12-30 si sono disputate le altre sette partite. Liverpool ha battuto Aston Villa 5-2, mentre Chelsea ha superato Ipswich Town 4-0. Arsenal ha vinto 2-1 contro Fulham e Brentford ha superato Coventry City 3-1. Bournemouth ha vinto 2-0 contro Crystal Palace, Man United ha battuto Sunderland 2-0 e Newcastle ha pareggiato 2-2 con Nottingham.",
-     "Nella classifica di Premier League, Arsenal occupa la prima posizione con 41 punti. Man City si trova al secondo posto con 35 punti, seguito da Brighton Hove in terza posizione con 34 punti. Liverpool è al quarto posto a quota 33 punti, mentre Leeds United è quinto con 30 punti nella graduatoria comunicata."
+     "Liverpool e Chelsea hanno ottenuto le vittorie più ampie nelle 7 partite di Premier League del 2026-12-30. Il Liverpool ha battuto l'Aston Villa per 5-2 in trasferta. Anche il Chelsea ha vinto lontano da casa, superando l'Ipswich Town per 4-0 senza subire reti. Entrambe le squadre ospiti hanno imposto il proprio gioco sul campo avversario, chiudendo i rispettivi confronti con vantaggi netti.",
+     "Anche altre formazioni hanno vinto fuori casa. L'Arsenal ha superato il Fulham per 2-1, il Brentford ha battuto il Coventry City per 3-1 e il Bournemouth ha vinto per 2-0 contro il Crystal Palace. Il Man United ha conquistato un successo interno sconfiggendo il Sunderland per 2-0. La gara tra Newcastle e Nottingham si è chiusa in parità con il risultato finale di 2-2.",
+     "Nella classifica di Premier League, l'Arsenal occupa la posizione 1 con 41 punti. Il Man City si trova in posizione 2 con 35 punti, seguito dal Brighton Hove in posizione 3 con 34 punti. Il Liverpool è in posizione 4 con 33 punti dopo la propria vittoria esterna. Il Leeds United occupa la posizione 5 della graduatoria con 30 punti."
     ]
    }
   }
@@ -5375,6 +5375,44 @@
     "p": "L'accordo per l'attaccante sedicenne include una clausola sulla futura rivendita.",
     "b": [
      "Il Real Madrid ha confermato l'ingresso del sedicenne JJ Gabriel nella propria accademia. L'attaccante, tesserato dal Manchester United nel 2022, aveva interrotto i legami a settembre. Pur non volendo perderlo, la società inglese ha agevolato l'uscita pattuendo una cifra oltre la soglia Fifa di 300.000 sterline e una clausola di rivendita."
+    ]
+   }
+  }
+ },
+ {
+  "id": "ru-basketball-2027-01-01",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2027-01-01",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T04:21:20.186Z",
+  "sig": 8,
+  "tr": {
+   "en": {
+    "t": "Eight NBA Matches Conclude as Road Teams Dominate the Slate",
+    "p": "Visiting teams earned multiple victories alongside hosts Cleveland Cavaliers, Atlanta Hawks and Oklahoma City Thunder.",
+    "b": [
+     "The highest winning margins belonged to teams competing on 2026-12-31. Orlando Magic posted 135 points away to defeat Indiana Pacers, who scored 110. Brooklyn Nets also secured a heavy away victory, finishing with 129 points against 105 for Sacramento Kings. San Antonio Spurs won on the road as well, defeating Charlotte Hornets 115 to 93. Atlanta Hawks earned a home win, beating Milwaukee Bucks 128 to 111.",
+     "Additional action on 2026-12-31 featured Cleveland Cavaliers defeating LA Clippers on home ground with a final score of 135 to 123. Visiting Denver Nuggets also won away, recording 123 points against 114 for Minnesota Timberwolves. The provided facts present scores from these specific matchups without including the NBA league table or any standings for the participating franchises.",
+     "On 2027-01-01, games finished with narrower margins. Oklahoma City Thunder won on home court, defeating Miami Heat 114 to 109. Los Angeles Lakers claimed an away win after posting 116 points against 111 for New Orleans Pelicans. With 8 games completed in this roundup, the facts contain no details about future schedules, upcoming matches, or next pairings in the NBA."
+    ]
+   },
+   "it": {
+    "t": "La NBA manda in archivio otto gare con vittorie esterne e casalinghe",
+    "p": "Cleveland Cavaliers, Atlanta Hawks e Oklahoma City Thunder difendono il proprio campo.",
+    "b": [
+     "I maggiori scarti sono maturati nelle gare del 2026-12-31. Orlando Magic ha superato nettamente in trasferta Indiana Pacers con il punteggio di 135 a 110. Anche Brooklyn Nets ha ottenuto un successo esterno netto imponendosi per 129 a 105 su Sacramento Kings. San Antonio Spurs ha vinto fuori casa contro Charlotte Hornets per 115 a 93, mentre Atlanta Hawks ha superato Milwaukee Bucks 128 a 111 in casa.",
+     "Sempre nella data del 2026-12-31, Cleveland Cavaliers ha battuto LA Clippers davanti al proprio pubblico con il risultato di 135 a 123. In trasferta, Denver Nuggets ha sconfitto Minnesota Timberwolves registrando 123 punti contro i 114 dei padroni di casa. Le informazioni disponibili non riportano la classifica della lega né la posizione delle squadre coinvolte dopo questi incontri.",
+     "Il quadro si è chiuso il 2027-01-01 con confronti equilibrati. Oklahoma City Thunder ha vinto in casa superando Miami Heat per 114 a 109. Successo esterno invece per Los Angeles Lakers, vincitori sul campo di New Orleans Pelicans con il finale di 116 a 111. Per questo gruppo di 8 incontri non sono indicati i prossimi turni né il calendario futuro della NBA."
     ]
    }
   }
