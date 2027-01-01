@@ -5956,5 +5956,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-505492dc8e",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T19:14:32.357Z",
+  "tr": {
+   "en": {
+    "t": "Mauricio Pochettino Delays Contract Discussions for Luke Shaw and Harry Maguire",
+    "p": "The Manchester United manager commended both players despite putting renewal negotiations on hold.",
+    "b": [
+     "Manchester United manager Mauricio Pochettino has commended Harry Maguire and Luke Shaw while clarifying that fresh terms will not be addressed immediately. Even though he offered praise for the pair, the coach emphasized that opening contract discussions is not considered an urgent matter for the club at present."
+    ]
+   },
+   "it": {
+    "t": "Mauricio Pochettino Rinvia le Trattative di Contratto per Harry Maguire e Luke Shaw",
+    "p": "L'allenatore del Manchester United ha comunque espresso parole di elogio per entrambi i calciatori.",
+    "b": [
+     "Il tecnico del Manchester United Mauricio Pochettino ha speso parole positive per Harry Maguire e Luke Shaw, precisando però che i rinnovi non rappresentano un tema urgente. Nonostante gli apprezzamenti rivolti ai due componenti della squadra, le discussioni contrattuali rimangono attualmente in secondo piano nella lista delle priorità societarie."
+    ]
+   }
+  }
  }
 ]
