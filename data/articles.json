@@ -5989,5 +5989,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-bd429d094d",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-01T20:02:09.250Z",
+  "tr": {
+   "en": {
+    "t": "Brazilian Footballer Arthur Sales Dies at 24",
+    "p": "The forward had suffered severe head trauma during team practice last month.",
+    "b": [
+     "Brazilian football striker Arthur Sales has died at 24 years of age. His passing follows severe head trauma sustained last month while taking part in a training session. The young forward could not survive the serious injury he received during the practice."
+    ]
+   },
+   "it": {
+    "t": "Lutto nel calcio: l'attaccante brasiliano Arthur Sales muore a 24 anni",
+    "p": "Il giocatore era rimasto vittima di un grave trauma cranico durante un allenamento il mese scorso.",
+    "b": [
+     "Il calciatore brasiliano Arthur Sales è morto all'età di 24 anni. Il decesso dell'attaccante giunge dopo un serio trauma cranico riportato il mese scorso nel corso di una seduta di allenamento. Il giovane atleta non è sopravvissuto alla grave lesione rimediata."
+    ]
+   }
+  }
  }
 ]
