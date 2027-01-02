@@ -6596,5 +6596,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-1652808bd4",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T14:02:23.147Z",
+  "tr": {
+   "en": {
+    "t": "Tony Pulis Details How January Bids for Star Players Disrupt Entire Football Clubs",
+    "p": "Rivals often prompt footballers to demand transfers despite an organization's refusal to sell.",
+    "b": [
+     "Tony Pulis has outlined the widespread turmoil created whenever outside teams pursue vital squad members during the winter window. Even if management refuses to sell, external interest unsettles everyone across the setup, particularly when the targeted individuals are urged to push for departures."
+    ]
+   },
+   "it": {
+    "t": "Tony Pulis spiega l'impatto delle offerte di gennaio sui giocatori chiave dei club",
+    "p": "Le squadre rivali spingono gli atleti a chiedere la cessione nonostante i rifiuti societari.",
+    "b": [
+     "Tony Pulis ha illustrato le tensioni che colpiscono l'intero ambiente calcistico quando altre società tentano di acquistare elementi fondamentali a gennaio. Tale interferenza destabilizza tutti all'interno della squadra, perfino in assenza di volontà di vendita, specialmente se i calciatori coinvolti vengono incitati a richiedere il trasferimento immediato."
+    ]
+   }
+  }
  }
 ]

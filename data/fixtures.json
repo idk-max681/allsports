@@ -1,16 +1,11 @@
 {
- "asOf": "2027-01-02T13:10",
+ "asOf": "2027-01-02T13:57",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [],
    "fixtures": [
-    [
-     "2027-01-02T11:30",
-     "Cagliari",
-     "Genoa"
-    ],
     [
      "2027-01-02T14:00",
      "Torino",
@@ -425,6 +420,11 @@
   "laliga": {
    "results": [],
    "fixtures": [
+    [
+     "2027-01-02T13:00",
+     "Rayo Vallecano",
+     "Atleti"
+    ],
     [
      "2027-01-02T15:15",
      "Levante",
