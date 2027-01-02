@@ -6055,5 +6055,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-basketball-2027-01-02",
+  "sections": [
+   "basketball"
+  ],
+  "category": "NBA",
+  "date": "2027-01-02",
+  "art": "court",
+  "bg": "#7A3A0B",
+  "ai": true,
+  "source": {
+   "name": "ESPN",
+   "url": "https://www.espn.com"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T05:09:27.556Z",
+  "sig": 6,
+  "tr": {
+   "en": {
+    "t": "Toronto Raptors Crush LA Clippers 130-95 in Six-Game NBA Round",
+    "p": "Boston Celtics, Philadelphia 76ers, Dallas Mavericks and San Antonio Spurs also secured road victories.",
+    "b": [
+     "Toronto Raptors secured the largest margin of victory across the six NBA games with a 130-95 home win against LA Clippers on 2027-01-02. Toronto scored 130 points, the highest offensive tally of the round. Another decisive contest occurred when San Antonio Spurs defeated Washington Wizards 120-101 on 2027-01-01, leaving the home team nineteen points behind.",
+     "Road teams dominated much of the action on 2027-01-02. Boston Celtics earned an away victory by defeating Utah Jazz 121-107. Philadelphia 76ers also picked up a win on travel, beating Milwaukee Bucks 113-101. Meanwhile, Dallas Mavericks overcame Houston Rockets 114-104 in another visiting success. These three encounters saw the away sides finish with double-digit winning margins against their hosts.",
+     "Detroit Pistons earned the second home win of the round on 2027-01-02, defeating Orlando Magic 119-104. In total, the six fixtures saw four away wins and two home victories. No league table or subsequent fixtures are included in the recorded information, leaving these final scores as the complete official account for the NBA round."
+    ]
+   },
+   "it": {
+    "t": "I Toronto Raptors travolgono i LA Clippers 130-95 nel turno NBA",
+    "p": "Vittorie esterne anche per Boston Celtics, Philadelphia 76ers, Dallas Mavericks e San Antonio Spurs.",
+    "b": [
+     "I Toronto Raptors hanno fatto registrare lo scarto più ampio nelle sei partite di NBA, superando in casa i LA Clippers per 130-95 il 2027-01-02. Con 130 punti segnati, Toronto ha stabilito il punteggio più alto dell'intero turno. Un altro successo netto è arrivato il 2027-01-01 con i San Antonio Spurs, capaci di imporsi sui Washington Wizards per 120-101 con diciannove lunghezze di vantaggio.",
+     "Le squadre in trasferta sono state protagoniste il 2027-01-02 con tre affermazioni terminate con margini a doppia cifra. I Boston Celtics hanno battuto a domicilio gli Utah Jazz con il risultato di 121-107. Successo esterno anche per i Philadelphia 76ers, che hanno superato i Milwaukee Bucks per 113-101. Infine, i Dallas Mavericks hanno prevalso sul campo degli Houston Rockets con il punteggio di 114-104.",
+     "L'unica altra vittoria interna del programma si è verificata il 2027-01-02, quando i Detroit Pistons hanno sconfitto gli Orlando Magic per 119-104. Nel complesso delle sei gare si contano quattro successi esterni e due affermazioni casalinghe. I dati forniti non contengono aggiornamenti sulla classifica del torneo né informazioni sui prossimi impegni in calendario per le formazioni scese in campo."
+    ]
+   }
+  }
  }
 ]
