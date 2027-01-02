@@ -5924,6 +5924,68 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-564807": {
+   "h": "Rayo Vallecano",
+   "a": "Atleti",
+   "s": [
+    1,
+    2
+   ],
+   "c": [
+    "hsl(317 55% 38%)",
+    "hsl(168 55% 38%)"
+   ],
+   "d": "LaLiga · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "15",
+     "h",
+     "y",
+     "Adrià Pedrosa"
+    ],
+    [
+     "21",
+     "a",
+     "g",
+     "Julián Álvarez",
+     ""
+    ],
+    [
+     "45",
+     "h",
+     "g",
+     "Álvaro García",
+     ""
+    ],
+    [
+     "68",
+     "a",
+     "g",
+     "Giuliano Simeone",
+     ""
+    ],
+    [
+     "72",
+     "h",
+     "y",
+     "Pathé Ciss"
+    ],
+    [
+     "73",
+     "a",
+     "y",
+     "Giuliano Simeone"
+    ],
+    [
+     "75",
+     "a",
+     "y",
+     "Pablo Barrios"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
