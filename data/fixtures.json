@@ -1,16 +1,11 @@
 {
- "asOf": "2027-01-02T10:52",
+ "asOf": "2027-01-02T11:49",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
    "results": [],
    "fixtures": [
-    [
-     "2027-01-02T11:30",
-     "Cagliari",
-     "Genoa"
-    ],
     [
      "2027-01-02T14:00",
      "Torino",

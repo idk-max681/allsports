@@ -6497,5 +6497,71 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-f017d73706",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T11:55:36.643Z",
+  "tr": {
+   "en": {
+    "t": "Rafael Benitez Takes Charge of Ipswich Town",
+    "p": "The agreement keeps the manager at the club until the summer of 2029.",
+    "b": [
+     "Ipswich Town have selected Rafael Benitez to lead the side as their new manager. Under the terms of the agreement, he will remain in charge of the football club until the summer of 2029."
+    ]
+   },
+   "it": {
+    "t": "Rafael Benitez assume la guida dell'Ipswich Town",
+    "p": "L'accordo siglato con il club calcistico scadrà nell'estate del 2029.",
+    "b": [
+     "Rafael Benitez è il nuovo allenatore dell'Ipswich Town. La società calcistica ha formalizzato l'intesa con il tecnico, stabilendo un vincolo contrattuale che resterà in vigore fino all'estate del 2029 per guidare la squadra."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-6c299f2ff9",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T11:56:27.944Z",
+  "tr": {
+   "en": {
+    "t": "Aaron Ramsey Suffers Late Defeat Against West Ham in Bristol City Debut",
+    "p": "A Bedminster pub displayed pop-art portraying the new manager as a superhero named Ciderman.",
+    "b": [
+     "Aaron Ramsey endured a late loss against West Ham in his Bristol City debut. Seeking to preserve Championship status, the side offered positive signs through an energetic second half. A mile from Ashton Gate, Bedminster establishment The Three Lions unveiled colourful pop-art depicting the manager as a superhero called Ciderman, complete with a flying red cape."
+    ]
+   },
+   "it": {
+    "t": "Aaron Ramsey debutta al Bristol City con una sconfitta nel finale contro West Ham",
+    "p": "Un locale di Bedminster ha esposto un poster ritraendo il nuovo tecnico come Ciderman.",
+    "b": [
+     "L'avvio di Aaron Ramsey al Bristol City si è chiuso con una dolorosa sconfitta nel finale contro West Ham. Impegnata a conservare lo status in Championship, la squadra ha mostrato incoraggianti segnali nella ripresa. A un miglio da Ashton Gate, il pub The Three Lions a Bedminster ha accolto l'allenatore con un poster pop-art battezzandolo Ciderman."
+    ]
+   }
+  }
  }
 ]
