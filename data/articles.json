@@ -6394,5 +6394,108 @@
     ]
    }
   }
+ },
+ {
+  "id": "fd-560724",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T10:55:23.436Z",
+  "tr": {
+   "en": {
+    "t": "Leeds United defeat Everton 3-1 in Premier League clash",
+    "p": "The home side established a three-goal lead before the half-time break.",
+    "b": [
+     "Leeds United secured a 3-1 home victory over Everton in their Premier League meeting on 1 January 2027. The hosts took firm control of the match early, establishing a 3-0 advantage by half-time. Everton managed to pull one goal back in the second half, but Leeds United held on to claim all three points.",
+     "Following this outcome, Leeds United sit fourth in the Premier League table with 33 points from 19 matches, recording nine wins, six draws and four defeats. Everton remain in 14th place on 19 points after 19 games, with four wins, seven draws and eight losses. Both teams now turn their attention to the upcoming fixtures in the competition."
+    ]
+   },
+   "it": {
+    "t": "Il Leeds United supera l'Everton per 3-1 in Premier League",
+    "p": "I padroni di casa hanno chiuso la prima frazione avanti di tre reti.",
+    "b": [
+     "Il Leeds United ha superato l'Everton con il risultato di 3-1 nella sfida di Premier League disputata il primo gennaio 2027. La squadra di casa ha costruito il proprio successo già nella prima frazione, andando all'intervallo sul 3-0. Gli ospiti hanno accorciato le distanze nel secondo tempo, senza però riuscire a riaprire la contesa.",
+     "Grazie a questo successo, il Leeds United si porta al quarto posto in classifica con 33 punti in 19 partite, frutto di nove vittorie, sei pareggi e quattro sconfitte. L'Everton occupa invece la quattordicesima posizione a quota 19 punti, con un bilancio di quattro vittorie, sette pareggi e otto sconfitte dopo 19 giornate. Entrambe le squadre guardano ora ai prossimi impegni in campionato."
+    ]
+   }
+  }
+ },
+ {
+  "id": "pv-premier-2027-01-02",
+  "sections": [
+   "premier"
+  ],
+  "category": "Premier League",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T10:55:49.472Z",
+  "tr": {
+   "en": {
+    "t": "Premier League leaders Arsenal face Ipswich Town as round of fixtures begins",
+    "p": "Third-placed Brighton Hove also host second-placed Man United on 2027-01-02.",
+    "b": [
+     "League leaders Arsenal, sitting on 41 points, host twentieth-placed Ipswich Town on 2027-01-02. On the same date, third-placed Brighton Hove, who have 34 points in the standings, meet second-placed Man United. Fifth-placed Liverpool welcome second-placed Coventry City, while sixteenth-placed Sunderland take on Hull City, who also hold second position.",
+     "Other fixtures on 2027-01-02 include sixth-placed Brentford playing nineteenth-placed Crystal Palace. Nottingham, in thirteenth place, face eighteenth-placed Fulham, and tenth-placed Bournemouth play against eighth-placed Aston Villa. Action continues on 2027-01-03, when seventh-placed Chelsea host Newcastle, who currently sit in ninth place."
+    ]
+   },
+   "it": {
+    "t": "Arsenal capolista affronta Ipswich Town nel nuovo turno di Premier League",
+    "p": "Il programma del 2027-01-02 propone anche la sfida tra Brighton Hove e Man United.",
+    "b": [
+     "La capolista Arsenal, prima a quota 41 punti, ospita la ventesima Ipswich Town nella giornata del 2027-01-02. Nello stesso giorno, Brighton Hove, terza in classifica a quota 34 punti, sfida Man United, seconda della graduatoria. Inoltre, Liverpool, al quinto posto, riceve la seconda Coventry City, mentre Sunderland, sedicesima, affronta Hull City, indicata al secondo posto.",
+     "Sempre il 2027-01-02, Brentford, sesta, incontra Crystal Palace, diciannovesima. Nottingham, tredicesima, gioca contro Fulham, diciottesima, mentre Bournemouth, decima, affronta Aston Villa, ottava. Il programma si chiude il 2027-01-03, data in cui Chelsea, settima in classifica, riceve in casa Newcastle, posizionata al nono posto."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-6ddf993c45",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2027-01-02",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T10:56:54.113Z",
+  "tr": {
+   "en": {
+    "t": "Emma Raducanu Helps Great Britain Sweep France at United Cup",
+    "p": "The victory marks her return after nearly seven months out with an injury.",
+    "b": [
+     "After nearly seven months away due to injury, Emma Raducanu made a successful tennis comeback for Great Britain. Her presence aided the British squad in opening their United Cup bid with a flawless clean sweep over France, ensuring a triumphant beginning to the team's campaign."
+    ]
+   },
+   "it": {
+    "t": "Emma Raducanu trascina la Gran Bretagna al successo alla United Cup",
+    "p": "La tennista è rientrata dopo quasi sette mesi di assenza dovuta a un infortunio.",
+    "b": [
+     "Dopo quasi sette mesi di assenza per infortunio, Emma Raducanu è tornata in campo per difendere i colori della Gran Bretagna. Il suo apporto ha aiutato la squadra a inaugurare il proprio cammino nella United Cup con una vittoria netta contro la Francia, chiudendo il confronto iniziale con un successo pieno."
+    ]
+   }
+  }
  }
 ]
