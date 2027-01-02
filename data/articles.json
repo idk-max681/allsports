@@ -6093,5 +6093,306 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-8a89fd6991",
+  "sections": [
+   "tennis"
+  ],
+  "category": "Tennis",
+  "date": "2027-01-02",
+  "art": "tennis",
+  "bg": "#2F4A0C",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:08:57.867Z",
+  "tr": {
+   "en": {
+    "t": "Emma Raducanu Defeats Diane Parry on Injury Return at United Cup",
+    "p": "Britain launched their tie against France in Sydney with an opening triumph.",
+    "b": [
+     "Returning after six months away for rehabilitation, Emma Raducanu passed a demanding fitness test against Diane Parry. A rigorous first set forced Raducanu to chase down angled backhands and drop volleys, but the Briton persevered to secure the match and provide her country with a victorious beginning."
+    ]
+   },
+   "it": {
+    "t": "Emma Raducanu batte Diane Parry alla United Cup al rientro dall'infortunio",
+    "p": "Il successo ottenuto a Sydney regala alla Gran Bretagna un avvio vincente contro la Francia.",
+    "b": [
+     "Al primo incontro dopo sei mesi di riabilitazione, Emma Raducanu ha sconfitto Diane Parry alla United Cup. La tennista britannica ha superato un duro esame fisico nel set iniziale, inseguendo colpi angolati e volée smorzate sul campo di Sydney per conquistare il punto del successo per la propria nazionale."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-f23ea43a7e",
+  "sections": [
+   "f1"
+  ],
+  "category": "Formula 1",
+  "date": "2027-01-01",
+  "art": "car",
+  "bg": "#7A2A0B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:09:37.646Z",
+  "tr": {
+   "en": {
+    "t": "The Guardian Contributors Publish Daring Sports Predictions for 2027",
+    "p": "The humorous projections follow a surprising 2026 across American athletic competitions.",
+    "b": [
+     "Following an unexpected year across American competitions in 2026, contributors at The Guardian published daring athletic projections for 2027. This speculative outlook outlines potential developments involving Biles, Stephen A, and Taylor. While highlighting major possibilities, the contributors noted that these audacious forecasts are largely meant to be received with skepticism."
+    ]
+   },
+   "it": {
+    "t": "I Collaboratori Di The Guardian Condividono Audaci Previsioni Sportive Per Il 2027",
+    "p": "I pronostici seguono un 2026 ricco di sorprese nell'ambito delle competizioni americane.",
+    "b": [
+     "Dopo un 2026 caratterizzato da eventi inattesi nello sport americano, gli autori di The Guardian hanno stilato le loro audaci previsioni per il 2027. Tra gli scenari ipotizzati figurano vicende legate a Biles, Stephen A e Taylor. Si tratta tuttavia di speculazioni scherzose, concepite per essere accolte con la dovuta cautela."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-a69dc6d1e1",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:12:22.452Z",
+  "tr": {
+   "en": {
+    "t": "Cesc Fabregas ranks among Europe's best young football coaches",
+    "p": "The self-professed dreamer originally joined Arsenal as a 16-year-old before crafting a glittering playing career.",
+    "b": [
+     "Cesc Fabregas has become one of Europe's top young coaches. A self-described dreamer, he originally arrived at Arsenal as a 16-year-old before embarking on a glittering playing career. Today, the former teenager has transitioned into an exciting coach."
+    ]
+   },
+   "it": {
+    "t": "Cesc Fabregas si afferma tra i migliori giovani allenatori del calcio europeo",
+    "p": "L'autodefinito sognatore era arrivato all'Arsenal a sedici anni all'inizio di una splendida carriera da giocatore.",
+    "b": [
+     "Cesc Fabregas si è affermato come uno dei migliori giovani allenatori d'Europa. Definitosi un sognatore, era arrivato all'Arsenal all'età di sedici anni, avviando una splendida carriera da calciatore. Dopo quel passato da adolescente, oggi rappresenta una figura tecnica entusiasmante nel panorama calcistico europeo."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-ffbde605e0",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:17:59.112Z",
+  "tr": {
+   "en": {
+    "t": "Dominic Calvert-Lewin Reveals His Family Faced Death Threats Following Everton Exit",
+    "p": "The Leeds United forward spoke out about hostility surrounding his 2025 transfer.",
+    "b": [
+     "Dominic Calvert-Lewin has revealed that his relatives were subjected to death threats during his departure from Everton. The Leeds United forward stated that his family faced the hostile messages when he left the club in 2025."
+    ]
+   },
+   "it": {
+    "t": "Minacce di morte alla famiglia di Dominic Calvert-Lewin dopo l'addio all'Everton",
+    "p": "L'attaccante del Leeds United ha denunciato gli episodi legati al trasferimento avvenuto nel 2025.",
+    "b": [
+     "Dominic Calvert-Lewin ha rivelato che i suoi familiari hanno subito minacce di morte nel momento in cui ha lasciato l'Everton. L'attuale attaccante del Leeds United ha spiegato che questi gravi messaggi sono stati indirizzati ai suoi cari in occasione della sua partenza nel 2025."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-a35abfb126",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2026-12-31",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:20:20.482Z",
+  "tr": {
+   "en": {
+    "t": "BBC Sport Reporters Evaluate January Transfer Market Across All 24 Championship Clubs",
+    "p": "Correspondents detailed their expectations and concerns for every team ahead of a decisive period.",
+    "b": [
+     "Correspondents from BBC Sport tracking all 24 Championship teams have assessed the upcoming January trading period. Describing the market as a make-or-break phase, the writers shared their primary hopes alongside key concerns for every club before player moves begin."
+    ]
+   },
+   "it": {
+    "t": "Calciomercato di Championship: i cronisti analizzano la sessione invernale per i 24 club",
+    "p": "Gli esperti hanno illustrato aspettative e timori in vista di una finestra ritenuta decisiva.",
+    "b": [
+     "I corrispondenti di BBC Sport che seguono tutte le 24 formazioni di Championship hanno esaminato l'imminente mercato di gennaio. Definendo questo momento cruciale per le sorti delle squadre, i giornalisti hanno descritto speranze e timori per ciascuna compagine prima che si aprano le trattative invernali."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-8c5fb0a2a6",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:20:41.324Z",
+  "tr": {
+   "en": {
+    "t": "Rangers Host Celtic at Ibrox on Sunday with Contrasting Managerial Fortunes",
+    "p": "Derek McInnes leads his squad into the Old Firm clash on a 21-game unbeaten streak.",
+    "b": [
+     "Rangers welcome Celtic to Ibrox on Sunday with the two rival managers facing starkly different situations. While Derek McInnes leads an undefeated squad through 21 matches, Martin O’Neill faces heavy scrutiny amid backroom issues at Celtic as his team makes the trip across Glasgow for the high-stakes fixture."
+    ]
+   },
+   "it": {
+    "t": "Ibrox ospita l'Old Firm tra Rangers e Celtic con due allenatori dagli opposti destini",
+    "p": "La formazione di Derek McInnes affronta il derby forte di ventuno incontri senza sconfitte.",
+    "b": [
+     "Domenica i Rangers ospitano il Celtic a Ibrox per un nuovo Old Firm caratterizzato da stati d'animo opposti. Se la formazione di Derek McInnes vanta ventuno turni di imbattibilità, Martin O’Neill si trova sotto costante pressione a causa dei problemi interni al Celtic mentre la sua squadra attraversa Glasgow per la sfida."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-b96e8fb567",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:21:12.375Z",
+  "tr": {
+   "en": {
+    "t": "Arsenal Face Ipswich as Manchester United Travel to Brighton in Premier League",
+    "p": "Manchester United seek a third consecutive victory during Saturday's clash at Amex Stadium.",
+    "b": [
+     "First-place Arsenal will welcome bottom-ranked Ipswich in the latest round of Premier League fixtures. Elsewhere, Manchester United pursue their third straight victory against Brighton at Amex Stadium. The encounter between Brighton and Manchester United is scheduled for Saturday at 12.30pm and will be broadcast on TNT Sports 1."
+    ]
+   },
+   "it": {
+    "t": "L'Arsenal ospita l'Ipswich mentre il Manchester United affronta il Brighton in Premier League",
+    "p": "La formazione ospite punta al terzo successo di fila nella sfida all'Amex Stadium.",
+    "b": [
+     "La capolista Arsenal riceve l'Ipswich, ultimo in classifica, nel prossimo turno di Premier League. Nel frattempo, il Manchester United cerca la terza affermazione consecutiva sul campo del Brighton. La partita dell'Amex Stadium si disputerà sabato alle 12.30 e sarà trasmessa in diretta televisiva su TNT Sports 1."
+    ]
+   }
+  }
+ },
+ {
+  "id": "rss-6c9745fad9",
+  "sections": [
+   "transfers"
+  ],
+  "category": "Transfers",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F3A5B",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:22:21.244Z",
+  "tr": {
+   "en": {
+    "t": "Completed football transfers for January 2027 confirmed across major competitions",
+    "p": "Notable arrivals and departures include moves across four major leagues.",
+    "b": [
+     "BBC Sport tracked the completed player transfers for January 2027 on 2027-01-01. The updates detail notable signings and departures across several key competitions, highlighting transactions throughout the Premier League, the Scottish Premiership, the EFL, and the Women's Super League."
+    ]
+   },
+   "it": {
+    "t": "Ufficializzati i trasferimenti di gennaio 2027 nei principali campionati di calcio",
+    "p": "Le operazioni comprendono Premier League, Scottish Premiership, EFL e Women's Super League.",
+    "b": [
+     "BBC Sport ha registrato i movimenti conclusi a gennaio 2027 nella data del 2027-01-01. Il resoconto evidenzia gli arrivi e le cessioni più rilevanti del mercato, concentrandosi sulle trattative definite tra Premier League, Scottish Premiership, EFL e Women's Super League."
+    ]
+   }
+  }
+ },
+ {
+  "id": "top-bundesliga-2026-W53",
+  "sections": [
+   "bundesliga"
+  ],
+  "category": "Bundesliga",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T09:25:00.998Z",
+  "tr": {
+   "en": {
+    "t": "Patrik Schick leads Bundesliga scoring table with fourteen goals for Leverkusen",
+    "p": "Niclas Füllkrug holds second position with eleven strikes ahead of Phillip Tietz.",
+    "b": [
+     "Patrik Schick stands at the top of the Bundesliga scoring table on 2027-01-02. The Leverkusen forward has registered 14 goals across 14 appearances. Behind him in second place, Bremen attacker Niclas Füllkrug has recorded 11 goals in 14 matches. Phillip Tietz from Mainz follows in third spot with 9 goals in 14 games.",
+     "Penalty kicks have contributed to the top totals, with both Schick and Füllkrug converting 3 penalties each. Schick has also provided 2 assists, while Füllkrug has 1 assist. Four players sit locked on 8 goals. Younes Ebnoutalib has 8 goals and 2 assists in 14 games for Frankfurt. Freiburg player Igor Matanovic matches that scoring tally with 1 assist in 14 matches.",
+     "Michael Gregoritsch has scored 8 goals with 1 penalty in 14 games for Augsburg. Christopher Nkunku produced 8 goals, 3 assists, and 1 penalty in 13 matches for RB Leipzig. Michael Olise rounds out the ranking with 7 goals and 3 assists in 12 appearances for Bayern. The ranking remains defined by these eight players."
+    ]
+   },
+   "it": {
+    "t": "Patrik Schick guida la classifica marcatori della Bundesliga con quattordici reti",
+    "p": "Niclas Füllkrug occupa la seconda posizione con undici gol davanti a Phillip Tietz.",
+    "b": [
+     "Al 2027-01-02 Patrik Schick occupa il primo posto nella classifica dei marcatori della Bundesliga. L'attaccante di Leverkusen ha realizzato 14 reti in 14 partite giocate. In seconda posizione si trova Niclas Füllkrug di Bremen, autore di 11 gol in 14 presenze. Phillip Tietz di Mainz completa il gruppo di testa al terzo posto con 9 marcature in 14 incontri.",
+     "I tiri di rigore hanno inciso sul rendimento dei primi due realizzatori, con Schick e Füllkrug capaci di segnare 3 rigori a testa. Schick ha inoltre fornito 2 assist, mentre Füllkrug ne conta 1. Più indietro quattro calciatori condividono una cifra di 8 reti. Younes Ebnoutalib di Frankfurt ha raccolto 8 gol e 2 assist in 14 gare, mentre Igor Matanovic di Freiburg vanta 8 reti e 1 assist in 14 partite.",
+     "Michael Gregoritsch ha totalizzato 8 gol con 1 rigore in 14 presenze per Augsburg. Christopher Nkunku ha registrato 8 reti, 3 assist e 1 rigore in 13 sfide per RB Leipzig. Michael Olise chiude la graduatoria con 7 marcature e 3 assist in 12 apparizioni per Bayern. Questi numeri fissano l'ordine delle posizioni dei primi otto realizzatori."
+    ]
+   }
+  }
  }
 ]
