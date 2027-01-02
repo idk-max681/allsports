@@ -1,21 +1,20 @@
 {
- "asOf": "2027-01-02T13:57",
+ "asOf": "2027-01-02T14:52",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
   "seriea": {
-   "results": [],
+   "results": [
+    [
+     "2027-01-02T11:30",
+     "Cagliari",
+     2,
+     1,
+     "Genoa",
+     "fd-558473"
+    ]
+   ],
    "fixtures": [
-    [
-     "2027-01-02T14:00",
-     "Torino",
-     "Venezia FC"
-    ],
-    [
-     "2027-01-02T14:00",
-     "Fiorentina",
-     "Lazio"
-    ],
     [
      "2027-01-02T17:00",
      "Roma",
@@ -155,6 +154,14 @@
   },
   "premier": {
    "results": [
+    [
+     "2027-01-02T12:30",
+     "Brighton Hove",
+     4,
+     2,
+     "Man United",
+     "fd-560730"
+    ],
     [
      "2027-01-01T20:00",
      "Leeds United",
@@ -420,11 +427,6 @@
   "laliga": {
    "results": [],
    "fixtures": [
-    [
-     "2027-01-02T13:00",
-     "Rayo Vallecano",
-     "Atleti"
-    ],
     [
      "2027-01-02T15:15",
      "Levante",

@@ -5797,6 +5797,133 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-558473": {
+   "h": "Cagliari",
+   "a": "Genoa",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(113 55% 38%)",
+    "hsl(107 55% 38%)"
+   ],
+   "d": "Serie A · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "24",
+     "a",
+     "g",
+     "Djibril Sow",
+     ""
+    ],
+    [
+     "28",
+     "h",
+     "g",
+     "Alessandro Sugamele",
+     ""
+    ],
+    [
+     "32",
+     "h",
+     "y",
+     "Adam Obert"
+    ],
+    [
+     "47",
+     "h",
+     "g",
+     "Alessandro Sugamele",
+     ""
+    ],
+    [
+     "85",
+     "a",
+     "y",
+     "Samuel Wiafe"
+    ],
+    [
+     "89",
+     "h",
+     "y",
+     "Elia Caprile"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560730": {
+   "h": "Brighton Hove",
+   "a": "Man United",
+   "s": [
+    4,
+    2
+   ],
+   "c": [
+    "hsl(70 55% 38%)",
+    "hsl(40 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "h",
+     "g",
+     "Maxim De Cuyper",
+     ""
+    ],
+    [
+     "22",
+     "h",
+     "y",
+     "Ferdi Kadioglu"
+    ],
+    [
+     "47",
+     "a",
+     "g",
+     "Pascal Struijk",
+     "o.g."
+    ],
+    [
+     "49",
+     "h",
+     "g",
+     "Jack Hinshelwood",
+     ""
+    ],
+    [
+     "51",
+     "a",
+     "g",
+     "Bryan Mbeumo",
+     ""
+    ],
+    [
+     "69",
+     "h",
+     "g",
+     "Diego Gómez",
+     ""
+    ],
+    [
+     "82",
+     "h",
+     "g",
+     "Pascal Gross",
+     ""
+    ],
+    [
+     "88",
+     "h",
+     "y",
+     "Diego Gómez"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
