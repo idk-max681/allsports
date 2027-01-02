@@ -6563,5 +6563,38 @@
     ]
    }
   }
+ },
+ {
+  "id": "rss-5f8a8a50c5",
+  "sections": [
+   "football"
+  ],
+  "category": "Football",
+  "date": "2027-01-01",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T13:15:19.621Z",
+  "tr": {
+   "en": {
+    "t": "Everton Extend Winless Run to Nine Games After Leeds United Loss",
+    "p": "Angry fans vented their frustration as manager David Moyes faces mounting pressure to halt the team's slump.",
+    "b": [
+     "A Friday loss against Leeds United prolonged Everton's winless streak to nine matches, sparking furious reactions from supporters. Manager David Moyes now faces growing scrutiny over whether he can halt the ongoing slump, despite his familiarity with the club's identity."
+    ]
+   },
+   "it": {
+    "t": "Everton Sconfitto dal Leeds United: Striscia Senza Vittorie Sale a Nove Partite",
+    "p": "I sostenitori inferociti contestano la squadra mentre David Moyes cerca di frenare la crisi.",
+    "b": [
+     "La sconfitta di venerdì contro il Leeds United ha esteso a nove partite la striscia senza vittorie dell'Everton, scatenando la furia dei tifosi. Il manager David Moyes si ritrova ora sotto pressione per frenare il declino, nonostante la sua profonda conoscenza della storia del club."
+    ]
+   }
+  }
  }
 ]
