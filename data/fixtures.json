@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T23:50",
+ "asOf": "2027-01-02T01:24",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -160,6 +160,14 @@
   },
   "premier": {
    "results": [
+    [
+     "2027-01-01T20:00",
+     "Leeds United",
+     3,
+     1,
+     "Everton",
+     "fd-560724"
+    ],
     [
      "2026-12-30T20:15",
      "Ipswich Town",
@@ -322,11 +330,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2027-01-01T20:00",
-     "Leeds United",
-     "Everton"
-    ],
     [
      "2027-01-02T12:30",
      "Brighton Hove",
@@ -576,6 +579,26 @@
      "2027-01-10T16:30",
      "HSV",
      "Leverkusen"
+    ],
+    [
+     "2027-01-12T17:30",
+     "RB Leipzig",
+     "Stuttgart"
+    ],
+    [
+     "2027-01-12T19:30",
+     "Mainz",
+     "Hoffenheim"
+    ],
+    [
+     "2027-01-12T19:30",
+     "Augsburg",
+     "M'gladbach"
+    ],
+    [
+     "2027-01-12T19:30",
+     "1. FC Köln",
+     "Dortmund"
     ]
    ]
   },

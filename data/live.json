@@ -5728,6 +5728,75 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560724": {
+   "h": "Leeds United",
+   "a": "Everton",
+   "s": [
+    3,
+    1
+   ],
+   "c": [
+    "hsl(39 55% 38%)",
+    "hsl(206 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-01",
+   "st": null,
+   "ev": [
+    [
+     "9",
+     "h",
+     "g",
+     "Noah Okafor",
+     ""
+    ],
+    [
+     "24",
+     "h",
+     "g",
+     "Sean Longstaff",
+     ""
+    ],
+    [
+     "45",
+     "h",
+     "g",
+     "Dominic Calvert-Lewin",
+     ""
+    ],
+    [
+     "46",
+     "a",
+     "y",
+     "Vitaliy Mykolenko"
+    ],
+    [
+     "76",
+     "h",
+     "y",
+     "Jayden Bogle"
+    ],
+    [
+     "80",
+     "a",
+     "g",
+     "Charly Alcaraz",
+     ""
+    ],
+    [
+     "88",
+     "a",
+     "y",
+     "Harrison Armstrong"
+    ],
+    [
+     "90",
+     "a",
+     "y",
+     "James Garner"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
