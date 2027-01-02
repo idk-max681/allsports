@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T16:54",
+ "asOf": "2027-01-02T17:48",
  "tAsOf": "2026-12-11",
  "source": "football-data.org",
  "comps": {
@@ -31,6 +31,21 @@
     ]
    ],
    "fixtures": [
+    [
+     "2027-01-02T11:30",
+     "Cagliari",
+     "Genoa"
+    ],
+    [
+     "2027-01-02T14:00",
+     "Torino",
+     "Venezia FC"
+    ],
+    [
+     "2027-01-02T14:00",
+     "Fiorentina",
+     "Lazio"
+    ],
     [
      "2027-01-02T17:00",
      "Roma",
@@ -170,6 +185,46 @@
   },
   "premier": {
    "results": [
+    [
+     "2027-01-02T15:00",
+     "Nottingham",
+     1,
+     0,
+     "Fulham",
+     "fd-560729"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Liverpool",
+     2,
+     1,
+     "Coventry City",
+     "fd-560727"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Sunderland",
+     0,
+     1,
+     "Hull City",
+     "fd-560726"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Arsenal",
+     2,
+     0,
+     "Ipswich Town",
+     "fd-560725"
+    ],
+    [
+     "2027-01-02T15:00",
+     "Brentford",
+     4,
+     4,
+     "Crystal Palace",
+     "fd-560723"
+    ],
     [
      "2027-01-02T12:30",
      "Brighton Hove",
@@ -349,11 +404,6 @@
    ],
    "fixtures": [
     [
-     "2027-01-02T17:30",
-     "Bournemouth",
-     "Aston Villa"
-    ],
-    [
      "2027-01-03T14:00",
      "Chelsea",
      "Newcastle"
@@ -418,6 +468,14 @@
   "laliga": {
    "results": [
     [
+     "2027-01-02T15:15",
+     "Levante",
+     0,
+     0,
+     "Valencia",
+     "fd-564800"
+    ],
+    [
      "2027-01-02T13:00",
      "Rayo Vallecano",
      1,
@@ -427,11 +485,6 @@
     ]
    ],
    "fixtures": [
-    [
-     "2027-01-02T17:30",
-     "Real Sociedad",
-     "Osasuna"
-    ],
     [
      "2027-01-02T20:00",
      "Espanyol",

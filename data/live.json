@@ -6156,6 +6156,369 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-560723": {
+   "h": "Brentford",
+   "a": "Crystal Palace",
+   "s": [
+    4,
+    4
+   ],
+   "c": [
+    "hsl(311 55% 38%)",
+    "hsl(9 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "7",
+     "a",
+     "g",
+     "Darío Osorio",
+     ""
+    ],
+    [
+     "31",
+     "h",
+     "g",
+     "Igor Thiago",
+     ""
+    ],
+    [
+     "33",
+     "a",
+     "y",
+     "Axel Disasi"
+    ],
+    [
+     "35",
+     "a",
+     "y",
+     "Óscar Mingueza"
+    ],
+    [
+     "38",
+     "a",
+     "g",
+     "Yéremy Pino",
+     ""
+    ],
+    [
+     "41",
+     "h",
+     "y",
+     "Yehor Yarmoliuk"
+    ],
+    [
+     "58",
+     "h",
+     "g",
+     "Vitaly Janelt",
+     ""
+    ],
+    [
+     "62",
+     "a",
+     "y",
+     "Darío Osorio"
+    ],
+    [
+     "67",
+     "h",
+     "g",
+     "Jaidon Anthony",
+     ""
+    ],
+    [
+     "78",
+     "h",
+     "g",
+     "Igor Thiago",
+     ""
+    ],
+    [
+     "83",
+     "h",
+     "y",
+     "Mamadou Sangare"
+    ],
+    [
+     "87",
+     "a",
+     "g",
+     "Dwight McNeil",
+     ""
+    ],
+    [
+     "90+9",
+     "a",
+     "g",
+     "Axel Disasi",
+     ""
+    ],
+    [
+     "90+9",
+     "h",
+     "y",
+     "Vitaly Janelt"
+    ],
+    [
+     "90+9",
+     "a",
+     "y",
+     "Dean Henderson"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560725": {
+   "h": "Arsenal",
+   "a": "Ipswich Town",
+   "s": [
+    2,
+    0
+   ],
+   "c": [
+    "hsl(207 55% 38%)",
+    "hsl(110 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "54",
+     "h",
+     "g",
+     "Martin Ødegaard",
+     ""
+    ],
+    [
+     "83",
+     "h",
+     "g",
+     "Martin Ødegaard",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560726": {
+   "h": "Sunderland",
+   "a": "Hull City",
+   "s": [
+    0,
+    1
+   ],
+   "c": [
+    "hsl(207 55% 38%)",
+    "hsl(343 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "10",
+     "a",
+     "y",
+     "Lucas Gourna-Douath"
+    ],
+    [
+     "34",
+     "a",
+     "y",
+     "Regan Slater"
+    ],
+    [
+     "50",
+     "a",
+     "g",
+     "Semi Ajayi",
+     ""
+    ],
+    [
+     "68",
+     "h",
+     "y",
+     "Kevin Danso"
+    ],
+    [
+     "76",
+     "h",
+     "y",
+     "Luke O'Nien"
+    ],
+    [
+     "81",
+     "h",
+     "y",
+     "Danny Ballard"
+    ],
+    [
+     "90",
+     "h",
+     "y",
+     "Chris Rigg"
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560727": {
+   "h": "Liverpool",
+   "a": "Coventry City",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(243 55% 38%)",
+    "hsl(196 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "42",
+     "a",
+     "g",
+     "Victor Torp",
+     ""
+    ],
+    [
+     "66",
+     "h",
+     "y",
+     "Alexis Mac Allister"
+    ],
+    [
+     "69",
+     "h",
+     "g",
+     "Trey Nyoni",
+     ""
+    ],
+    [
+     "73",
+     "h",
+     "y",
+     "Ronald Araujo"
+    ],
+    [
+     "87",
+     "a",
+     "y",
+     "Tatsuhiro Sakamoto"
+    ],
+    [
+     "90+1",
+     "h",
+     "g",
+     "Alexis Mac Allister",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-560729": {
+   "h": "Nottingham",
+   "a": "Fulham",
+   "s": [
+    1,
+    0
+   ],
+   "c": [
+    "hsl(186 55% 38%)",
+    "hsl(102 55% 38%)"
+   ],
+   "d": "Premier League · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "37",
+     "h",
+     "y",
+     "Liam Delap"
+    ],
+    [
+     "47",
+     "a",
+     "y",
+     "Joachim Andersen"
+    ],
+    [
+     "59",
+     "a",
+     "y",
+     "Calvin Bassey"
+    ],
+    [
+     "64",
+     "h",
+     "y",
+     "Morgan Gibbs-White"
+    ],
+    [
+     "73",
+     "h",
+     "g",
+     "Neco Williams",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-564800": {
+   "h": "Levante",
+   "a": "Valencia",
+   "s": [
+    0,
+    0
+   ],
+   "c": [
+    "hsl(276 55% 38%)",
+    "hsl(0 55% 38%)"
+   ],
+   "d": "LaLiga · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "19",
+     "a",
+     "y",
+     ""
+    ],
+    [
+     "23",
+     "a",
+     "y",
+     "Umar Sadiq"
+    ],
+    [
+     "37",
+     "a",
+     "y",
+     "José Gayà"
+    ],
+    [
+     "44",
+     "h",
+     "y",
+     "Dani Requena"
+    ],
+    [
+     "60",
+     "a",
+     "y",
+     "Pablo Maffeo"
+    ],
+    [
+     "84",
+     "h",
+     "y",
+     "Jon Ander Olasagasti"
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
