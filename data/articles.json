@@ -6629,5 +6629,43 @@
     ]
    }
   }
+ },
+ {
+  "id": "ru-seriea-2027-01-02",
+  "sections": [
+   "seriea"
+  ],
+  "category": "Serie A",
+  "date": "2027-01-02",
+  "art": "stadium",
+  "bg": "#0F5B3E",
+  "ai": true,
+  "source": {
+   "name": "football-data.org",
+   "url": "https://www.football-data.org"
+  },
+  "extraSources": [],
+  "generated": "2027-01-02T16:57:50.821Z",
+  "sig": 3,
+  "tr": {
+   "en": {
+    "t": "Fiorentina Thrash Leaders Lazio as Torino and Cagliari Win in Serie A",
+    "p": "Lazio remain top of the table with 42 points despite their away loss.",
+    "b": [
+     "Fiorentina secured the most emphatic victory of the round on 2 January 2027 by defeating Lazio 5-2 on home soil. Elsewhere in Serie A, two other matches ended in identical 2-1 home wins. Torino overcame Venezia FC with two goals to one, while Cagliari achieved the exact same 2-1 scoreline against Genoa. Across these three fixtures, the home teams collected maximum points.",
+     "Despite their heavy away defeat, Lazio remain at the summit of the Serie A standings. The league leaders hold first place with a total of 42 points. Their closest challengers in the table are Inter, who occupy second position with 37 points. That leaves a gap of five points separating the top two clubs in the classification.",
+     "The remainder of the top five features a tight contest among three clubs. Milan sit in third position with 35 points, trailing second-placed Inter by two points. Roma occupy fourth place in the standings with 33 points. Como 1907 match that tally with 33 points of their own, holding fifth spot. This leaves Roma and Como 1907 nine points behind Lazio."
+    ]
+   },
+   "it": {
+    "t": "La Fiorentina travolge la capolista Lazio mentre vincono Torino e Cagliari",
+    "p": "I biancocelesti mantengono il comando della classifica con 42 punti nonostante la sconfitta.",
+    "b": [
+     "Il 2 gennaio 2027 la Fiorentina ha colto la vittoria più netta della giornata superando la Lazio per 5-2 sul proprio campo. Negli altri due incontri di Serie A disputati nella stessa data si sono registrati successi interni identici per 2-1. Il Torino ha battuto il Venezia FC, mentre il Cagliari ha superato il Genoa con il medesimo punteggio. Tutte le formazioni di casa hanno conquistato la vittoria.",
+     "Nonostante la pesante battuta d'arresto fuori casa, la Lazio conserva il primato solitario nella classifica di Serie A. I biancocelesti guidano la graduatoria con 42 punti all'attivo. Alle loro spalle si trova l'Inter, seconda forza del torneo con un bottino di 37 punti. Tra la formazione capolista e la diretta inseguitrice rimane adesso un distacco di cinque lunghezze.",
+     "Le posizioni successive che completano la parte alta della graduatoria mostrano distacchi molto ravvicinati. Il Milan occupa il terzo posto con 35 punti, a due lunghezze dall'Inter. Al quarto posto segue la Roma, che ha totalizzato 33 punti. Con lo stesso punteggio di 33 punti figura anche il Como 1907, quinto in classifica a nove lunghezze dalla Lazio."
+    ]
+   }
+  }
  }
 ]

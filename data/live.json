@@ -5986,6 +5986,176 @@
     ]
    ],
    "src": "ESPN"
+  },
+  "fd-558474": {
+   "h": "Torino",
+   "a": "Venezia FC",
+   "s": [
+    2,
+    1
+   ],
+   "c": [
+    "hsl(162 55% 38%)",
+    "hsl(208 55% 38%)"
+   ],
+   "d": "Serie A · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "7",
+     "h",
+     "g",
+     "Cesare Casadei",
+     ""
+    ],
+    [
+     "29",
+     "a",
+     "g",
+     "Enrique Perez",
+     ""
+    ],
+    [
+     "36",
+     "h",
+     "y",
+     "Nathan Patterson"
+    ],
+    [
+     "43",
+     "h",
+     "y",
+     "Pietro Pellegri"
+    ],
+    [
+     "43",
+     "a",
+     "y",
+     "Redouane Halhal"
+    ],
+    [
+     "45",
+     "h",
+     "y",
+     ""
+    ],
+    [
+     "57",
+     "a",
+     "y",
+     "Matteo Dagasso"
+    ],
+    [
+     "86",
+     "h",
+     "g",
+     "Ché Adams",
+     ""
+    ]
+   ],
+   "src": "ESPN"
+  },
+  "fd-558478": {
+   "h": "Fiorentina",
+   "a": "Lazio",
+   "s": [
+    5,
+    2
+   ],
+   "c": [
+    "hsl(326 55% 38%)",
+    "hsl(188 55% 38%)"
+   ],
+   "d": "Serie A · 2027-01-02",
+   "st": null,
+   "ev": [
+    [
+     "5",
+     "h",
+     "g",
+     "Mateo Pellegrino",
+     ""
+    ],
+    [
+     "12",
+     "h",
+     "g",
+     "Wilfried Gnonto",
+     ""
+    ],
+    [
+     "20",
+     "h",
+     "y",
+     "Nicolò Fagioli"
+    ],
+    [
+     "24",
+     "a",
+     "g",
+     "Davide Frattesi",
+     ""
+    ],
+    [
+     "36",
+     "h",
+     "y",
+     "Dodô"
+    ],
+    [
+     "49",
+     "h",
+     "g",
+     "Mateo Pellegrino",
+     ""
+    ],
+    [
+     "51",
+     "h",
+     "y",
+     "Wilfried Gnonto"
+    ],
+    [
+     "53",
+     "h",
+     "g",
+     "Mateo Pellegrino",
+     ""
+    ],
+    [
+     "56",
+     "a",
+     "y",
+     "Tijjani Noslin"
+    ],
+    [
+     "56",
+     "a",
+     "y",
+     "Nuno Tavares"
+    ],
+    [
+     "64",
+     "h",
+     "g",
+     "Cher Ndour",
+     ""
+    ],
+    [
+     "71",
+     "a",
+     "y",
+     "Alfonso Pedraza"
+    ],
+    [
+     "84",
+     "a",
+     "g",
+     "Kenneth Taylor",
+     "pen."
+    ]
+   ],
+   "src": "ESPN"
   }
  },
  "KEYS": {
